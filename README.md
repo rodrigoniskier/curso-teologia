@@ -20,6 +20,18 @@ adotado pelo Seminário Presbiteriano do Norte e demais seminários da IPB.
 > lacunas que foram recusadas de propósito e as armadilhas do ambiente de
 > desenvolvimento. Vale para colaborador humano e para agente.
 
+## Problema, público e resultado
+
+**Problema.** O currículo unificado dos seminários da Igreja Presbiteriana do Brasil é extenso, e o estudante precisa de um percurso navegável com avaliações e fontes confiáveis.
+
+**Para quem.** Estudantes de teologia reformada que seguem o currículo dos seminários da IPB.
+
+**O que entrega.** Portal de estudos em português organizado pelo currículo integral, com avaliações e validações automáticas de integridade, cobertura, referências e disponibilidade das fontes.
+
+**Tecnologias.** React 19, TypeScript, Vite, Tailwind CSS, React Router, GitHub Actions, Vercel.
+
+**Qualidade e evidências.** 19 testes no código, scripts de validação do currículo, dos materiais e das avaliações, e workflow de auditoria no GitHub Actions.
+
 ## O que já existe
 
 | | |
