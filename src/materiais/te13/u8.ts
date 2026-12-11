@@ -20,7 +20,7 @@ export const material: MaterialUnidade = {
       tipo: 'texto',
       titulo: '2. Ler o mandamento no lugar em que foi dado',
       paragrafos: [
-        'Compare o quinto mandamento, em Êxodo 20:12, com o caso do boi que fere alguém, em Êxodo 21:28–32. Um enuncia diretamente um dever. O outro especifica condições de responsabilidade sob as quais a decisão judicial muda. Quando o animal já tinha histórico conhecido de agressividade e o dono foi advertido, a omissão do dono altera seu grau de responsabilidade. As formas direta e condicional são chamadas, respectivamente, apodítica e casuística. A classificação ajuda a perceber o trabalho que cada enunciado faz, embora sua forma por si só não resolva sua aplicação atual.',
+        'Compare o quinto mandamento, em Êxodo 20:12, com o caso em que um boi causa a morte de uma pessoa, em Êxodo 21:28–31. Um enuncia diretamente um dever. O outro especifica condições de responsabilidade sob as quais a decisão judicial muda. Quando o animal já tinha histórico conhecido de agressividade e o dono foi advertido, a omissão do dono altera seu grau de responsabilidade. As formas direta e condicional são chamadas, respectivamente, apodítica e casuística. A classificação ajuda a perceber o trabalho que cada enunciado faz, embora sua forma por si só não resolva sua aplicação atual.',
         'Observe também o destinatário, a instituição envolvida, o bem protegido, a eventual sanção e a justificação dada pelo texto. Deuteronômio 24:17–22 reúne justiça no julgamento, restrição à apropriação de bens essenciais de viúvas e acesso ao remanescente da colheita. A memória do Egito aparece em 24:18 e 24:22. Essa repetição vincula diferentes deveres ao resgate recebido pelo próprio povo. Ela orienta a aplicação para formas concretas de justiça e sustento, com recursos reais e acesso efetivo para pessoas vulneráveis.'
       ]
     },
@@ -54,8 +54,8 @@ export const material: MaterialUnidade = {
     {
       tipo: 'atividade',
       id: 'te13-u8-a1',
-      titulo: 'Equidade e responsabilidade — Êxodo 21:28–32',
-      enunciado: 'Um conselho usa a lei do boi que fere alguém para avaliar uma falha de manutenção já comunicada em um espaço administrado pela igreja.',
+      titulo: 'Equidade e responsabilidade — Êxodo 21:28–31',
+      enunciado: 'Um conselho usa a lei sobre a responsabilidade do dono de um boi perigoso para avaliar uma falha de manutenção já comunicada em um espaço administrado pela igreja.',
       itens: [
         'Compare o caso básico com o caso em que o dono já havia sido advertido.',
         'Enuncie a equidade da disposição e proponha duas ações concretas.',
