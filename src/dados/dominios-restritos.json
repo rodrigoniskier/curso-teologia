@@ -104,5 +104,12 @@
     "motivo": "A página institucional do Conselho de Ação Social abriu em verificação externa e respondeu HTTP 403 aos runners em 19/11, 07/12 e 11/12 de 2026.",
     "confirmadoEm": "2026-12-11",
     "comoVerificar": "Abrir a página em um navegador e conferir a seção CAS — Conselho de Ação Social."
+  },
+  {
+    "dominio": "www.americanenglish.org",
+    "urlExata": "https://www.americanenglish.org/resourcescollection/language-teaching-methods",
+    "motivo": "A coleção oficial que substitui o antigo PDF do Departamento de Estado abriu em verificação externa, inclusive com download do manual. A URL atual retornou HTTP 403 tanto no passe principal quanto na confirmação serial do runner em 11/12/2026. O endereço antigo do mesmo manual também devolveu 403 em execuções independentes de 19/11, 07/12 e 11/12.",
+    "confirmadoEm": "2026-12-11",
+    "comoVerificar": "Abrir Language Teaching Methods e conferir o guia de 1990 e o download do PDF na seção Downloadable Resources."
   }
 ]
