@@ -1,0 +1,362 @@
+[
+  {
+    "id": "te13-av1-q01",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Relato, exemplo e prescrição",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u1-textos-prescritivos-descritivos"
+    ],
+    "contexto": "Ao preparar a distribuição de auxílio, uma igreja lê Atos 6:1–7. A proposta é contratar sete pessoas para servir às mesas, pois a igreja de Jerusalém escolheu sete diante da queixa de que as viúvas helenistas eram esquecidas.",
+    "comando": "Identifique a conclusão que a narrativa sustenta com maior força.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A quantidade de escolhidos deve integrar o regulamento, conforme o procedimento aprovado pelos apóstolos.",
+        "justificativa": "A narrativa registra a quantidade naquele caso. Ela não a estende às demais congregações."
+      },
+      {
+        "letra": "B",
+        "texto": "A distribuição deve ser transferida a uma associação externa, conforme a divisão entre a oração e a assistência.",
+        "justificativa": "A atribuição do serviço a pessoas da comunidade não constitui transferência para uma entidade externa."
+      },
+      {
+        "letra": "C",
+        "texto": "A liderança deve responder à exclusão no atendimento e organizar responsáveis de modo adequado à sua congregação.",
+        "justificativa": "O procedimento concreto protege as viúvas e preserva as atribuições dos responsáveis. Essa finalidade sustenta a aplicação."
+      },
+      {
+        "letra": "D",
+        "texto": "A organização deve aguardar uma ordem equivalente à convocação apostólica antes de corrigir a falha.",
+        "justificativa": "O relato apresenta uma resposta à falha já identificada. Ele não condiciona o dever de justiça a uma revelação local."
+      },
+      {
+        "letra": "E",
+        "texto": "A organização deve manter a distribuição informal para evitar transformar uma descrição em mandamento.",
+        "justificativa": "Reconhecer a forma narrativa é compatível com aprender de como a liderança identificou e tratou uma falha concreta."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A organização em Jerusalém responde a uma falha real e tem forma histórica específica. O propósito que a cena comunica sustenta proteger pessoas negligenciadas e atribuir responsabilidade pelo serviço.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q02",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Círculo hermenêutico e função de uma passagem",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u2-metodo-historico-gramatical"
+    ],
+    "contexto": "Em Filipenses 2:5–11, Paulo descreve a humilhação e a exaltação de Cristo. A leitura de 2:1–4 evidencia um apelo para que os filipenses vivam em unidade e considerem os interesses dos outros.",
+    "comando": "Escolha o procedimento que explica a contribuição de 2:5–11 para o argumento da carta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Investigar os termos no seu contexto imediato e reler o apelo comunitário à luz da trajetória de Cristo.",
+        "justificativa": "Esse movimento entre partes e todo explica o conteúdo cristológico e sua função no apelo de Paulo."
+      },
+      {
+        "letra": "B",
+        "texto": "Construir a exposição com base na história lexical de cada termo antes de considerar o argumento de Paulo.",
+        "justificativa": "A história das palavras auxilia a investigação, mas o argumento local governa o uso de cada expressão."
+      },
+      {
+        "letra": "C",
+        "texto": "Explicar a exaltação apenas com base no que os leitores atuais já sabem sobre a doutrina de Cristo.",
+        "justificativa": "A doutrina serve à compreensão, e a passagem ainda precisa ser lida na sua função dentro da carta."
+      },
+      {
+        "letra": "D",
+        "texto": "Tomar a exortação dos versículos iniciais como prova de que a passagem subsequente trata apenas de ética.",
+        "justificativa": "A passagem fundamenta a obediência comunitária por meio de afirmações cristológicas decisivas."
+      },
+      {
+        "letra": "E",
+        "texto": "Restringir o exame a 2:5–11 para evitar que a exortação interfira no sentido das palavras.",
+        "justificativa": "O contexto próximo é evidência da finalidade daquela passagem no próprio argumento da carta."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "No círculo hermenêutico, a leitura do argumento ilumina a passagem e a passagem aprofunda a compreensão do todo. A exortação comunitária recebe sua forma a partir de Cristo.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q03",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Perguntas hermenêuticas e distinção de casos",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "te13-u3-perguntas-passos-hermeneuticos"
+    ],
+    "contexto": "Em 1 Coríntios 10:14–22, Paulo manda fugir da idolatria. Em 10:25, admite comprar carne no mercado sem perguntas de consciência. Em 10:28, orienta o convidado a se abster se alguém lhe disser que o alimento foi oferecido em sacrifício.",
+    "comando": "Selecione a pergunta que melhor organiza a investigação das três situações.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Qual das orientações preservou a versão anterior do argumento de Paulo?",
+        "justificativa": "A pergunta supõe versões concorrentes antes de examinar as diferenças de situação que Paulo apresenta."
+      },
+      {
+        "letra": "B",
+        "texto": "Quais cortes de carne eram permitidos pelas leis alimentares de Israel?",
+        "justificativa": "Os cortes de carne não explicam o contraste entre participação cultual, compra e efeito da informação no jantar."
+      },
+      {
+        "letra": "C",
+        "texto": "Qual recomendação se aplica à pessoa que sente repulsa pela origem da carne?",
+        "justificativa": "A repulsa pessoal não explica o peso dado à participação no culto e à consciência de outra pessoa."
+      },
+      {
+        "letra": "D",
+        "texto": "Qual das três instruções deve ser entendida como a regra quantitativamente mais frequente?",
+        "justificativa": "A frequência dos cenários não é apresentada como razão das orientações."
+      },
+      {
+        "letra": "E",
+        "texto": "Como o sentido do ato muda entre mesa cultual, compra comum e jantar em que o sacrifício é mencionado?",
+        "justificativa": "A pergunta abre caminho para explicar a comunhão cultual, a liberdade no mercado e a responsabilidade pela consciência de outro."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A interpretação distribui as afirmações pelos cenários definidos por Paulo e, a partir deles, demonstra como a proibição da idolatria e o exercício responsável da liberdade se articulam.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q04",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Fundamentação de uma leitura cristocêntrica",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u4-foco-cristocentrico"
+    ],
+    "contexto": "Em Números 21:4–9, Deus provê um meio pelo qual os israelitas picados podem viver. João 3:14–15 compara o levantamento da serpente ao levantamento do Filho do Homem e fala da vida eterna de quem nele crê.",
+    "comando": "Assinale a transição para Cristo com apoio mais direto nos dois textos.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A matéria do objeto corresponde, de modo verificável, à matéria na qual Jesus foi levantado.",
+        "justificativa": "A comparação de João não depende do material do objeto."
+      },
+      {
+        "letra": "B",
+        "texto": "A provisão de Deus para a vida do povo prepara a comparação que João aplica ao Filho do Homem e à vida eterna.",
+        "justificativa": "João explicita o levantamento e o resultado para quem crê. Essa formulação conserva a necessidade e a provisão presentes em Números."
+      },
+      {
+        "letra": "C",
+        "texto": "A associação com Cristo decorre principalmente de a serpente ser um objeto incomum.",
+        "justificativa": "Uma característica chamativa não estabelece o sentido da comparação, ao passo que João determina seus elementos."
+      },
+      {
+        "letra": "D",
+        "texto": "A cura no deserto e a vida eterna descrevem o mesmo resultado em dois vocabulários equivalentes.",
+        "justificativa": "A relação real entre as passagens comporta uma diferença no alcance da vida prometida."
+      },
+      {
+        "letra": "E",
+        "texto": "O destaque da passagem recai sobre a capacidade de Moisés de encontrar uma solução para a crise.",
+        "justificativa": "A iniciativa em Números é divina e a comparação em João culmina no Filho do Homem levantado."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A relação cristocêntrica é controlada pela comparação que João faz. A necessidade de vida e a provisão divina iluminam a passagem posterior, que aponta para vida eterna mediante a fé.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q05",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Ponto de vista, enredo e ironia dramática",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u5-genero-narrativo-1"
+    ],
+    "contexto": "Em Gênesis 37:31–35, os irmãos apresentam a túnica ensanguentada a Jacó. Ele reconhece a veste e conclui que José foi devorado. O leitor acompanhou a venda no episódio anterior.",
+    "comando": "Identifique o efeito que depende da distribuição de informação nessa cena.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A narrativa coloca em dúvida, para o leitor, se a venda ocorreu antes da chegada da túnica.",
+        "justificativa": "A sequência já forneceu ao leitor a informação necessária sobre a venda."
+      },
+      {
+        "letra": "B",
+        "texto": "A fala do pai fornece a interpretação autorizada do que ocorreu fora de sua vista.",
+        "justificativa": "A fala evidencia o que Jacó conclui. O relato anterior dá ao leitor elementos para avaliar essa conclusão."
+      },
+      {
+        "letra": "C",
+        "texto": "O observador identifica a causa imediata da perda da veste pela mesma evidência acessível a Jacó.",
+        "justificativa": "A assimetria da cena está precisamente nas informações adicionais que o leitor recebeu."
+      },
+      {
+        "letra": "D",
+        "texto": "O leitor reconhece o engano que está fora do campo de conhecimento de Jacó, o que intensifica o peso de seu luto.",
+        "justificativa": "A conclusão do pai é compreensível diante do objeto e é desmentida pelo que o leitor já sabe."
+      },
+      {
+        "letra": "E",
+        "texto": "O narrador esclarece verbalmente todas as motivações de cada irmão ao apresentar a túnica.",
+        "justificativa": "A narrativa permite reconhecer o engano por ações e sequência, com acesso limitado aos motivos individuais."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A ironia dramática nasce do desnível de informação. O leitor sabe que a túnica sustenta um engano, enquanto Jacó sofre diante da conclusão falsa a que foi conduzido.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q06",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Composição narrativa e desfecho canônico",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u6-genero-narrativo-2"
+    ],
+    "contexto": "Um expositor prepara uma aula sobre Rute 4. Ele lê o resgate, o casamento, o nascimento de Obede e a genealogia até Davi. Em Mateus 1:5–6, encontra Rute na genealogia de Jesus.",
+    "comando": "Selecione a interpretação que melhor explica a função do desfecho.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A preservação da casa de Noemi ganha alcance na linhagem davídica, retomada por Mateus na apresentação de Jesus.",
+        "justificativa": "A interpretação dá peso à restauração local e ao horizonte que a genealogia torna explícito."
+      },
+      {
+        "letra": "B",
+        "texto": "A genealogia substitui o problema inicial de fome e luto por uma discussão independente da narrativa.",
+        "justificativa": "A linha familiar nasce da resolução narrada e amplia sua importância."
+      },
+      {
+        "letra": "C",
+        "texto": "O objetivo principal da genealogia é estabelecer as etapas de um procedimento universal de casamento.",
+        "justificativa": "A genealogia identifica a descendência que leva a Davi. A negociação local tem função própria na trama."
+      },
+      {
+        "letra": "D",
+        "texto": "A ligação com Jesus depende de atribuir significado cristológico a cada ato realizado por Boaz na porta da cidade.",
+        "justificativa": "A linhagem já oferece apoio textual explícito, sem exigir uma correspondência para todos os atos de Boaz."
+      },
+      {
+        "letra": "E",
+        "texto": "A menção de Davi torna secundários os atos de acolhimento a Rute no desenrolar da narrativa.",
+        "justificativa": "A forma final do livro convida a ver a relação entre os atos locais e a continuidade histórica."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "O desfecho amplia a escala da história, da sobrevivência de uma família à linhagem de Davi. Mateus fornece o elo explícito com Jesus ao retomar os nomes dessa família.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q07",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 7,
+    "tipoItem": "resposta-unica",
+    "tema": "Atos e a releitura de um acontecimento fundador",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "te13-u7-genero-narrativo-3"
+    ],
+    "contexto": "Em Atos 10, Pedro anuncia Jesus na casa de Cornélio e os gentios recebem o Espírito. Em Atos 11, ele explica o que aconteceu em Jerusalém. Em Atos 15, a experiência volta à discussão sobre a circuncisão.",
+    "comando": "Determine qual conclusão é reforçada pela reapresentação do episódio.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O procedimento normal de recepção é exigir de cada candidato uma visão equivalente à de Cornélio.",
+        "justificativa": "O que a igreja reconhece é a obra de Deus entre os gentios, sem estabelecer a repetição dessas visões."
+      },
+      {
+        "letra": "B",
+        "texto": "O batismo em água deveria ser omitido quando há evidência da ação do Espírito.",
+        "justificativa": "Pedro ordena o batismo em Atos 10. A ordem dos acontecimentos sustenta outra conclusão no testemunho posterior."
+      },
+      {
+        "letra": "C",
+        "texto": "A recepção dos gentios se apoia na graça de Deus, confirmada no dom do Espírito e na purificação pela fé.",
+        "justificativa": "Pedro invoca a ação de Deus e a salvação pela graça para responder à exigência que estava em discussão."
+      },
+      {
+        "letra": "D",
+        "texto": "A convivência de judeus e gentios tornou-se possível porque Cornélio primeiro recebeu a circuncisão.",
+        "justificativa": "O ponto que gera a objeção é justamente a entrada na casa de incircuncisos."
+      },
+      {
+        "letra": "E",
+        "texto": "O concílio se limita a divulgar a experiência de Pedro sem fundamentar uma decisão mais ampla.",
+        "justificativa": "O testemunho é usado no debate, ao lado da contribuição de Tiago e de sua leitura dos profetas."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Os discursos posteriores mostram como a narrativa interpreta a própria expansão. A recepção dos gentios repousa na graça de Deus, fundamento que tem alcance eclesial para além das circunstâncias únicas do acontecimento.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av1-q08",
+    "disciplina": "TE13",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Lei judicial e equidade geral",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u8-lei"
+    ],
+    "contexto": "Em Êxodo 21:28–31, as consequências para o dono de um boi que causa a morte de uma pessoa mudam quando ele já fora advertido e deixou de contê-lo. Uma comunidade recebe aviso documentado sobre uma estrutura perigosa num espaço que administra.",
+    "comando": "Escolha a aplicação que preserva a equidade da disposição.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Conservar a sanção israelita e apenas trocar a referência ao animal pela estrutura perigosa.",
+        "justificativa": "A equidade pode orientar a responsabilidade sem importar a sanção da jurisdição de Israel."
+      },
+      {
+        "letra": "B",
+        "texto": "Intervir somente depois de um dano efetivo, quando será possível comparar as consequências.",
+        "justificativa": "O aviso anterior é justamente um elemento que fundamenta o dever de prevenir o dano."
+      },
+      {
+        "letra": "C",
+        "texto": "Atribuir a mesma responsabilidade a todas as pessoas que frequentam o local.",
+        "justificativa": "A analogia exige examinar quem conheceu o risco, tinha dever de cuidado e podia tomar providências."
+      },
+      {
+        "letra": "D",
+        "texto": "Tratar o aviso anterior como irrelevante diante do dever geral de cuidado.",
+        "justificativa": "O conhecimento do risco é um componente explícito da diferenciação dos casos."
+      },
+      {
+        "letra": "E",
+        "texto": "Providenciar a contenção imediata do risco e verificar o conhecimento e a capacidade de agir dos responsáveis.",
+        "justificativa": "Essa aplicação preserva a responsabilidade por risco conhecido e diferencia as condutas segundo o poder de agir."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A forma judicial antiga protege contra danos previsíveis sob responsabilidade de alguém. A obrigação contemporânea derivada do caso é agir concretamente diante do risco conhecido, com responsabilidades demonstráveis.",
+    "atualizadoEm": "2026-12-11"
+  }
+]
