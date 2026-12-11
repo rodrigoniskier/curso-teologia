@@ -358,5 +358,320 @@
     "gabarito": "E",
     "justificativa": "A forma judicial antiga protege contra danos previsíveis sob responsabilidade de alguém. A obrigação contemporânea derivada do caso é agir concretamente diante do risco conhecido, com responsabilidades demonstráveis.",
     "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q01",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Oráculo, falsa segurança e responsabilidade pactual",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u9-profecia-1"
+    ],
+    "contexto": "Em Jeremias 7:1–15, pessoas entram no templo para adorar e repetem palavras de confiança no santuário. O oráculo menciona práticas de opressão e lembra o destino de Siló.",
+    "comando": "Identifique como a referência a Siló contribui para o argumento.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Descreve o procedimento litúrgico que a comunidade deve reproduzir no templo de Jerusalém.",
+        "justificativa": "A referência diz respeito ao que ocorreu com o lugar de culto e funciona como advertência."
+      },
+      {
+        "letra": "B",
+        "texto": "Demonstra que o juízo atingiria primeiro os estrangeiros que ameaçavam a cidade.",
+        "justificativa": "O oráculo dirige a advertência ao povo que confia no santuário enquanto pratica injustiça."
+      },
+      {
+        "letra": "C",
+        "texto": "Explica por que toda a prestação de culto deveria voltar à localidade de Siló.",
+        "justificativa": "O texto usa o lugar como precedente e não prescreve a mudança de sede do culto."
+      },
+      {
+        "letra": "D",
+        "texto": "Mostra que a existência de um lugar de culto não impede o juízo de Deus sobre um povo que desobedece.",
+        "justificativa": "O precedente de Siló desfaz a falsa segurança e sustenta o chamado a corrigir práticas concretas."
+      },
+      {
+        "letra": "E",
+        "texto": "Fixa a data e o instrumento político exato da destruição de Jerusalém.",
+        "justificativa": "A função demonstrável da referência é a advertência pactual, e não o cálculo de data ou instrumento do juízo."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O profeta invoca um precedente de juízo para responder à confiança depositada no templo. A acusação une culto e conduta, e a aplicação começa por identificar a falsa segurança e a injustiça que ela encobre.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q02",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Promessa profética e argumento de cumprimento",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u10-profecia-2"
+    ],
+    "contexto": "Em Jeremias 31:31–34, Deus promete uma nova aliança e o perdão da iniquidade. Em Hebreus 10:11–18, a citação da promessa aparece após a comparação entre ofertas repetidas e o sacrifício único de Cristo.",
+    "comando": "Selecione a conclusão que decorre do uso do oráculo em Hebreus.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A periodicidade dos sacrifícios é ampliada por uma nova etapa de ofertas após a ascensão.",
+        "justificativa": "A passagem apresenta a oferta de Cristo como única e conclui pela dispensa de novas ofertas pelo pecado onde há remissão."
+      },
+      {
+        "letra": "B",
+        "texto": "O perdão anunciado em Jeremias fundamenta a conclusão de Hebreus sobre a suficiência da oferta de Cristo.",
+        "justificativa": "O texto cita a promessa de remissão e usa essa promessa para explicar a eficácia da oferta única."
+      },
+      {
+        "letra": "C",
+        "texto": "A menção da lei no coração prova que a promessa trata exclusivamente da memorização individual.",
+        "justificativa": "O oráculo inclui perdão, transformação e restauração do relacionamento com Deus, elementos mais amplos do que uma prática de memória."
+      },
+      {
+        "letra": "D",
+        "texto": "A identificação de Israel e Judá perde sua função para a interpretação do oráculo de Jeremias.",
+        "justificativa": "A interpretação deve conservar os destinatários históricos da promessa antes de demonstrar a recepção em Hebreus."
+      },
+      {
+        "letra": "E",
+        "texto": "O perdão é apenas futuro, por isso o texto adia a confiança no acesso a Deus.",
+        "justificativa": "A exortação de Hebreus 10:19–25 trata o acesso presente como consequência da obra sacerdotal de Cristo."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "O autor relaciona a remissão prometida à oferta já realizada por Cristo e deriva dela o acesso confiante da comunidade. A conclusão depende de como a citação funciona dentro do argumento.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q03",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 11,
+    "tipoItem": "resposta-unica",
+    "tema": "Imagens correlatas na poesia bíblica",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u11-literatura-poetica"
+    ],
+    "contexto": "Salmos 46:1–7 contrapõe águas agitadas e montes abalados ao rio que alegra a cidade de Deus. O poema também passa do tumulto das nações à afirmação de que o Senhor está com seu povo.",
+    "comando": "Escolha a interpretação que explica melhor o efeito do arranjo poético.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "As imagens descrevem apenas a topografia da cidade, e o movimento do poema depende de localizá-la num mapa.",
+        "justificativa": "O cenário pode ter referências históricas. A sequência de imagens e a declaração sobre a presença de Deus governam o efeito poético."
+      },
+      {
+        "letra": "B",
+        "texto": "A agitação e o rio exprimem a mesma ameaça em duas fases do poema.",
+        "justificativa": "As águas têm efeitos contrastantes. A agitação ameaça, enquanto o rio alegra a cidade."
+      },
+      {
+        "letra": "C",
+        "texto": "O contraste entre ameaça e segurança dá forma à confiança na presença de Deus em meio à instabilidade.",
+        "justificativa": "A segurança depende da presença divina destacada no próprio salmo, e a organização das imagens torna audível essa confiança."
+      },
+      {
+        "letra": "D",
+        "texto": "A imagem do rio assegura imunidade material às pessoas que têm confiança suficiente.",
+        "justificativa": "A preservação da cidade na visão poética comunica a segurança fundada em Deus sem estabelecer uma promessa individual de imunidade."
+      },
+      {
+        "letra": "E",
+        "texto": "O poema ensina que seus ouvintes devem evitar toda convivência com quem vive fora da cidade.",
+        "justificativa": "O texto centra sua mensagem no Senhor como refúgio. A imagem da cidade não fundamenta a conclusão proposta."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "O poeta emprega imagens de água com funções distintas para ensinar a confiança na presença de Deus. A leitura ganha precisão quando explica o efeito da sequência e da oposição entre as imagens.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q04",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 12,
+    "tipoItem": "resposta-unica",
+    "tema": "Sabedoria, circunstâncias e diagnóstico pastoral",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u12-literatura-sapiencial"
+    ],
+    "contexto": "Uma família acompanhada pela igreja perdeu sua renda. Um visitante cita Jó 4:7–8 e usa a dificuldade econômica como evidência de um pecado específico, embora desconheça o caso.",
+    "comando": "Escolha o procedimento que melhor corresponde à leitura do livro de Jó.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Considerar a fala de Elifaz dentro do livro, suspender o diagnóstico sem evidências e ouvir a família para identificar necessidades concretas.",
+        "justificativa": "O prólogo e a censura aos amigos em 42:7–9 dão base para reavaliar a aplicação da máxima ao caso."
+      },
+      {
+        "letra": "B",
+        "texto": "Confirmar o diagnóstico porque o discurso de Elifaz está preservado na Escritura.",
+        "justificativa": "A presença de um discurso na obra não dispensa observar quem fala e como o narrador e Deus o avaliam."
+      },
+      {
+        "letra": "C",
+        "texto": "Concluir que a família tem a mesma integridade de Jó, antes de ouvi-la.",
+        "justificativa": "A comparação com Jó limita inferências indevidas. Ela não substitui a investigação dos fatos da família."
+      },
+      {
+        "letra": "D",
+        "texto": "Fazer do capítulo 42 uma promessa de restituição imediata do emprego.",
+        "justificativa": "O relato do desfecho de Jó não fornece garantia temporal sobre outro caso."
+      },
+      {
+        "letra": "E",
+        "texto": "Excluir perguntas sobre conduta mesmo quando surgirem evidências pertinentes.",
+        "justificativa": "A correção de um diagnóstico sem evidência é compatível com tratar responsavelmente de conduta identificada."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Os amigos empregam uma regularidade moral como diagnóstico de um caso que desconhecem. O livro orienta o leitor a distinguir a relação geral entre escolhas e consequências do juízo sobre o sofrimento de uma pessoa concreta.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q05",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 13,
+    "tipoItem": "resposta-unica",
+    "tema": "Estrutura e alcance comunitário da graça",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te13-u13-literatura-epistolar-1"
+    ],
+    "contexto": "Uma aula apresenta Efésios 2:1–10 como passagem da morte para a vida e deixa de ler 2:11–22. A congregação está discutindo como receber grupos que historicamente têm pouca convivência.",
+    "comando": "Identifique o que o segundo parágrafo acrescenta à exposição.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acrescenta um requisito étnico para que os gentios sejam aceitos.",
+        "justificativa": "A passagem descreve gentios aproximados pela obra de Cristo e reunidos no mesmo corpo."
+      },
+      {
+        "letra": "B",
+        "texto": "Apresenta as boas obras como pré-condição da nova relação com Deus.",
+        "justificativa": "A iniciativa da salvação aparece como graça, e as boas obras como finalidade da nova criação."
+      },
+      {
+        "letra": "C",
+        "texto": "Substitui a relação com Deus por uma estratégia de convivência entre povos.",
+        "justificativa": "A paz inclui reconciliação com Deus e reunião dos que estavam separados, ambas relacionadas à obra de Cristo."
+      },
+      {
+        "letra": "D",
+        "texto": "Mostra que a nova vida concedida pela graça tem forma comunitária na reconciliação e pertença em Cristo.",
+        "justificativa": "As imagens de cidadania, família e edifício tornam visível a dimensão comunitária que o segundo parágrafo desenvolve."
+      },
+      {
+        "letra": "E",
+        "texto": "Limita o acesso dos grupos ao Pai a formas distintas de mediação.",
+        "justificativa": "Em 2:18, o acesso de ambos é apresentado por meio de Cristo em um Espírito."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O segundo parágrafo amplia a exposição da salvação ao apresentar sua expressão comunitária. A igreja pode avaliar suas barreiras de convivência à luz da reconciliação realizada por Cristo.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q06",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 14,
+    "tipoItem": "resposta-unica",
+    "tema": "Ocasionalidade, prática e integridade",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "te13-u14-literatura-epistolar-2"
+    ],
+    "contexto": "Em 1 Coríntios 16:1–4, Paulo orienta a preparação regular de uma coleta, conforme a prosperidade de cada um, e prevê o envio por pessoas aprovadas. A igreja local planeja usar transferências digitais.",
+    "comando": "Selecione a aplicação que conserva os deveres que a passagem fundamenta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Medir a fidelidade de cada pessoa pela igualdade do valor doado.",
+        "justificativa": "A instrução ajusta a contribuição à prosperidade de cada um, em vez de fixar uma quantia comum."
+      },
+      {
+        "letra": "B",
+        "texto": "Escolher a pessoa responsável pelo envio depois que a oferta já chegar ao destinatário.",
+        "justificativa": "A aprovação dos representantes antecede a entrega e faz parte da responsabilidade da comunidade."
+      },
+      {
+        "letra": "C",
+        "texto": "Delegar toda a operação a uma única pessoa, considerando suficiente o registro interno do nome do responsável.",
+        "justificativa": "A aprovação de representantes e a destinação da oferta sustentam acompanhamento e controle em vez de uma simples identificação interna."
+      },
+      {
+        "letra": "D",
+        "texto": "Transferir a oferta apenas diante de um pedido de emergência e dispensar a preparação regular.",
+        "justificativa": "A orientação de preparar a coleta previamente sustenta a regularidade que a alternativa dispensa."
+      },
+      {
+        "letra": "E",
+        "texto": "Planejar contribuições regulares e proporcionais, com responsáveis aprovados e prestação de contas adequada ao meio usado.",
+        "justificativa": "A adoção de transferência digital é compatível com os deveres de preparação, proporcionalidade e representação que Paulo estabelece."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A aplicação parte do procedimento apostólico, identifica o dever que ele cumpre e conserva esse dever no novo mecanismo de contribuição. A integridade da administração é central à transferência.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "te13-av2-q07",
+    "disciplina": "TE13",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "Visão apocalíptica e interpretação interna",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "te13-u15-literatura-apocaliptica"
+    ],
+    "contexto": "Em Apocalipse 5:5–10, João ouve que o Leão venceu, vê um Cordeiro de pé como morto e escuta o cântico que explica por que ele é digno de abrir o livro.",
+    "comando": "Escolha a leitura que dá conta do que João ouve, vê e escuta no cântico.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A aparição do Cordeiro interrompe a narrativa da vitória do Leão para introduzir um personagem sem relação com ela.",
+        "justificativa": "A relação entre o anúncio, a visão e o cântico é necessária para explicar a mesma cena de vitória."
+      },
+      {
+        "letra": "B",
+        "texto": "A passagem apresenta o vencedor anunciado como o Cordeiro, cuja obra sacrificial fundamenta sua dignidade.",
+        "justificativa": "O cântico interpreta a figura por meio do sangue com que o Cordeiro adquire para Deus pessoas de muitos povos."
+      },
+      {
+        "letra": "C",
+        "texto": "O cântico localiza a vitória apenas num juízo futuro e desvincula dela a morte do Cordeiro.",
+        "justificativa": "A formulação do cântico fundamenta a dignidade na obra sacrificial mencionada no contexto."
+      },
+      {
+        "letra": "D",
+        "texto": "A imagem ensina que a vitória se mede pelo domínio militar que os ouvintes conseguem exercer.",
+        "justificativa": "O texto apresenta a vitória do Cordeiro no registro da morte sacrificial e da aquisição de um povo para Deus."
+      },
+      {
+        "letra": "E",
+        "texto": "A função principal das duas figuras é permitir a contagem dos eventos que virão depois da abertura do livro.",
+        "justificativa": "Os versículos 5–10 se concentram na identidade e na dignidade de quem pode abrir o livro."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "O anúncio orienta a expectativa de vitória, a visão apresenta o Cordeiro e o cântico interpreta a cena. O leitor deve deixar essa explicação interna governar a leitura das imagens.",
+    "atualizadoEm": "2026-12-11"
   }
 ]
