@@ -1,7 +1,7 @@
 /**
  * Encontra a exceção de auditoria aplicável a uma URL.
  *
- * Regras sem `urlPrefixo` continuam abrangendo o domínio e seus subdomínios.
+ * Sem URL exata ou prefixo, a regra abrange o domínio e seus subdomínios.
  * Quando o prefixo é informado, ele restringe também protocolo, host, porta e
  * início do caminho. Isso impede que uma exceção estreita (por exemplo,
  * Gov.br/IPHAN) silencie falhas de todo o restante do mesmo domínio.
@@ -20,6 +20,7 @@ export function encontrarRestricao(url, restricoes) {
       destino.hostname.endsWith(`.${restricao.dominio}`);
 
     if (!dominioCorresponde) return false;
+    if (restricao.urlExata) return destino.href === restricao.urlExata;
     if (!restricao.urlPrefixo) return true;
 
     let prefixo;

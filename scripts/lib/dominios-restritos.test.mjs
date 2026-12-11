@@ -50,3 +50,11 @@ test('ignora URLs e prefixos inválidos com segurança', () => {
     undefined,
   );
 });
+
+test('restringe a exceção da página inicial à URL exata', () => {
+  const regra = { dominio: 'www.ipb.org.br', urlExata: 'https://www.ipb.org.br/' };
+  assert.equal(encontrarRestricao('https://www.ipb.org.br/', [regra]), regra);
+  assert.equal(encontrarRestricao('https://www.ipb.org.br/arquivo.pdf', [regra]), undefined);
+  assert.equal(encontrarRestricao('https://www.ipb.org.br/?outra-pagina', [regra]), undefined);
+  assert.equal(encontrarRestricao('http://www.ipb.org.br/', [regra]), undefined);
+});
