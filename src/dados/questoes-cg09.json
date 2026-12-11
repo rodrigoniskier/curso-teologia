@@ -1,0 +1,362 @@
+[
+  {
+    "id": "cg09-av1-q01",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Testemunho e atribuição entre os pré-socráticos",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u1-pre-socraticos"
+    ],
+    "contexto": "Um professor usa Metafísica I.3, na qual Aristóteles atribui a Tales a água como princípio e sugere razões que teriam levado a essa escolha. Na mesma aula, apresenta rarefação e condensação no relato sobre Anaxímenes.",
+    "comando": "Escolha a formulação historicamente mais responsável.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tales deixou uma explicação escrita sobre a umidade das sementes, e Aristóteles resume diretamente esse documento.",
+        "justificativa": "O relato disponível permite identificar a tese atribuída a Tales e as razões conjecturadas por Aristóteles. A existência desse escrito não foi demonstrada."
+      },
+      {
+        "letra": "B",
+        "texto": "A tese sobre a água é atribuída a Tales, e a explicação ligada à umidade é uma conjectura de Aristóteles.",
+        "justificativa": "A formulação distingue a tese transmitida da razão apresentada pelo testemunho posterior."
+      },
+      {
+        "letra": "C",
+        "texto": "Tales e Anaxímenes explicavam as mudanças pelo mesmo mecanismo de condensação e rarefação.",
+        "justificativa": "O mecanismo aparece relacionado a Anaxímenes. A passagem citada não o atribui a Tales."
+      },
+      {
+        "letra": "D",
+        "texto": "O testemunho aristotélico determina cronologicamente a passagem de uma cosmologia à outra.",
+        "justificativa": "Um testemunho sobre doutrinas diferentes não estabelece por si só essa cronologia."
+      },
+      {
+        "letra": "E",
+        "texto": "Ambas as teorias tratam apenas da origem no tempo, sem propor uma unidade explicativa.",
+        "justificativa": "A busca de um princípio tem alcance explicativo. O mecanismo atribuído a Anaxímenes também se refere às mudanças."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A distinção entre atribuir uma tese, reconstruir suas razões e dispor de um escrito do autor é indispensável na leitura dos pré-socráticos.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q02",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Exame socrático e força da refutação",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u2-socrates"
+    ],
+    "contexto": "Na Apologia, Meleto atribui a Sócrates a corrupção dos jovens e aceita que muitos outros os tornam melhores. Sócrates pergunta se essa distribuição de competência faz sentido e introduz o exemplo do trato de cavalos.",
+    "comando": "Determine o alcance mais preciso do exemplo na discussão.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Demonstra diretamente que Sócrates produziu benefícios concretos para todos os seus ouvintes.",
+        "justificativa": "A analogia testa uma premissa da acusação. Ela não apresenta dados sobre cada ouvinte."
+      },
+      {
+        "letra": "B",
+        "texto": "Expõe a autoridade de Meleto como especialista na formação dos jovens.",
+        "justificativa": "O interrogatório pede que Meleto justifique a competência formativa que distribui a quase toda a sociedade."
+      },
+      {
+        "letra": "C",
+        "texto": "Estabelece que o cuidado de cavalos e o ensino humano exigem exatamente a mesma formação.",
+        "justificativa": "A analogia só depende de semelhança no aspecto em exame. Sua validade deve ser discutida."
+      },
+      {
+        "letra": "D",
+        "texto": "Questiona a plausibilidade da atribuição de competência educativa a quase todos e convida a examinar a pertinência da analogia.",
+        "justificativa": "A comparação torna visível uma dificuldade nas premissas de Meleto. A conclusão sobre a acusação requer evidências adicionais."
+      },
+      {
+        "letra": "E",
+        "texto": "Transfere a decisão sobre a acusação de Sócrates para o oráculo de Delfos.",
+        "justificativa": "Nesse momento da Apologia, Sócrates interroga o acusador sobre a educação dos jovens."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O elenchos põe em exame a consistência ou o alcance de uma pretensão. A comparação com cavalos abre uma dificuldade para a acusação sem esgotar a prova da inocência.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q03",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Educação cívica no Protágoras",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u3-sofistas"
+    ],
+    "contexto": "No Protágoras, o mito atribui a distribuição de respeito e justiça a todos os integrantes da cidade. O discurso que segue menciona educação familiar, correção das faltas e leis.",
+    "comando": "Identifique a relação que sustenta a defesa do ensino da virtude.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A participação comum na justiça é compatível com graus diferentes de formação e aperfeiçoamento pela instrução.",
+        "justificativa": "O mito justifica a participação ampla. A sequência explica por que uma capacidade comum ainda requer educação e exercício."
+      },
+      {
+        "letra": "B",
+        "texto": "A justiça é distribuída somente aos educadores, como ocorre com técnicas especializadas.",
+        "justificativa": "A distribuição ampla da justiça é justamente o que o relato distingue da especialização dos ofícios."
+      },
+      {
+        "letra": "C",
+        "texto": "A correção das faltas prova que a virtude cívica já chega completa a todos.",
+        "justificativa": "A presença de correção e de leis serve ao argumento de que as capacidades podem ser formadas."
+      },
+      {
+        "letra": "D",
+        "texto": "O mito dispensa a ação das instituições porque atribui a justiça a Zeus.",
+        "justificativa": "O discurso inclui explicitamente a atuação educativa de instituições e famílias."
+      },
+      {
+        "letra": "E",
+        "texto": "O debate resolve a questão mostrando que justiça e competência técnica são habilidades do mesmo tipo.",
+        "justificativa": "A distinção entre ambas ajuda Protágoras a explicar a participação cívica e a instrução."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "O caráter necessário e comum de certas capacidades cívicas é o ponto de partida do argumento. O ensino, o exemplo e a correção ajudam a desenvolvê-las.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q04",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Conhecimento e exame de pressupostos em Platão",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "cg09-u4-platao-conhecimento"
+    ],
+    "contexto": "Na República VI, a linha dividida atribui ao raciocínio matemático o uso de hipóteses e de figuras visíveis. Em seguida, apresenta a dialética como investigação que procura ir além das hipóteses tomadas como pontos de partida.",
+    "comando": "Selecione a distinção que o texto sustenta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O raciocínio matemático fica no nível das sombras por empregar diagramas durante a investigação.",
+        "justificativa": "O uso de figuras é compatível com uma investigação inteligível. Elas servem de apoio para pensar objetos que não se confundem com o desenho."
+      },
+      {
+        "letra": "B",
+        "texto": "A dialética dispensa qualquer ponto de partida e começa pela percepção dos objetos sensíveis.",
+        "justificativa": "A dialética examina as hipóteses como pontos de partida. Na passagem, seu fim é procurar um fundamento inteligível."
+      },
+      {
+        "letra": "C",
+        "texto": "O raciocínio matemático opera a partir das hipóteses, enquanto a dialética interroga seu fundamento.",
+        "justificativa": "A distinção considera o papel das hipóteses e o alcance de cada procedimento."
+      },
+      {
+        "letra": "D",
+        "texto": "A dialética se distingue da matemática apenas pelo tema que interessa ao público.",
+        "justificativa": "A passagem distingue modos de investigar, em especial pelo tratamento de seus pressupostos."
+      },
+      {
+        "letra": "E",
+        "texto": "As figuras desempenham a mesma função que o princípio buscado pela dialética.",
+        "justificativa": "Figuras auxiliam a investigação. O princípio procurado diz respeito ao fundamento das hipóteses que organizam a investigação."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A linha dividida ensina a perguntar em que nível se dá o conhecimento e de que dependem seus procedimentos. A diferença central está no tratamento dos pressupostos.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q05",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Justiça e vantagem no desafio de Glauco",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u5-platao-justica-politica"
+    ],
+    "contexto": "No livro II da República, Glauco apresenta a história do anel que permite ao portador agir sem ser visto. Um leitor observa que a proposta remove a ameaça de ser descoberto.",
+    "comando": "Identifique o problema filosófico que o relato deixa em primeiro plano.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Como estabelecer que objetos capazes de tornar alguém invisível podem realmente existir.",
+        "justificativa": "A possibilidade imaginada testa uma tese moral. A existência física do objeto não é parte dessa demonstração."
+      },
+      {
+        "letra": "B",
+        "texto": "Qual punição a cidade deve aplicar a quem agiu sem testemunhas públicas.",
+        "justificativa": "O experimento exige investigar o valor da justiça sob condições de impunidade, antes da discussão de uma sanção."
+      },
+      {
+        "letra": "C",
+        "texto": "Como cultivar a reputação de pessoa justa para conservar o prestígio político.",
+        "justificativa": "A reputação é justamente um elemento que a situação proposta procura separar da justiça efetiva."
+      },
+      {
+        "letra": "D",
+        "texto": "Por que uma injustiça desconhecida dos outros deixa de produzir efeitos para quem a pratica.",
+        "justificativa": "O exemplo põe essa ideia em debate. A discussão posterior examina a desordem da alma do agente."
+      },
+      {
+        "letra": "E",
+        "texto": "Por que agir com justiça vale a pena quando as vantagens de parecer justo podem ser preservadas pelo injusto.",
+        "justificativa": "Glauco busca uma razão para preferir ser justo, mesmo quando recompensas e sanções externas não decidem a questão."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "O desafio isola o bem de ser justo do proveito de parecer justo. A resposta platônica investiga o que a justiça e a injustiça fazem àquele que age.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q06",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Causas na explicação aristotélica",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u6-aristoteles-natureza-metafisica"
+    ],
+    "contexto": "Uma equipe projeta uma sala de leitura com mesas acessíveis, área silenciosa e iluminação uniforme. Alguém descreve os materiais, a planta e a execução da obra. Outra pessoa pergunta por que a sala foi organizada desse modo.",
+    "comando": "Identifique a explicação que responde à pergunta no sentido de causa final.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Descrever os tipos de madeira, vidro e metal empregados nos móveis.",
+        "justificativa": "Os componentes de que os móveis são feitos dizem respeito à causa material."
+      },
+      {
+        "letra": "B",
+        "texto": "Relacionar a organização da sala ao propósito de permitir leitura silenciosa e acesso dos usuários.",
+        "justificativa": "O propósito mostra em vista de que a sala foi organizada daquela forma."
+      },
+      {
+        "letra": "C",
+        "texto": "Identificar a equipe e as ferramentas que produziram a reforma.",
+        "justificativa": "Equipe e ferramentas dizem respeito ao princípio da mudança e à execução."
+      },
+      {
+        "letra": "D",
+        "texto": "Classificar o estado anterior como a potencialidade física de receber as novas instalações.",
+        "justificativa": "A comparação entre possibilidade e realização ajuda a descrever a mudança. Ela ainda não indica o fim da organização."
+      },
+      {
+        "letra": "E",
+        "texto": "Apresentar o desenho que registra a disposição dos móveis e dos acessos.",
+        "justificativa": "O desenho esclarece a configuração. A finalidade explica por que essa configuração foi escolhida."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Perguntar pela finalidade é perguntar em vista de que um processo ou uma configuração foi realizado. Esse aspecto se articula com as demais explicações e pode ser distinguido delas.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q07",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 7,
+    "tipoItem": "resposta-unica",
+    "tema": "Virtude, meio e prudência em Aristóteles",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u7-aristoteles-etica-virtude"
+    ],
+    "contexto": "Um dirigente precisa responder a uma situação perigosa. Um colega propõe calcular a média entre enfrentar qualquer risco e evitar todo risco. Outro considera quais pessoas estão expostas, o fim da ação e o auxílio disponível.",
+    "comando": "Escolha a análise mais fiel à doutrina aristotélica do meio.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A média aritmética identifica a conduta virtuosa se os extremos puderem ser medidos.",
+        "justificativa": "O meio moral depende da situação e da razão. Ele não resulta da simples média de quantidades."
+      },
+      {
+        "letra": "B",
+        "texto": "A coragem é obtida sempre que a pessoa sente menos medo que o grupo.",
+        "justificativa": "O grau de medo dos demais não determina o que é adequado ao perigo ou ao fim em jogo."
+      },
+      {
+        "letra": "C",
+        "texto": "A prudência se limita a repetir a regra que funcionou em um caso semelhante.",
+        "justificativa": "A experiência é relevante, mas a prudência precisa discernir o particular e o que muda no novo caso."
+      },
+      {
+        "letra": "D",
+        "texto": "A escolha corajosa requer avaliar razões, perigos e circunstâncias, reconhecendo a possibilidade de omissão e temeridade.",
+        "justificativa": "A virtude procura a resposta adequada ao caso à luz do fim e do juízo prudente."
+      },
+      {
+        "letra": "E",
+        "texto": "A existência de um fim digno autoriza enfrentar todo perigo que possa contribuir para ele.",
+        "justificativa": "A qualidade do fim também exige avaliar a proporcionalidade da ação e os riscos reais."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O meio é relativo à situação, e não uma medida fixa de intensidade. A prudência ajuda a identificar a ação adequada a um fim digno, diante das circunstâncias concretas.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av1-q08",
+    "disciplina": "CG09",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Escolas helenísticas e suspensão do juízo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u8-helenismo"
+    ],
+    "contexto": "Diante de uma questão difícil, uma pessoa identifica argumentos aparentemente equivalentes a favor de duas teses contrárias. Ela continua agindo a partir do que aparece no cotidiano e suspende sua adesão às teses em disputa.",
+    "comando": "Identifique a aproximação filosófica descrita.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A disciplina estoica, cujo critério é entregar a decisão à tese defendida com menor intensidade emocional.",
+        "justificativa": "A disciplina estoica examina juízos e ações segundo a razão e a virtude. A descrição destaca outro procedimento."
+      },
+      {
+        "letra": "B",
+        "texto": "A seleção epicurista de prazeres conforme sua necessidade.",
+        "justificativa": "A seleção epicurista trata de desejos, prazer e perturbação. No caso, o foco é o assentimento diante de razões opostas."
+      },
+      {
+        "letra": "C",
+        "texto": "A suspensão pirrônica do juízo, compatível com seguir as aparências na vida cotidiana.",
+        "justificativa": "O caso descreve a suspensão após a aparente força equivalente dos argumentos sem abandonar a ação ordinária."
+      },
+      {
+        "letra": "D",
+        "texto": "A síntese eclética, pois a equivalência dos argumentos demonstra sua compatibilidade.",
+        "justificativa": "A equivalência percebida não prova compatibilidade, e a pessoa explicitamente suspende o assentimento."
+      },
+      {
+        "letra": "E",
+        "texto": "A afirmação dogmática de que todas as formas de conhecimento são impossíveis.",
+        "justificativa": "O relato descreve suspensão sobre as teses propostas e não conclui pela impossibilidade universal de conhecer."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Na tradição pirrônica, a aparente equivalência de razões pode levar à suspensão do juízo. A conduta conforme as aparências permanece possível mesmo quando o assentimento teórico é suspenso.",
+    "atualizadoEm": "2026-12-11"
+  }
+]
