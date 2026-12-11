@@ -83,5 +83,33 @@
     "motivo": "A consulta oficial de normas da Receita Federal permaneceu acessível fora do runner, mas terminou em UND_ERR_CONNECT_TIMEOUT no passe principal e na confirmação serial em execuções consecutivas do GitHub Actions. A exceção fica restrita à rota de consulta do SIJUT2, sem isentar outras páginas da Receita.",
     "confirmadoEm": "2026-09-10",
     "comoVerificar": "Abrir em navegador comum a consulta SIJUT2 da Receita Federal e pesquisar o termo 971/09, confirmando o carregamento da base normativa. Reavaliar periodicamente."
+  },
+  {
+    "dominio": "www.ipb.org.br",
+    "urlExata": "https://www.ipb.org.br/",
+    "motivo": "A página inicial oficial da IPB abriu em verificação externa, mas respondeu HTTP 403 aos runners em 19/11, 07/12 e 11/12 de 2026. A regra vale somente para a página inicial.",
+    "confirmadoEm": "2026-12-11",
+    "comoVerificar": "Abrir o portal oficial da IPB em um navegador e conferir a página inicial."
+  },
+  {
+    "dominio": "www.ipb.org.br",
+    "urlExata": "https://www.ipb.org.br/sobre-a-ipb",
+    "motivo": "A página institucional da IPB está acessível em verificação externa e respondeu HTTP 403 aos runners em 19/11, 07/12 e 11/12 de 2026.",
+    "confirmadoEm": "2026-12-11",
+    "comoVerificar": "Abrir a página em um navegador e conferir a seção O que é IPB."
+  },
+  {
+    "dominio": "www.ipb.org.br",
+    "urlExata": "https://www.ipb.org.br/conselho-acao-social",
+    "motivo": "A página institucional do Conselho de Ação Social abriu em verificação externa e respondeu HTTP 403 aos runners em 19/11, 07/12 e 11/12 de 2026.",
+    "confirmadoEm": "2026-12-11",
+    "comoVerificar": "Abrir a página em um navegador e conferir a seção CAS — Conselho de Ação Social."
+  },
+  {
+    "dominio": "www.americanenglish.org",
+    "urlExata": "https://www.americanenglish.org/resourcescollection/language-teaching-methods",
+    "motivo": "A coleção oficial que substitui o antigo PDF do Departamento de Estado abriu em verificação externa, inclusive com download do manual. A URL atual retornou HTTP 403 tanto no passe principal quanto na confirmação serial do runner em 11/12/2026. O endereço antigo do mesmo manual também devolveu 403 em execuções independentes de 19/11, 07/12 e 11/12.",
+    "confirmadoEm": "2026-12-11",
+    "comoVerificar": "Abrir Language Teaching Methods e conferir o guia de 1990 e o download do PDF na seção Downloadable Resources."
   }
 ]
