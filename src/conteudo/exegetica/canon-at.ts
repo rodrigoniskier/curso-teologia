@@ -5,10 +5,10 @@ export const canonAT: Verbete = {
   disciplina: 'TE01',
   unidade: 5,
   titulo: 'A Formação do Cânon do Antigo Testamento',
-  subtitulo: 'Quem decidiu quais livros são Escritura — e por que a pergunta está mal feita',
+  subtitulo: 'A organização dos livros, os testemunhos antigos e o que as igrejas reconhecem como Escritura',
   objetivo:
     'Ao final, você saberá a diferença entre canonicidade e reconhecimento, a estrutura tríplice do cânon hebraico e o que ela implica, por que os antilegômenas foram discutidos, e qual é de fato o argumento reformado contra os apócrifos.',
-  atualizadoEm: '2026-08-14',
+  atualizadoEm: '2026-12-12',
   verMais: ['ts01-inspiracao', 'te12-hermeneutica'],
   blocos: [
     {
@@ -42,19 +42,19 @@ export const canonAT: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'Vale registrar um dado histórico que costuma surpreender: no caso do Antigo Testamento, não houve concílio constituinte. Nenhuma assembleia judaica se reuniu para votar a lista. O que se encontra é um reconhecimento difuso e antigo, já consolidado quando as primeiras discussões documentadas aparecem.',
+        'Os testemunhos judaicos antigos documentam listas, modos de agrupar os livros e discussões sobre escritos específicos. As fontes disponíveis deixam sem comprovação a hipótese de uma assembleia judaica que tenha fixado por votação a lista completa do Antigo Testamento.',
     },
     { tipo: 'secao', titulo: 'A estrutura tríplice', nivel: 2 },
     {
       tipo: 'paragrafo',
       texto:
-        'O cânon hebraico organiza-se em três seções, e a divisão não é arbitrária — reflete ordem de recepção e função.',
+        'O cânon hebraico organiza-se em três seções. Sua ordem ajuda a perceber a função de cada conjunto na leitura judaica.',
     },
     {
       tipo: 'lista',
       ordenada: true,
       itens: [
-        'Torá (Lei) — os cinco livros de Moisés. Nunca houve dúvida sobre eles em parte alguma do judaísmo.',
+        'Torá (Lei) — os cinco livros de Moisés, que ocupam o primeiro lugar no arranjo judaico.',
         'Nevi\'im (Profetas) — divididos em anteriores (Josué a Reis, que nós chamamos de históricos) e posteriores (Isaías, Jeremias, Ezequiel e os Doze).',
         'Ketuvim (Escritos) — Salmos, Provérbios, Jó, os cinco rolos festivos, Daniel, Esdras-Neemias e Crônicas.',
       ],
@@ -62,29 +62,29 @@ export const canonAT: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'As iniciais dessas três palavras formam o acrônimo TaNaK, o nome judaico das Escrituras. E a estrutura aparece no Novo Testamento: Jesus fala da "Lei de Moisés, os Profetas e os Salmos" (Lc 24.44) — sendo os Salmos o primeiro e maior livro dos Escritos, usado para nomear a seção inteira. A tripartição, portanto, já era corrente no primeiro século.',
+        'As iniciais dessas três palavras formam o acrônimo TaNaK, o nome judaico das Escrituras. Em Lucas 24.44, Jesus menciona a Lei de Moisés, os Profetas e os Salmos. É plausível ler Salmos como referência aos Escritos. A passagem trata do cumprimento das Escrituras em Jesus e deixa em aberto a relação completa de livros do terceiro grupo.',
     },
     {
       tipo: 'paragrafo',
       texto:
-        'Outro indício está em Lucas 11.51, onde Jesus fala do sangue derramado "desde Abel até Zacarias". Abel morre em Gênesis, o primeiro livro; e o Zacarias assassinado no pátio do templo aparece em 2 Crônicas 24 — que é o último livro do cânon hebraico, embora não do nosso. A expressão equivale a "de Gênesis a Malaquias" no nosso arranjo: Jesus delimita a extensão de uma coleção já fechada.',
+        'Lucas 11.51 tem sido lido como possível alusão a uma sequência que começa em Gênesis e termina em Crônicas. Abel morre em Gênesis 4, e 2 Crônicas 24 relata a morte de Zacarias no templo. Crônicas encerra o Tanak em muitos arranjos. A alusão depende da identificação de Zacarias e da ordem pressuposta. Josefo, em Contra Apião I.8, oferece outro tipo de testemunho. Ele menciona vinte e dois livros, sem enumerar cada título.',
     },
     { tipo: 'secao', titulo: 'Os antilegômenas: os livros discutidos', nivel: 2 },
     {
       tipo: 'termo',
       termo: 'Antilegômenas',
       texto:
-        'Literalmente "os contraditos": livros cuja canonicidade foi objeto de discussão entre rabinos, sobretudo nas escolas de Shammai e Hillel e depois em Jâmnia (c. 90 d.C.). Os principais são Ester, Eclesiastes, Cântico dos Cânticos, Provérbios e Ezequiel.',
+        'Literalmente “os contestados”. Na discussão do Antigo Testamento, o termo descreve escritos cujo estatuto foi debatido nas fontes judaicas. Cada fonte deve ser examinada para identificar quais livros e que tipo de dificuldade estavam em questão.',
     },
     {
       tipo: 'paragrafo',
       texto:
-        'É importante entender a natureza dessas objeções, porque não eram sobre origem divina. Discutia-se Ester por não mencionar o nome de Deus; Eclesiastes por conter afirmações aparentemente pessimistas; Cântico dos Cânticos por sua linguagem erótica; Ezequiel por tensões entre suas prescrições rituais e a Torá. Eram dificuldades de conteúdo e uso litúrgico, levantadas sobre livros que já circulavam como Escritura.',
+        'A Mishná, em Yadayim 3.5, registra posições diferentes sobre Eclesiastes e Cântico dos Cânticos. A discussão sobre tornar as mãos impuras usa linguagem ritual ligada ao estatuto dos livros. Rabi Akiva, no mesmo texto, defende a santidade de Cântico. Convém ler a fonte antes de atribuir uma razão única ao debate.',
     },
     {
       tipo: 'paragrafo',
       texto:
-        'Convém também desfazer um mito frequente: Jâmnia não foi um concílio que fixou o cânon. Foi uma escola rabínica onde tais questões foram debatidas, e a erudição atual reconhece que ela não teve autoridade constituinte nem produziu decisão vinculante. O cânon que se discutia já era o cânon recebido.',
+        'As tradições relacionadas a Jâmnia, ou Yavne, são evidência de debate rabínico. Uma votação que tivesse definido a lista completa do cânon exigiria evidência além da que esses relatos oferecem.',
     },
     { tipo: 'secao', titulo: 'Os apócrifos, e qual é realmente o argumento', nivel: 2 },
     {
@@ -94,24 +94,24 @@ export const canonAT: Verbete = {
         {
           escola: 'Roma (definido em Trento, 1546)',
           sintese:
-            'Tobias, Judite, Sabedoria, Eclesiástico, Baruque e 1-2 Macabeus, mais acréscimos a Ester e Daniel, são canônicos. Argumenta-se com a Septuaginta, que os continha, e com o uso patrístico — Agostinho os aceitava.',
+            'Tobias, Judite, Sabedoria, Eclesiástico, Baruque e 1–2 Macabeus, bem como as partes adicionais de Ester e Daniel, são canônicos na tradição católica. O decreto de Trento apresenta a lista e recebe os livros com todas as partes conforme o uso da Igreja e a Vulgata.',
         },
         {
           escola: 'Ortodoxia oriental',
           sintese:
-            'Recebe-os com estatuto reconhecidamente distinto, chamando-os frequentemente de anaginoskomena, "os que se leem" — proveitosos para leitura sem serem base de doutrina.',
+            'A tradição ortodoxa dá lugar central à Septuaginta. A Orthodox Church in America, por exemplo, descreve esses escritos como parte canônica do Antigo Testamento recebido na tradição ortodoxa.',
         },
         {
           escola: 'Reforma',
           sintese:
-            'Não são canônicos. O argumento decisivo não é o conteúdo dos livros, mas quem os reconhecia: a comunidade a quem "foram confiados os oráculos de Deus" (Rm 3.2) é Israel — e o judaísmo nunca os incluiu em seu cânon. Acrescente-se que Jesus e os apóstolos, que citam o Antigo Testamento centenas de vezes, jamais citam um deuterocanônico como Escritura; e que Jerônimo, o maior hebraísta antigo, os distinguiu explicitamente na Vulgata.',
+            'Westminster distingue esses escritos do conjunto reconhecido no cânon hebraico. Romanos 3.2 orienta a atenção para Israel como povo a quem os oráculos de Deus foram confiados. A recepção judaica, o uso do Antigo Testamento por Cristo e pelos apóstolos e a tradição cristã são testemunhos a investigar. Uma alusão literária, isolada, tem valor diferente de uma atribuição explícita de autoridade.',
         },
       ],
     },
     {
       tipo: 'paragrafo',
       texto:
-        'Vale ser justo com a posição contrária em dois pontos. Primeiro, esses livros têm valor histórico real — 1 Macabeus é a principal fonte sobre o período intertestamentário, e a Reforma nunca negou isso: a Confissão diz que podem ser aprovados ou usados como quaisquer outros escritos humanos. Segundo, Agostinho de fato os aceitava, e a questão só foi definida dogmaticamente por Roma em Trento, em resposta à Reforma — o que significa que, por quinze séculos, a divergência sobre eles conviveu dentro da Igreja sem ser heresia.',
+        'Esses livros têm valor histórico e literário. 1 Macabeus, por exemplo, é uma fonte para a revolta macabeia e a formação da dinastia hasmoneia. Westminster permite o uso que se faz de outros escritos humanos. Trento, por sua vez, atribui caráter canônico aos livros que enumera. Os dois documentos oferecem evidência direta de como as respectivas tradições os recebem.',
     },
     {
       tipo: 'citacao',
@@ -182,6 +182,51 @@ export const canonAT: Verbete = {
       tipo: 'obra-primaria',
       acesso: 'livre',
       nota: 'É de Bavinck a analogia entre o reconhecimento do cânon e a descoberta de uma lei natural, usada acima.',
+    },
+    {
+      id: 'josefo-contra-apiao-1',
+      autor: 'Flávio Josefo',
+      titulo: 'Against Apion, Livro I, seção 8',
+      publicacao: 'Project Gutenberg',
+      url: 'https://www.gutenberg.org/files/2849/2849-h/2849-h.htm',
+      idioma: 'en',
+      tipo: 'obra-primaria',
+      acesso: 'livre',
+      nota: 'Tradução de William Whiston. Procure a seção 8 do Livro I para conferir os grupos e a contagem de vinte e dois livros.',
+    },
+    {
+      id: 'mishnah-yadayim-3-5',
+      autor: 'Tradição rabínica',
+      titulo: 'Mishná, Yadayim 3:5',
+      publicacao: 'Sefaria',
+      url: 'https://www.sefaria.org/Mishnah_Yadayim.3.5',
+      idioma: 'he',
+      tipo: 'obra-primaria',
+      acesso: 'livre',
+      nota: 'Fonte primária sobre a discussão acerca de Eclesiastes e Cântico dos Cânticos. O portal oferece o texto hebraico e versões em inglês na área de traduções.',
+    },
+    {
+      id: 'trento-decreto-escrituras',
+      autor: 'Concílio de Trento',
+      ano: '1546',
+      titulo: 'Decreto sobre as Escrituras Canônicas, sessão IV',
+      publicacao: 'Wikisource',
+      url: 'https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_IV/Canonical_Scriptures',
+      idioma: 'en',
+      tipo: 'documento',
+      acesso: 'livre',
+      nota: 'Decreto de 8 de abril de 1546, na tradução de Theodore Alois Buckley. Compare a lista e o parágrafo sobre os livros com todas as suas partes.',
+    },
+    {
+      id: 'oca-canon-escritura',
+      autor: 'Orthodox Church in America',
+      titulo: 'Canon of Scripture',
+      publicacao: 'Orthodox Church in America',
+      url: 'https://www.oca.org/questions/scripture/canon-of-scripture',
+      idioma: 'en',
+      tipo: 'documento',
+      acesso: 'livre',
+      nota: 'A resposta institucional descreve como essa igreja recebe os livros do cânon mais amplo do Antigo Testamento.',
     },
   ],
 };
