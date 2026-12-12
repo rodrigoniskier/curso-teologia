@@ -41,8 +41,8 @@ export const psicologia: Verbete = {
       itens: [
         'Isto é correlação ou causa? Que pessoas religiosas vivam mais não significa que a religião prolongue a vida — pode ser que quem frequenta a igreja beba menos, ou que quem está mais doente saia menos de casa. A distinção parece óbvia enunciada assim e é ignorada quase sempre.',
         'Quem foi medido, e quantos? Um efeito encontrado em quarenta universitários de um país rico não é um fato sobre o ser humano. Boa parte da psicologia clássica foi construída sobre esse tipo de amostra.',
-        'De que tamanho é o efeito? "Estatisticamente significativo" quer dizer que provavelmente não é acaso — não que seja grande nem que importe na vida de alguém. São coisas diferentes e o noticiário funde as duas.',
-        'Alguém repetiu o experimento? Um resultado isolado é uma hipótese. Só a repetição por outra equipe começa a transformá-lo em conhecimento.',
+        'De que tamanho é o efeito? Sob a hipótese nula e os pressupostos do teste, o valor-p expressa a probabilidade de obter uma estatística tão ou mais extrema que a observada. O tamanho, a incerteza e a importância prática do efeito precisam de avaliação própria.',
+        'Alguém repetiu o experimento? Um estudo fornece evidência nas condições em que foi realizado. Replicações independentes e a convergência entre métodos ajudam a avaliar até onde o achado se sustenta.',
       ],
     },
     {
@@ -156,6 +156,18 @@ export const psicologia: Verbete = {
     },
   ],
   fontes: [
+    {
+      id: 'asa-declaracao-valores-p',
+      autor: 'American Statistical Association',
+      ano: '2016',
+      titulo: 'Statement on Statistical Significance and P-Values — apresentação oficial',
+      publicacao: 'American Statistical Association',
+      url: 'https://www.amstat.org/docs/default-source/amstat-documents/p-valuestatement.pdf',
+      idioma: 'en',
+      tipo: 'documento',
+      acesso: 'livre',
+      nota: 'Comunicado institucional que apresenta os seis princípios da declaração sobre significância estatística e interpretação dos valores-p.',
+    },
     {
       id: 'james-principles',
       autor: 'William James',

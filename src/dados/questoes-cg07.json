@@ -1,0 +1,137 @@
+[
+  {
+    "id": "cg07-av1-q01",
+    "disciplina": "CG07",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Método correlacional e inferência causal",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg07-u1-fundamentos-conceituais-e-historicos"
+    ],
+    "contexto": "Inscritos em um curso decidiram livremente se fariam uma revisão em grupo. Quem participou respondeu melhor a um teste de atenção ao final. A equipe ainda desconhece o preparo anterior e os horários de estudo de cada participante.",
+    "comando": "Qual interpretação e proposta de pesquisa são compatíveis com esses dados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O resultado confirma que a revisão em grupo causou a melhora, pois a participação ocorreu antes do teste.",
+        "justificativa": "A ordem dos eventos é relevante, mas a escolha por adesão deixa abertas explicações concorrentes."
+      },
+      {
+        "letra": "B",
+        "texto": "A pesquisa é experimental, porque existem participantes com e sem revisão, ainda que tenham escolhido os grupos.",
+        "justificativa": "A presença de grupos distintos não significa que o pesquisador tenha manipulado e distribuído a condição de forma apropriada."
+      },
+      {
+        "letra": "C",
+        "texto": "O resultado estima a importância prática da revisão desde que a diferença entre grupos tenha sido estatisticamente significativa.",
+        "justificativa": "A magnitude e sua incerteza precisam ser estimadas. A significância também não resolve a seleção prévia dos grupos."
+      },
+      {
+        "letra": "D",
+        "texto": "Há associação entre participação e desempenho. Um experimento com condições comparáveis ajudaria a avaliar um efeito da revisão.",
+        "justificativa": "A conclusão respeita o que foi observado e propõe um método adequado para examinar a hipótese causal."
+      },
+      {
+        "letra": "E",
+        "texto": "A causa pode ser estabelecida repetindo o mesmo estudo com voluntários de mais de uma instituição, sem alterar como escolhem o grupo.",
+        "justificativa": "A amostra mais ampla pode ajudar a avaliar a generalização. O mesmo desenho ainda admite fatores que expliquem a adesão e o desempenho."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A escolha de participar pode estar ligada a fatores anteriores que também afetam o teste. Trata-se de associação. Um desenho que distribua adequadamente os participantes entre condições e preserve medidas comuns contribui para estimar o efeito.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg07-av1-q02",
+    "disciplina": "CG07",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Sensação, percepção e atenção na leitura em grupo",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg07-u2-sensacao-atencao-motivacao-e-ajustamento"
+    ],
+    "contexto": "No fundo de uma sala, estudantes indicam que ouvem a voz da professora, mas confundem palavras quando o ventilador está ligado. Nas primeiras fileiras, a fala é reconhecida com maior precisão.",
+    "comando": "Que análise distingue adequadamente as etapas e orienta a investigação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A dificuldade é de detecção sensorial, porque reconheceram menos palavras. Basta medir quantos estudantes disseram ter ouvido.",
+        "justificativa": "A detecção do som já foi relatada. Ouvir e reconhecer as palavras precisam de medidas distintas."
+      },
+      {
+        "letra": "B",
+        "texto": "O som foi detectado e houve diferença no reconhecimento da fala. Comparar condições de ruído ajuda a investigar o padrão.",
+        "justificativa": "A resposta distingue detecção e interpretação e propõe um teste diretamente ligado ao ambiente."
+      },
+      {
+        "letra": "C",
+        "texto": "A diferença revela menor motivação dos estudantes no fundo. Mudar o valor da atividade permite testar a capacidade auditiva.",
+        "justificativa": "O padrão pode ser influenciado pelo ambiente. Aumentar recompensa não é medida de detecção auditiva."
+      },
+      {
+        "letra": "D",
+        "texto": "A identificação de uma voz demonstra atenção sustentada durante toda a leitura. A escolha de palavras fica fora da avaliação.",
+        "justificativa": "Detectar a voz em um momento não demonstra atenção ao longo do tempo nem compreensão das palavras."
+      },
+      {
+        "letra": "E",
+        "texto": "O efeito da posição demonstra uma diferença estável de personalidade, que pode ser confirmada apenas distribuindo mais tarefas.",
+        "justificativa": "Uma observação dependente do lugar não demonstra um padrão estável. É preciso investigar o ruído e a tarefa."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Detectar a existência de um som é diferente de reconhecer a fala. O padrão por posição oferece motivo para comparar o ambiente mantendo as instruções e a tarefa. Para falar em atenção, seriam necessárias medidas e condições correspondentes.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg07-av1-q03",
+    "disciplina": "CG07",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Desenvolvimento, personalidade e influência do grupo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg07-u3-desenvolvimento-personalidade-e-vida-social"
+    ],
+    "contexto": "Num único encontro, participantes mais velhos falam mais em uma equipe com regras conhecidas. Em duplas, os mais novos participam tanto quanto os demais. Um coordenador atribui o padrão à maturação e a um traço fixo.",
+    "comando": "Que conclusão e encaminhamento respeitam a informação disponível?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A diferença entre idades no mesmo dia demonstra maturação. O desempenho em dupla pode ser descartado por ser menos exigente.",
+        "justificativa": "Grupos de idades diferentes podem diferir em experiência, e o formato é uma informação pertinente."
+      },
+      {
+        "letra": "B",
+        "texto": "A participação semelhante em duplas demonstra que os grupos têm a mesma personalidade e a mesma experiência social.",
+        "justificativa": "Uma tarefa em condições específicas informa a participação naquele contexto. Não identifica todos os traços ou experiências."
+      },
+      {
+        "letra": "C",
+        "texto": "O padrão do grupo grande permite estimar um traço estável. Uma nova observação no mesmo formato seria suficiente para atribuí-lo à idade.",
+        "justificativa": "Repetir um único contexto não separa efeitos do formato, da experiência e da idade."
+      },
+      {
+        "letra": "D",
+        "texto": "A mudança de formato deve ser interpretada exclusivamente como diferença de desenvolvimento cognitivo.",
+        "justificativa": "Condições de participação e regras grupais são explicações plausíveis. O caso não mede diretamente desenvolvimento cognitivo."
+      },
+      {
+        "letra": "E",
+        "texto": "O formato parece relevante, e a comparação por idade não basta para demonstrar maturação. Convém acompanhar pessoas em mais situações e momentos.",
+        "justificativa": "A opção reconhece a evidência contextual e propõe observação que ajuda a investigar trajetórias e tendências."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Uma comparação em um único momento não demonstra mudança individual. A participação também varia com a situação. Repetir observações em formatos distintos e ao longo do tempo ajuda a examinar hipóteses de desenvolvimento, traço e contexto.",
+    "atualizadoEm": "2026-12-12"
+  }
+]
