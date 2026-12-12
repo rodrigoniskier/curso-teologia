@@ -32,7 +32,7 @@ export const material: MaterialUnidade = {
       titulo: "3. Instrua quem prepara e conduz o canto",
       paragrafos: [
         "Combine uma rotina simples. A equipe apresenta a letra e o lugar do cântico no culto antes do ensaio. O ministro oferece orientação teológica e litúrgica, e os músicos avaliam tom, andamento, acompanhamento e condições de participação. O Conselho exerce a supervisão correspondente à sua competência. Em decisões controversas, explicite o fundamento, ouça a equipe e use os canais da igreja.",
-        "Inclua na formação princípios de adoração, leitura de letras em contexto, preparação de salmos e hinos, condução de entradas e acompanhamento da comunidade. Ao introduzir um cântico, reserve uma explicação curta ou uma repetição que ajude a comunidade a aprender. Um retorno de ensaio pode tratar um ponto observável de cada vez, como a dificuldade de sustentar a última frase. A página do Conselho de Música da IPB situa a avaliação do repertório na relação entre habilidade, alegria e doutrina."
+        "Inclua na formação princípios de adoração, leitura de letras em contexto, preparação de salmos e hinos, condução de entradas e acompanhamento da comunidade. Ao introduzir um cântico, reserve uma explicação curta ou uma repetição que ajude a comunidade a aprender. Um retorno de ensaio pode tratar um ponto observável de cada vez, como a dificuldade de sustentar a última frase. Alterne quem conduz e quem observa o ensaio e combine critérios de retorno sobre a clareza das entradas e a participação da congregação."
       ]
     },
     {
@@ -115,18 +115,6 @@ export const material: MaterialUnidade = {
       tipo: "documento",
       acesso: "livre",
       nota: "Consulte os Princípios de Liturgia, arts. 7º–8º, e o art. 31, alínea d, da Constituição da IPB sobre a orientação da liturgia."
-    },
-    {
-      id: "ipb-conselho-musica",
-      autor: "Igreja Presbiteriana do Brasil",
-      ano: "s.d.",
-      titulo: "Conselho de Música da Igreja Presbiteriana do Brasil",
-      publicacao: "Igreja Presbiteriana do Brasil",
-      url: "https://www.ipb.org.br/conselho-de-musica-da-igreja-presbiteriana-do-brasil",
-      idioma: "pt",
-      acesso: "livre",
-      nota: "Leia a apresentação institucional do Conselho de Música da IPB sobre a avaliação da música da igreja.",
-      tipo: "documento"
     }
   ],
   atualizadoEm: "2026-12-12"

@@ -2190,19 +2190,6 @@ export const biblioteca: ObraLivre[] = [
     nota: 'A Parte Comum reúne as regras de organização e supervisão das sociedades internas. A edição reproduz a aprovação do relatório pela CE-SC/IPB em 2015.',
     base: 'edição autorizada',
   },
-  {
-    id: 'ipb-conselho-musica',
-    autor: 'Igreja Presbiteriana do Brasil',
-    ano: 's.d.',
-    titulo: 'Conselho de Música da Igreja Presbiteriana do Brasil',
-    publicacao: 'Igreja Presbiteriana do Brasil',
-    url: 'https://www.ipb.org.br/conselho-de-musica-da-igreja-presbiteriana-do-brasil',
-    idioma: 'pt',
-    acesso: 'livre',
-    disciplinas: ['TP02'],
-    nota: 'Apresentação oficial do Conselho de Música, com a descrição do seu propósito e dos critérios em relação ao canto da igreja.',
-    base: 'edição autorizada',
-  },
 ];
 
 export const porDisciplina = (codigo: string) =>
