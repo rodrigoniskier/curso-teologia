@@ -10,6 +10,7 @@ import { bibliotecaTe03 } from './biblioteca-te03';
 import { bibliotecaMetodologia } from './biblioteca-metodologia';
 import { bibliotecaTp55 } from './biblioteca-tp55';
 import { bibliotecaCg11 } from './biblioteca-cg11';
+import { bibliotecaTp14 } from './biblioteca-tp14';
 
 /** Acervo completo consumido pela interface. */
 export const biblioteca = [
@@ -25,6 +26,7 @@ export const biblioteca = [
   ...bibliotecaMetodologia,
   ...bibliotecaTp55,
   ...bibliotecaCg11,
+  ...bibliotecaTp14,
 ];
 
 export const porDisciplina = (codigo: string) =>

@@ -94,7 +94,7 @@ export function PaginaUnidade() {
           Unidade oficial {unidade.numero} · {faixaAvaliativa(unidade.numero)}
         </p>
         <h1 className="mt-2 font-serif text-[2rem] font-semibold leading-tight text-tinta-900">
-          {unidade.titulo}
+          {unidade.titulo.trim() || `${disciplina.titulo} · Unidade ${unidade.numero}`}
         </h1>
         <p className="mt-3 font-sans text-[0.78rem] text-neutral-500">
           {rotuloNatureza(natureza)} · status: {concluida ? 'concluída e verificada' : 'pendente'}

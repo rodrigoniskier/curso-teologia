@@ -40,9 +40,9 @@ adotado pelo Seminário Presbiteriano do Norte e demais seminários da IPB.
 | Unidades do programa | **1.375** (2.036 tópicos) |
 | Referências bibliográficas oficiais | **1.251** |
 | Verbetes redigidos | 201 |
-| Obras livres mapeadas | 273 |
-| Unidades verificadas | **204 / 1.375** |
-| Disciplinas concluídas | **18 / 121** |
+| Obras livres mapeadas | 277 |
+| Unidades verificadas | **208 / 1.375** |
+| Disciplinas concluídas | **19 / 121** |
 | Módulos avaliativos estruturados | **242** |
 | Questões avaliativas publicadas | **229** |
 
