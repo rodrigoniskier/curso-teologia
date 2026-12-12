@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tp14-av1-q01",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Autoridade da pregação e juízo dos ouvintes",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u1-fundamentos-pregacao-expositiva"
+    ],
+    "contexto": "Durante a revisão de um sermão, um presbítero pergunta de que parte da passagem o pregador tirou uma aplicação e se a igreja pode avaliar essa inferência. O grupo estuda 2 Timóteo 3:14–4:5 e as perguntas 158–160 do Catecismo Maior de Westminster.",
+    "comando": "Qual resposta ao presbítero expressa melhor o fundamento reformado da pregação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A explicação da passagem pode ser revista, mas a aplicação deve ser acolhida integralmente por causa do ofício de quem a anuncia.",
+        "justificativa": "O ofício incumbe o ministro de pregar e não transforma automaticamente suas inferências em mandamentos bíblicos."
+      },
+      {
+        "letra": "B",
+        "texto": "A igreja deve revisar a inferência apenas se o sermão confrontar um enunciado já presente na confissão.",
+        "justificativa": "A confissão é padrão subordinado. O Catecismo Maior incentiva o exame pela Escritura, inclusive quanto a uma aplicação."
+      },
+      {
+        "letra": "C",
+        "texto": "O pregador deve mostrar como a passagem sustenta sua afirmação e distinguir o que Deus requer da decisão prudencial sugerida à igreja.",
+        "justificativa": "Essa resposta preserva a tarefa de proclamar a Palavra e a responsabilidade da assembleia de conferir a leitura bíblica e o alcance da aplicação."
+      },
+      {
+        "letra": "D",
+        "texto": "A avaliação deve recair sobre os resultados comunitários da aplicação antes de examinar de onde ela foi extraída.",
+        "justificativa": "Resultados podem ajudar a avaliar uma implementação. A autoridade atribuída ao texto requer demonstração pela Escritura."
+      },
+      {
+        "letra": "E",
+        "texto": "O papel da igreja é julgar a sinceridade do pregador e suspender seu juízo sobre a interpretação enquanto houver dissenso.",
+        "justificativa": "A sinceridade é uma virtude do ministro, mas a assembleia pode e deve examinar o sentido e as afirmações do sermão."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "O ministério público da Palavra exige que se mostre a base bíblica do que se proclama e se esclareça a natureza das escolhas feitas na aplicação.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q02",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Pregação expositiva e unidade de pensamento",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u1-fundamentos-pregacao-expositiva"
+    ],
+    "contexto": "Duas pessoas preparam Tiago 1:19–27. Uma concentra o sermão na recepção da Palavra e na obediência que se segue. A outra inclui todos os versículos em ordem e usa cada um como ponto de partida para conselhos independentes sobre comunicação.",
+    "comando": "Qual critério permite julgar se a mensagem é expositiva?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Verificar se o sentido contextual da passagem governa a tese, o desenvolvimento e o que se pede aos ouvintes.",
+        "justificativa": "A relação entre tese, movimentos e aplicação é a evidência decisiva de que o sermão expõe a unidade de pensamento."
+      },
+      {
+        "letra": "B",
+        "texto": "Verificar se a mensagem percorre cada versículo na mesma ordem e lhe dedica um tempo semelhante.",
+        "justificativa": "A ordem pode ajudar a seguir o texto, mas não garante que seus movimentos sejam apresentados como parte do mesmo argumento."
+      },
+      {
+        "letra": "C",
+        "texto": "Verificar se a mensagem pertence a uma série contínua sobre Tiago e anuncia o trecho do domingo seguinte.",
+        "justificativa": "A sequência de uma série facilita reconhecer o contexto. O caráter expositivo ainda depende da relação real da mensagem com a passagem."
+      },
+      {
+        "letra": "D",
+        "texto": "Verificar se a mensagem evita qualquer comparação com outras partes do cânon.",
+        "justificativa": "Passagens relacionadas podem iluminar a perícope. O critério é a pertinência da relação demonstrada, não o isolamento do trecho."
+      },
+      {
+        "letra": "E",
+        "texto": "Verificar se a mensagem inclui aplicações para comunicação, assistência social e vida devocional em proporção equilibrada.",
+        "justificativa": "A organização por áreas pode ser útil quando nasce da passagem. Por si mesma, ela não mostra que o argumento de Tiago governou o sermão."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Ler cada versículo em público e distribuir os assuntos da mensagem são escolhas de método. O que caracteriza a exposição é a dependência demonstrável da mensagem em relação ao sentido do texto.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q03",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Ferramentas de preparo e relação entre as disciplinas",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u1-fundamentos-pregacao-expositiva"
+    ],
+    "contexto": "Uma equipe compara traduções de Tiago 1:25 e encontra a expressão lei da liberdade. O grupo precisa mostrar seu papel no argumento, relacioná-la à doutrina da graça e preparar uma explicação para ouvintes com pouca familiaridade com a carta.",
+    "comando": "Qual sequência distribui melhor o trabalho de preparação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Localizar uma definição sistemática de liberdade, aplicá-la diretamente à expressão e pedir que a turma confirme se entende os termos.",
+        "justificativa": "A sistemática esclarece relações doutrinárias. O significado da expressão no argumento precisa ser investigado primeiro."
+      },
+      {
+        "letra": "B",
+        "texto": "Investigar o contexto histórico da carta, descrever seu gênero e aplicar à igreja o significado que pareça mais útil à sua situação.",
+        "justificativa": "Gênero e contexto orientam a investigação, mas é preciso verificar a função do v. 25 no contraste e demonstrar a aplicação."
+      },
+      {
+        "letra": "C",
+        "texto": "Comparar traduções, escolher a descrição mais familiar de liberdade e tratar o contraste entre olhar e praticar como ilustração opcional.",
+        "justificativa": "Familiaridade é um recurso de comunicação. O contraste integra o raciocínio que dá sentido ao verso."
+      },
+      {
+        "letra": "D",
+        "texto": "Examinar o gênero e o contexto, demonstrar a função da expressão no contraste da passagem, situá-la no cânon e na doutrina e então formular uma explicação acessível.",
+        "justificativa": "A sequência reúne hermenêutica, exegese, teologia bíblica, sistemática e educação cristã, cada qual com sua contribuição."
+      },
+      {
+        "letra": "E",
+        "texto": "Reunir ocorrências de liberdade no Antigo e no Novo Testamento, elaborar uma síntese e usar o versículo de Tiago sem discutir sua função local.",
+        "justificativa": "A comparação canônica tem valor quando preserva a função específica de cada passagem. Ela não substitui a exegese de Tiago."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O preparo começa com interpretação e verificação no texto. A síntese bíblica e doutrinária e a adaptação pedagógica tornam a leitura responsável e compreensível.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q04",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "O papel da proposição, dos movimentos e do fechamento",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u2-estrutura-desenvolvimento-sermao"
+    ],
+    "contexto": "Um esboço para Tiago 1:19–27 começa com um caso de briga, apresenta informações sobre a carta, explica a figura do espelho e termina com um apelo para que as pessoas prestem mais atenção durante o culto. O ouvinte do ensaio não soube dizer por que atenção e obediência apareciam juntas.",
+    "comando": "Qual revisão resolve melhor o problema do esboço?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Acrescentar no início uma ilustração memorável sobre distração e usar o espelho apenas para reforçar a necessidade de atenção.",
+        "justificativa": "A mudança reforça a escuta inicial, mas ainda deixa em segundo plano o argumento que leva da recepção da Palavra à prática."
+      },
+      {
+        "letra": "B",
+        "texto": "Apresentar a ligação entre acolher a Palavra e praticá-la, acompanhar a passagem do espelho às ações dos versículos finais e concluir com uma resposta concreta.",
+        "justificativa": "A proposição organiza o conjunto, as transições tornam o argumento compreensível e a conclusão pede uma ação fundada no texto."
+      },
+      {
+        "letra": "C",
+        "texto": "Transferir a explicação do espelho para a conclusão e encerrar com uma exposição paralela sobre oração comunitária.",
+        "justificativa": "Essa revisão desloca uma parte decisiva da explicação e introduz outro assunto quando a mensagem deveria alcançar seu desfecho."
+      },
+      {
+        "letra": "D",
+        "texto": "Trocar o estudo do contexto por três aplicações sobre relações familiares, reservando a conexão entre os versículos para o estudo posterior.",
+        "justificativa": "A aplicação pode ser situada em relações familiares, mas o ouvinte precisa ver por que as ações pedidas procedem do argumento lido."
+      },
+      {
+        "letra": "E",
+        "texto": "Dividir a mensagem em três partes de duração igual, repetindo o apelo à atenção no final de cada uma.",
+        "justificativa": "Equilíbrio de duração e repetição podem ajudar a entrega. A dificuldade relatada diz respeito à direção e ao conteúdo do argumento."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A passagem do ouvir à obediência deve organizar a introdução, a exposição e o apelo. Uma aplicação prática deve manter a relação demonstrada nas transições.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q05",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Conexão entre o Antigo Testamento e Cristo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u3-pregacao-cristocentrica-at-nt"
+    ],
+    "contexto": "Ao preparar Gênesis 15:1–6, uma estudante observa que Abrão teme seguir sem herdeiro, que Deus promete descendência e que Abrão confia na promessa. Ela lê Romanos 4:18–25 e Gálatas 3 antes de montar o sermão.",
+    "comando": "Qual proposta mostra uma conexão cristocêntrica que respeita o sentido da narrativa?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Explicar a falta de descendência como experiência de frustração e usar a ressurreição como confirmação de que a expectativa de cada ouvinte será atendida.",
+        "justificativa": "A promessa de descendência tem um destinatário específico. Romanos não estende seu resultado a todo desejo individual."
+      },
+      {
+        "letra": "B",
+        "texto": "Interpretar a contagem das estrelas como indicação de que cada detalhe visual da cena representa uma etapa do ministério de Jesus.",
+        "justificativa": "A função das estrelas é tornar perceptível a grandeza da promessa. Os textos do Novo Testamento indicados não atribuem tal sentido aos detalhes da cena."
+      },
+      {
+        "letra": "C",
+        "texto": "Substituir a leitura de Gênesis pela exposição de Romanos assim que aparecer o tema da fé, pois o sentido antigo já foi absorvido pelo cumprimento.",
+        "justificativa": "Romanos ilumina a narrativa enquanto reconhece sua afirmação histórica, que precisa ser exposta."
+      },
+      {
+        "letra": "D",
+        "texto": "Usar o exemplo de Abrão como método de obter um resultado desejado e citar Gálatas para despertar coragem nos ouvintes.",
+        "justificativa": "O argumento paulino liga fé, promessa e bênção a Cristo. A narrativa apresenta confiança no Deus que promete, não um modo de obter resultados escolhidos pelo agente."
+      },
+      {
+        "letra": "E",
+        "texto": "Expor a promessa e a fé de Abrão e mostrar como Paulo relaciona essa fé à dos que creem no Deus que ressuscitou Jesus.",
+        "justificativa": "Esse percurso retém a afirmação de Gênesis e explicita a ligação que Romanos 4:18–25 estabelece para a congregação cristã."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Uma conexão canônica demonstrada preserva a mensagem de Gênesis e esclarece a base específica da confiança anunciada pelo sermão.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q06",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Agir de Cristo, graça e aplicação no Novo Testamento",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u3-pregacao-cristocentrica-at-nt"
+    ],
+    "contexto": "Uma igreja deseja formar novas equipes de serviço. O pregador escolhe Efésios 2:1–10 e procura uma aplicação que mobilize a congregação sem alterar a relação entre o agir divino e as boas obras no argumento de Paulo.",
+    "comando": "Qual abordagem mantém a direção da passagem?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Começar por uma lista de tarefas e apresentar a graça de Cristo como reconhecimento do compromisso de quem se dispõe a cumpri-las.",
+        "justificativa": "O movimento do texto parte da condição humana e da misericórdia divina. A sequência sugerida faz da graça uma recompensa pelo compromisso."
+      },
+      {
+        "letra": "B",
+        "texto": "Apresentar a graça como motivo de consolo e omitir o chamado ao serviço, pois o apelo poderia reintroduzir a ideia de mérito.",
+        "justificativa": "O consolo é pertinente. A passagem inclui as boas obras como desfecho, em função da nova vida."
+      },
+      {
+        "letra": "C",
+        "texto": "Explicar a vida concedida com Cristo por graça e propor formas de serviço como resposta concreta de quem recebe esse dom.",
+        "justificativa": "A aplicação decorre da ordem do argumento e preserva o lugar das boas obras como fruto da nova vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Colocar os membros mais envolvidos como exemplo de quem já alcançou o nível de obediência que a fé exige para ser eficaz.",
+        "justificativa": "Essa comparação trata o desempenho como condição da eficácia da fé e acrescenta um nível exigido que a passagem não estipula."
+      },
+      {
+        "letra": "E",
+        "texto": "Focar a utilidade da equipe para o funcionamento da igreja e mencionar a graça na conclusão como incentivo adicional.",
+        "justificativa": "A necessidade administrativa pode motivar a escolha do contexto. Em Efésios, a ação de Deus em Cristo é o fundamento que deve governar o apelo."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A proclamação do agir divino em Cristo fundamenta a interpelação ética. A igreja pode pedir uma resposta sem fazer dela condição de aceitação por Deus.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q07",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Método, forma e estilo de entrega",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u4-entrega-preparo-pregador"
+    ],
+    "contexto": "Uma candidata tem uma exposição de narrativa em três movimentos e vai pregá-la para uma assembleia com muitos visitantes. No ensaio, alguém na última fileira ouviu as frases separadamente, mas não percebeu quando o conflito da narrativa chegou ao desfecho.",
+    "comando": "Qual revisão enfrenta de modo mais direto a dificuldade de entrega?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter os movimentos que acompanham as cenas, simplificar a transição para o desfecho, ensaiar uma pausa ali e pedir novo retorno da última fileira.",
+        "justificativa": "A revisão liga forma narrativa, escolha de linguagem, ritmo e escuta concreta, e oferece um modo de testar o resultado."
+      },
+      {
+        "letra": "B",
+        "texto": "Converter os três movimentos em manuscrito integral e ler toda a mensagem sem alterar a transição.",
+        "justificativa": "O manuscrito pode favorecer precisão. A revisão proposta mantém intacta a passagem que o ouvinte deixou de perceber."
+      },
+      {
+        "letra": "C",
+        "texto": "Preservar o ritmo e entregar o esboço impresso antes da leitura para que os visitantes reconheçam a organização.",
+        "justificativa": "O esboço impresso pode ser útil, mas não resolve a inteligibilidade da exposição para quem só pode acompanhar pela escuta."
+      },
+      {
+        "letra": "D",
+        "texto": "Aumentar o volume ao longo da mensagem e retirar a referência à cena anterior para tornar a exposição mais breve.",
+        "justificativa": "O problema relatado está no encadeamento. Aumentar o volume não o demonstra, e omitir a relação com a cena anterior pode agravá-lo."
+      },
+      {
+        "letra": "E",
+        "texto": "Eliminar a divisão em movimentos por entender que narrativas precisam ser recontadas sem nenhum arranjo homilético.",
+        "justificativa": "Um arranjo pode evidenciar a progressão da narrativa. A pertinência dos movimentos depende da função das cenas e da clareza com que são apresentados."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "O objetivo do ensaio é permitir ao ouvinte reconstruir a passagem da tensão ao desfecho. O suporte e o estilo devem favorecer essa escuta.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "tp14-av1-q08",
+    "disciplina": "TP14",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Preparo pessoal, confidencialidade e ensaio",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp14-u4-entrega-preparo-pregador"
+    ],
+    "contexto": "Na véspera do culto, um pregador percebe que sua única ilustração para a aplicação usa detalhes de uma conversa pastoral que algumas pessoas reconheceriam. A mensagem também está dois minutos acima do tempo combinado.",
+    "comando": "Que decisão reúne preparo pessoal, cuidado e integridade na entrega?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Retirar o nome e conservar o conjunto reconhecível de detalhes porque ele torna evidente o problema vivido pela congregação.",
+        "justificativa": "O conjunto dos detalhes ainda pode expor a pessoa. Identificabilidade importa mesmo quando o nome é omitido."
+      },
+      {
+        "letra": "B",
+        "texto": "Conservar a história, pedir discrição aos ouvintes no momento da fala e reduzir a explicação que sustenta a aplicação.",
+        "justificativa": "Pedir discrição após revelar o caso não protege a confidencialidade. Encurtar a explicação pode soltar a aplicação de sua base."
+      },
+      {
+        "letra": "C",
+        "texto": "Fazer o ensaio cronometrado e trocar a história por alusões que a liderança entenda, sem revisar a conexão com a passagem.",
+        "justificativa": "A alusão ainda é identificável para parte dos ouvintes. O ensaio precisa revisar a clareza da aplicação e o modo de preservar as pessoas."
+      },
+      {
+        "letra": "D",
+        "texto": "Usar uma imagem já presente no texto ou uma situação hipotética, cortar a digressão que excede o tempo e ensaiar de novo com atenção à transição.",
+        "justificativa": "A decisão protege a relação pastoral, preserva a explicação bíblica e permite ajustar tempo e clareza antes da entrega."
+      },
+      {
+        "letra": "E",
+        "texto": "Omitir toda aplicação pública e deixar o cuidado pastoral para depois do culto, mantendo o restante da fala como ensaiado.",
+        "justificativa": "A confidencialidade pode ser preservada com outra ilustração. Retirar a aplicação deixaria sem solução tanto a necessidade de dirigir o sermão à assembleia quanto o teste da revisão."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "Preparar a pessoa e preparar a fala envolvem proteger quem confia no ministério, preservar a base bíblica do apelo e ouvir o resultado do próprio ensaio.",
+    "atualizadoEm": "2026-12-11"
+  }
+]
