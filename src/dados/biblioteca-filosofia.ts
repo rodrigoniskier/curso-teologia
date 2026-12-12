@@ -505,7 +505,7 @@ export const bibliotecaFilosofia: ObraLivre[] = [
     url: 'https://www.newadvent.org/summa/',
     idioma: 'en',
     acesso: 'livre',
-    disciplinas: ['CG09'],
+    disciplinas: ['CG09', 'TS01'],
     nota: 'Texto integral na edição on-line da tradução dos Padres da Província Dominicana Inglesa, edição revista de 1920.',
     base: 'edição autorizada',
   },
