@@ -223,7 +223,7 @@ export const biblioteca: ObraLivre[] = [
     url: 'https://ipib.org.br/confissao-de-fe-de-westminster/',
     idioma: 'pt',
     acesso: 'livre',
-    disciplinas: ['TS11', 'TS53', 'TP12', 'TP13', 'TP25', 'TE16', 'TP04', 'CG59', 'TP54', 'TP56', 'TE01', 'TP02', 'CG07'],
+    disciplinas: ['TS01', 'TS11', 'TS53', 'TP12', 'TP13', 'TP25', 'TE16', 'TP04', 'CG59', 'TP54', 'TP56', 'TE01', 'TP02', 'CG07'],
     nota: 'O padrão subordinado da IPB, em português. Base direta de TS11 (Símbolos de Fé) e referência constante em toda a Sistemática.',
     base: 'domínio público',
   },

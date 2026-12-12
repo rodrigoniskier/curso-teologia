@@ -41,7 +41,7 @@ adotado pelo Seminário Presbiteriano do Norte e demais seminários da IPB.
 | Referências bibliográficas oficiais | **1.251** |
 | Verbetes redigidos | 201 |
 | Obras livres mapeadas | 323 |
-| Unidades verificadas | **247 / 1.375** |
+| Unidades verificadas | **248 / 1.375** |
 | Disciplinas concluídas | **23 / 121** |
 | Módulos avaliativos estruturados | **242** |
 | Questões avaliativas publicadas | **276** |

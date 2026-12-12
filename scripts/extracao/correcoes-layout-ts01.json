@@ -1,0 +1,17 @@
+[
+  {
+    "codigo": "TS01",
+    "ementa": "Prolegômena – Introduz os alunos ao estudo da Teologia Sistemática Reformada. Inclui definição, natureza, história, métodos e fontes; Bibliologia – Estuda a doutrina bíblico-reformada das Escrituras. Inclui as doutrinas da revelação, inspiração, autoridade, suficiência, clareza e preservação das Escrituras; Teontologia – Estuda a doutrina bíblico-reformada acerca de Deus e suas obras. Aborda temas como a existência, conhecimento, nomes, ser, atributos, decretos e obras de Deus, incluindo a criação e providência.",
+    "unidadeTopicos": [
+      {
+        "numero": 1,
+        "esperado": [
+          "Definição de principium , os princípios nas ciências não teológicas e os princípios nas ciências teológicas, definição de , pressupostos da e necessidade e tarefa da"
+        ],
+        "valor": [
+          "Definição de principium, os princípios nas ciências não teológicas e os princípios nas ciências teológicas, definição de Teologia Sistemática, pressupostos da Teologia Sistemática e necessidade e tarefa da Teologia Sistemática"
+        ]
+      }
+    ]
+  }
+]
