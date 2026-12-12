@@ -261,5 +261,69 @@
       ],
       "complementar": []
     }
+  },
+  {
+    "codigo": "CG02",
+    "unidades": [
+      {
+        "numero": 1,
+        "titulo": "Introdução à sintaxe",
+        "topicos": [
+          "Frase, oração e período"
+        ]
+      },
+      {
+        "numero": 2,
+        "titulo": "Termos essenciais",
+        "topicos": [
+          "Sujeito",
+          "Predicado verbal, nominal e verbo-nominal"
+        ]
+      },
+      {
+        "numero": 3,
+        "titulo": "Termos integrantes da oração",
+        "topicos": [
+          "Complemento verbal"
+        ]
+      },
+      {
+        "numero": 4,
+        "titulo": "Termos acessórios da oração",
+        "topicos": [
+          "Complemento nominal e o agente da passiva"
+        ]
+      },
+      {
+        "numero": 5,
+        "titulo": "Análise do período composto",
+        "topicos": [
+          "Coordenação",
+          "Subordinação",
+          "Períodos mistos"
+        ]
+      },
+      {
+        "numero": 6,
+        "titulo": "Concordância e regência",
+        "topicos": [
+          "Concordância verbal e nominal",
+          "Regência verbal e nominal"
+        ]
+      }
+    ],
+    "bibliografia": {
+      "basica": [
+        "AZEREDO, José Carlos de. Gramática Houaiss da Língua Portuguesa . São Paulo: Publifolha, 2008.",
+        "BECHARA, Evanildo. Moderna Gramática Portuguesa . Rio de Janeiro: Nova Fronteira, 2009.",
+        "CUNHA, Celso; CINTRA, Lindley. Nova Gramática do Português Contemporâneo . Rio de Janeiro: Nova Fronteira, 2001."
+      ],
+      "complementar": [
+        "FERREIRA, Aurélio Buarque de Holanda. Dicionário Aurélio da Língua Portuguesa. Curitiba: Positivo, 2010.",
+        "HOUAISS, Antonio. Dicionário Houaiss da Língua Portuguesa. Rio de Janeiro: Objetiva, 2009.",
+        "LUFT, Celso Pedro. Dicionário Prático de Regência Verbal . São Paulo: Ática, 2008.",
+        "LUFT, Celso Pedro. Dicionário de Regência Nominal. São Paulo: Ática, 2008."
+      ]
+    }
   }
 ]
