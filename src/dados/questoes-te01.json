@@ -1,0 +1,362 @@
+[
+  {
+    "id": "te01-av1-q01",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Geografia, cronologia e interpretação da queda dos reinos",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u1-introducao-curso"
+    ],
+    "contexto": "Para um painel sobre o fim dos reinos, um grupo reúne 2 Reis 17:5–18, 24:8–17 e 25:8–12. Observa que os relatos envolvem capitais, deportações e potências diferentes. A régua cronológica consultada usa datas aproximadas.",
+    "comando": "Escolha o texto que descreve corretamente os acontecimentos e sua relação com as datas de referência.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Babilônia tomou Samaria por volta de 722 a.C. e a Assíria destruiu Jerusalém em 587/586 a.C. Os dois relatos interpretam a derrota de um mesmo reino.",
+        "justificativa": "Em 2 Reis 17, Samaria é tomada pela Assíria. A Babilônia atua no processo que afeta Judá em 2 Reis 24–25. Trata-se de dois reinos."
+      },
+      {
+        "letra": "B",
+        "texto": "A deportação de Joaquim em 597 a.C. acompanha a destruição do templo. Em 587/586 a.C., o exílio de Judá chega ao fim sob domínio babilônico.",
+        "justificativa": "A deportação de Joaquim precede a destruição do templo. 587/586 a.C. designa a destruição de Jerusalém, não o fim do exílio."
+      },
+      {
+        "letra": "C",
+        "texto": "A Assíria tomou Samaria por volta de 722 a.C. Em Judá, a deportação de Joaquim por Babilônia, em 597 a.C., precedeu a destruição de Jerusalém em 587/586 a.C.",
+        "justificativa": "A opção distingue reinos, potências e eventos. As datas em a.C. sintetizam a correlação histórica, enquanto 2 Reis narra e interpreta os acontecimentos."
+      },
+      {
+        "letra": "D",
+        "texto": "A Assíria tomou Samaria por volta de 722 a.C. e deportou Joaquim em 597 a.C. A destruição de Jerusalém foi a última etapa dessa mesma campanha assíria.",
+        "justificativa": "2 Reis 24–25 identifica Babilônia como potência responsável pela deportação de Joaquim e pela destruição de Jerusalém."
+      },
+      {
+        "letra": "E",
+        "texto": "A Babilônia tomou Samaria depois da queda de Jerusalém. O lugar de 2 Reis 17 antes de 2 Reis 25 segue a ênfase teológica do autor, sem corresponder à ordem dos acontecimentos.",
+        "justificativa": "A queda de Samaria antecede a de Jerusalém por mais de um século. A interpretação teológica de 2 Reis pode ser estudada junto à cronologia."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "É preciso distinguir as duas capitais e as duas potências. A história de Judá envolve uma deportação anterior à destruição de Jerusalém. O mapa, a cronologia e a interpretação do narrador respondem a perguntas diferentes e complementares.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q02",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Inspiração, autoria humana e valor das evidências",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u2-inspiracao-antigo-testamento"
+    ],
+    "contexto": "Em uma aula de apologética, um aluno usa uma referência externa a um rei bíblico para defender a confiança na Escritura. Outra aluna observa que 1 Reis 14:19 remete o leitor a anais e pergunta se isso é compatível com a inspiração.",
+    "comando": "Escolha a resposta que faz justiça às duas observações e a Westminster I.4–5.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A confirmação do nome do rei estende a autoridade divina ao livro inteiro, e o uso dos anais explica como essa autoridade passou ao narrador.",
+        "justificativa": "A confirmação externa apoia uma afirmação histórica delimitada. A passagem menciona anais, mas a autoridade da Escritura não vem deles."
+      },
+      {
+        "letra": "B",
+        "texto": "A autoria humana fica demonstrada pela menção aos anais, e a autoridade divina pode ser atribuída somente a fórmulas proféticas explícitas.",
+        "justificativa": "Westminster atribui a autoridade à Escritura como tal. A doutrina inclui narrativas e outros gêneros, além das palavras diretamente apresentadas como pronunciamento divino."
+      },
+      {
+        "letra": "C",
+        "texto": "O testemunho do Espírito torna dispensável a leitura histórica, porque a certeza cristã substitui a investigação do que o texto afirma sobre o rei.",
+        "justificativa": "A certeza pelo Espírito convive com o exame de fatos e com a leitura do argumento. Cada um cumpre uma função distinta."
+      },
+      {
+        "letra": "D",
+        "texto": "A recepção eclesiástica fornece autoridade ao livro, e a identificação externa do rei serve para datar com precisão sua composição.",
+        "justificativa": "A autoridade procede de Deus. Confirmar a existência de um rei não resolve, sozinho, quando o livro foi composto."
+      },
+      {
+        "letra": "E",
+        "texto": "A evidência externa pode corroborar a referência ao rei. A menção aos anais é compatível com a autoria humana, e a autoridade da Escritura procede de Deus.",
+        "justificativa": "A conclusão preserva o alcance da evidência, o trabalho histórico dos autores e a origem divina da autoridade."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Westminster distingue a fonte da autoridade e o reconhecimento dessa autoridade. A exegese continua examinando o que o autor humano escreveu. A corroboração histórica tem o alcance da afirmação que os dados permitem testar.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q03",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Observação textual e hipóteses de composição",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u3-estudos-criticos-antigo-testamento"
+    ],
+    "contexto": "Depois de ler Gênesis 6–9, um estudante identifica mudanças nas instruções sobre os animais, nos nomes divinos e nos prazos. Ele apresenta a combinação de duas narrativas anteriores como a explicação desses padrões.",
+    "comando": "Indique o procedimento que permite avaliar a hipótese com maior rigor.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Use os prazos diferentes para atribuir os trechos a autores distintos e teste a hipótese apenas depois de datar cada autor.",
+        "justificativa": "Antes de datar autores ou fontes, é preciso mostrar que as diferenças pedem essa reconstrução. Chuva e prevalência das águas podem designar processos distintos."
+      },
+      {
+        "letra": "B",
+        "texto": "Distinga os padrões observados da hipótese. Examine a coerência dos segmentos propostos e compare o que a hipótese explica com o funcionamento da narrativa recebida.",
+        "justificativa": "O procedimento verifica o poder explicativo do modelo e o compara com uma alternativa literária, sem supor que a observação já determine a história de composição."
+      },
+      {
+        "letra": "C",
+        "texto": "Explique a função de cada episódio na narrativa recebida e conclua que a coerência do conjunto estabelece a origem em um único documento.",
+        "justificativa": "A unidade literária da redação recebida pode ser demonstrada. A história de composição ainda exige critérios e evidências próprios."
+      },
+      {
+        "letra": "D",
+        "texto": "Adote a alternância de nomes divinos como critério principal e só inclua os trechos que já correspondem ao padrão esperado.",
+        "justificativa": "Selecionar dados apenas por correspondência com a previsão produz circularidade e deixa os casos contrários sem avaliação."
+      },
+      {
+        "letra": "E",
+        "texto": "Atribua à crítica textual a reconstrução dos documentos anteriores, pois o aparato dos manuscritos resolve diretamente a identidade das fontes.",
+        "justificativa": "Crítica textual e crítica das fontes tratam de perguntas distintas. O aparato documenta variantes e testemunhas, não identifica por si só documentos hipotéticos."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A hipótese deve explicar um conjunto de indícios, enfrentar os casos que parecem contrariá-la e ser comparada com outros modelos. O efeito literário do texto recebido e a história de sua composição podem ser estudados com critérios diferentes.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q04",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Evidência externa e interna em Isaías 53:11",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u4-baixa-critica"
+    ],
+    "contexto": "Uma aluna encontra a palavra luz no Grande Rolo de Isaías. Ela percebe que a redação massorética tem o verbo ver sem aquele objeto e que a versão grega menciona luz com sintaxe diferente.",
+    "comando": "Escolha a conclusão textual que está mais bem sustentada pela comparação.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A redação massorética deve prevalecer porque as traduções modernas começam seu trabalho pelo texto hebraico editado.",
+        "justificativa": "O texto hebraico editado dá uma base de comparação. Seu uso como ponto de partida não decide por si só uma variante antiga."
+      },
+      {
+        "letra": "B",
+        "texto": "A versão grega prova a redação hebraica exata da passagem, porque mencionar luz exige traduzir a mesma frase palavra por palavra.",
+        "justificativa": "A formulação grega pode preservar indício de uma leitura hebraica e ao mesmo tempo reorganizar a sintaxe."
+      },
+      {
+        "letra": "C",
+        "texto": "A ausência de objeto determina a leitura original, uma vez que uma forma curta tem prioridade sobre uma forma longa.",
+        "justificativa": "A maior brevidade pode resultar de uma omissão. O comprimento, sozinho, não decide qual leitura é anterior."
+      },
+      {
+        "letra": "D",
+        "texto": "A presença de luz tem apoio hebraico antigo e respaldo na tradição grega. A decisão editorial deve considerar também como uma leitura poderia ter dado origem à outra.",
+        "justificativa": "A opção usa o apoio externo e a análise interna. Ela distingue a evidência disponível de uma conclusão sobre a história da cópia."
+      },
+      {
+        "letra": "E",
+        "texto": "A idade do Grande Rolo torna a leitura com luz certa e dispensa a comparação tanto com a forma hebraica medieval quanto com o grego.",
+        "justificativa": "Uma testemunha mais antiga merece peso, mas a decisão depende também da relação entre testemunhas e da explicação da diferença."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A presença de luz em uma testemunha hebraica antiga é um dado relevante, reforçado pela tradição grega. Para adotar uma leitura, o intérprete deve considerar a origem provável da diferença e a sintaxe das testemunhas.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q05",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Estrutura do Tanak e extensão do cânon",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "facil",
+    "referenciais": [
+      "te01-u5-formacao-canon-antigo-testamento"
+    ],
+    "contexto": "Num estudo, duas pessoas comparam um Tanak com 24 livros e um Antigo Testamento protestante com 39. Na mesma mesa, uma Bíblia católica traz Eclesiástico, obra ausente das outras duas.",
+    "comando": "Qual explicação distingue corretamente os dois tipos de diferença?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os 24 e os 39 correspondem ao mesmo conjunto organizado e contado de formas diferentes. A presença de Eclesiástico na Bíblia católica envolve uma diferença de extensão canônica.",
+        "justificativa": "A contagem muda pela divisão de livros agrupados, especialmente os Doze. A recepção de Eclesiástico muda a lista de obras."
+      },
+      {
+        "letra": "B",
+        "texto": "Os 24 e os 39 representam conjuntos diferentes porque Daniel está em seções distintas. Eclesiástico é o nome católico do livro de Eclesiastes.",
+        "justificativa": "A posição de Daniel muda a organização. Eclesiastes e Eclesiástico são obras diferentes."
+      },
+      {
+        "letra": "C",
+        "texto": "Os 24 e os 39 representam conjuntos diferentes como resultado de duas etapas da crítica textual. Eclesiástico é uma versão grega dos Provérbios.",
+        "justificativa": "Crítica textual investiga testemunhas da redação. Eclesiástico tem conteúdo e identidade próprios."
+      },
+      {
+        "letra": "D",
+        "texto": "Os 39 resultam da incorporação dos deuterocanônicos à contagem de 24. A tradução católica apenas mantém Eclesiástico com outro título.",
+        "justificativa": "Os deuterocanônicos não compõem a lista protestante de 39. A diferença entre 24 e 39 decorre dos agrupamentos."
+      },
+      {
+        "letra": "E",
+        "texto": "Os 24 e os 39 correspondem ao mesmo conjunto porque Josefo enumerou todos esses títulos. A posição de Eclesiástico é uma diferença de ordem.",
+        "justificativa": "Josefo registra uma contagem de 22 e não enumera os títulos. A presença de Eclesiástico abrange a lista canônica, não a mera disposição."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Compare as listas livro por livro e confira como Samuel, Reis, Crônicas, Esdras-Neemias e os Doze são agrupados. A Bíblia católica, nesse exemplo, compartilha Eclesiastes com as outras edições e inclui também Eclesiástico.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q06",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Da aliança patriarcal ao culto no tabernáculo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u6-genesis-exodo"
+    ],
+    "contexto": "Uma professora quer construir uma sequência de leitura com Gênesis 50:24–25, Êxodo 2:23–25, 20:1–3 e 40:34–38. Ela pede aos estudantes que expliquem por que a história de Êxodo continua depois da saída do Egito.",
+    "comando": "Qual proposta conserva melhor a ordem e o propósito da narrativa?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A família de José conserva a memória da promessa, mas a aliança só passa a orientar a libertação depois que Israel recebe o Decálogo.",
+        "justificativa": "Êxodo 2:24 associa o começo da ação divina à aliança com os patriarcas. A menção ocorre antes do Sinai."
+      },
+      {
+        "letra": "B",
+        "texto": "Deus recorda a aliança e resgata Israel. O tabernáculo encerra o período de sua presença, que se limitou à travessia rumo ao Sinai.",
+        "justificativa": "A glória enche a tenda em Êxodo 40, e a nuvem acompanha o povo nas viagens. O tabernáculo marca a presença em meio ao povo."
+      },
+      {
+        "letra": "C",
+        "texto": "José anuncia a visita do Senhor, e Israel recebe no Sinai a lei como condição para sair da servidão. Depois da libertação, o culto recorda essa obediência.",
+        "justificativa": "A abertura do Decálogo situa a saída do Egito antes dos mandamentos. A aula deve guardar essa ordem."
+      },
+      {
+        "letra": "D",
+        "texto": "A promessa lembrada por José dá contexto ao resgate. O Deus que liberta chama Israel à obediência, e sua glória no tabernáculo manifesta a finalidade de habitar com o povo.",
+        "justificativa": "A relação entre promessa, resgate, instrução e presença dá continuidade à narrativa de Gênesis para Êxodo."
+      },
+      {
+        "letra": "E",
+        "texto": "O Senhor resgata Israel em atenção à aliança. Os mandamentos tratam da vida comum, e as instruções do tabernáculo introduzem um tema independente da libertação.",
+        "justificativa": "A narrativa relaciona libertação e vocação pactual à presença de Deus. O santuário responde ao propósito pelo qual Israel foi conduzido para junto do Senhor."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A ação do Senhor em Êxodo retoma a promessa patriarcal e prepara a convivência com ele. Êxodo 20 apresenta a lei ao povo já liberto e Êxodo 40 mostra a presença divina no centro da vida comunitária.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q07",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 7,
+    "tipoItem": "resposta-unica",
+    "tema": "Santidade, peregrinação e memória pactual",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u7-levitico-numeros-deuteronomio"
+    ],
+    "contexto": "Um grupo prepara uma exposição com Levítico 12:1–8, Números 14:26–35 e 26:63–65 e Deuteronômio 10:17–19. O exercício pede que cada passagem seja ensinada segundo sua função na história de Israel.",
+    "comando": "Qual proposta interpreta adequadamente os três textos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Levítico trata do estado ritual após o parto, Números descreve a recusa no deserto e Deuteronômio fundamenta o amor ao estrangeiro na segurança política de Israel na terra.",
+        "justificativa": "Deuteronômio 10 fundamenta esse amor no caráter do Senhor e na memória de que Israel foi estrangeiro no Egito."
+      },
+      {
+        "letra": "B",
+        "texto": "Levítico regula um estado ritual, Números relata juízo sobre uma geração e preparação de outra, e Deuteronômio liga o cuidado com o estrangeiro à ação de Deus e à memória do Egito.",
+        "justificativa": "A proposta respeita a natureza ritual da instrução, a transição entre gerações e a motivação pactual do dever de cuidado."
+      },
+      {
+        "letra": "C",
+        "texto": "Levítico trata de culpa moral pelo parto, Números mostra juízo e continuidade da promessa, e Deuteronômio chama Israel a imitar o cuidado do Senhor.",
+        "justificativa": "A categoria moral foi aplicada indevidamente ao parto. O texto de Levítico 12 trata da condição ritual e da reintegração."
+      },
+      {
+        "letra": "D",
+        "texto": "Levítico distingue estado ritual e fraude, Números mostra que o segundo censo repete a primeira geração, e Deuteronômio recorre ao passado de Israel para orientar o cuidado.",
+        "justificativa": "Números 26 explicita a mudança de geração. Josué e Calebe são assinalados como exceções no contraste entre os recenseados."
+      },
+      {
+        "letra": "E",
+        "texto": "Levítico regula a reintegração cultual, Números distingue as duas gerações e Deuteronômio recomenda o cuidado com o estrangeiro apenas durante a peregrinação.",
+        "justificativa": "O discurso de Deuteronômio prepara Israel para a vida na terra. O texto trata o cuidado como resposta ao caráter de Deus e à memória da antiga condição do povo."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A situação corporal regulada em Levítico, o juízo e a continuidade da promessa em Números e o dever pactual em Deuteronômio exigem categorias interpretativas próprias.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av1-q08",
+    "disciplina": "TE01",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Promessa, liderança e cuidado nos livros históricos",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u8-josue-juizes-rute"
+    ],
+    "contexto": "Em um estudo, a turma compara Josué 21:43–45 e 23:4–13, Juízes 8:22–27 e Rute 2:8–12. Um participante sugere que, uma vez recebida a terra, qualquer conduta dos líderes ou das famílias narradas passa a funcionar como exemplo para a comunidade.",
+    "comando": "Escolha a revisão que o conjunto das passagens sustenta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O descanso em Josué confirma ocupação completa, e os episódios de Gideão e Boaz ilustram da mesma forma a obediência da comunidade na terra.",
+        "justificativa": "Josué ainda menciona nações restantes. Juízes avalia negativamente o efeito do éfode de Gideão, e Rute apresenta a proteção de Boaz."
+      },
+      {
+        "letra": "B",
+        "texto": "As áreas por ocupar anulam a afirmação de Josué sobre a fidelidade divina. Gideão e Boaz tentam compensar de modos diferentes esse fracasso inicial.",
+        "justificativa": "Josué celebra a fidelidade do Senhor e, ao mesmo tempo, registra responsabilidades futuras. Os outros dois textos têm enredos e propósitos próprios."
+      },
+      {
+        "letra": "C",
+        "texto": "O descanso em Josué testemunha a fidelidade do Senhor e ainda exige responsabilidade. O éfode de Gideão é avaliado como armadilha, e Boaz exerce cuidado concreto por Rute.",
+        "justificativa": "A opção preserva as diferenças de situação e os juízos de cada narrador, permitindo aplicações fundamentadas nas passagens."
+      },
+      {
+        "letra": "D",
+        "texto": "A fidelidade de Deus em Josué permanece, e o êxito anterior de Gideão transforma seu comportamento posterior em modelo. O acolhimento de Rute ilustra outro modelo igualmente normativo.",
+        "justificativa": "O narrador de Juízes chama o éfode de armadilha. Um livramento realizado por Gideão não dá aprovação às escolhas que aparecem depois."
+      },
+      {
+        "letra": "E",
+        "texto": "Os relatos de Josué e Juízes exigem avaliação da conduta. O cuidado de Boaz pertence ao interesse privado, sem relação com a vida da comunidade.",
+        "justificativa": "Rute narra proteção, acesso a sustento e reconhecimento público da família. O cuidado particular tem implicações comunitárias que o livro torna visíveis."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A posse da terra e o livramento por um líder não dispensam discernimento moral. A aplicação procura o julgamento construído por cada narrativa. Em Rute, o cuidado é reconhecido a partir de atos concretos de proteção e acolhimento.",
+    "atualizadoEm": "2026-12-12"
+  }
+]
