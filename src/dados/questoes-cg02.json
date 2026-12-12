@@ -1,0 +1,272 @@
+[
+  {
+    "id": "cg02-av1-q01",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Locução verbal, oração reduzida e período",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u1-frase-oracao-periodo"
+    ],
+    "contexto": "Uma equipe editorial revisa o enunciado «Ao comparar as duas versões, o grupo pôde identificar a diferença». Um estudante propõe contar três orações porque há três formas verbais.",
+    "comando": "Qual análise descreve a estrutura do enunciado no contexto dado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Período simples com núcleo «pôde identificar», pois um infinitivo inicial exerce sempre função de complemento de nome.",
+        "justificativa": "«Comparar» é núcleo de uma oração reduzida, que mantém seu próprio complemento e indica a ocasião do outro acontecimento."
+      },
+      {
+        "letra": "B",
+        "texto": "Período composto por três orações, pois «comparar», «pôde» e «identificar» são formas reconhecíveis de verbos diferentes.",
+        "justificativa": "As duas últimas formas integram uma locução. A quantidade de palavras verbais não coincide necessariamente com o número de predicações."
+      },
+      {
+        "letra": "C",
+        "texto": "Período composto por duas orações, uma reduzida de infinitivo e uma principal que contém a locução «pôde identificar».",
+        "justificativa": "A análise distingue a oração temporal reduzida do núcleo verbal conjunto da principal."
+      },
+      {
+        "letra": "D",
+        "texto": "Período composto por duas orações coordenadas, porque a expressão «ao comparar» introduz um acontecimento distinto do reconhecimento.",
+        "justificativa": "Ser um acontecimento distinto não implica coordenação. O primeiro segmento situa temporalmente a oração principal."
+      },
+      {
+        "letra": "E",
+        "texto": "Frase nominal seguida por um período composto, pois o primeiro segmento termina em vírgula e «pôde» introduz nova frase.",
+        "justificativa": "A vírgula separa segmentos do mesmo período. O primeiro tem núcleo verbal em infinitivo."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A contagem considera os núcleos das predicações. «Ao comparar as duas versões» constitui uma oração reduzida de infinitivo. «Pôde identificar» é a locução verbal da oração principal.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg02-av1-q02",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Sujeito posposto e predicado verbo-nominal",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u2-sujeito-e-tipos-de-predicado"
+    ],
+    "contexto": "Um relatório registra «Chegaram preocupados à reunião os novos representantes». A revisão pretende localizar o sujeito e esclarecer a função de «preocupados».",
+    "comando": "Qual análise explica a posição e a concordância dos termos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O sujeito está indeterminado pela terceira pessoa do plural. «Preocupados» descreve o modo da chegada e forma predicado verbal.",
+        "justificativa": "Há sujeito expresso depois do verbo. A concordância de «preocupados» com os representantes favorece a leitura de predicativo do sujeito."
+      },
+      {
+        "letra": "B",
+        "texto": "O sujeito é «a reunião», pois indica o ponto de chegada. «Preocupados» é predicativo do objeto e o predicado é verbo-nominal.",
+        "justificativa": "«À reunião» exprime o destino. O verbo e o adjetivo concordam com «os novos representantes»."
+      },
+      {
+        "letra": "C",
+        "texto": "O sujeito é «os novos representantes», e «chegaram» é verbo de ligação. O predicado é nominal.",
+        "justificativa": "O verbo exprime uma ação de chegar, com sentido independente do estado atribuído aos representantes."
+      },
+      {
+        "letra": "D",
+        "texto": "O sujeito é «os novos representantes», e «preocupados» integra o grupo de palavras que nomeia o sujeito como adjunto adnominal.",
+        "justificativa": "O adjetivo atribui um estado aos sujeitos no momento da chegada. Sua relação é predicativa."
+      },
+      {
+        "letra": "E",
+        "texto": "O sujeito é «os novos representantes», e «preocupados» é predicativo desse sujeito. O predicado é verbo-nominal.",
+        "justificativa": "A análise reconhece o sujeito posposto e os dois núcleos do predicado."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "«Os novos representantes» é o sujeito posposto. O verbo «chegaram» exprime o acontecimento, e «preocupados» atribui um estado aos representantes, formando predicado verbo-nominal.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg02-av1-q03",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Objeto direto, objeto indireto e circunstância",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u3-complemento-verbal"
+    ],
+    "contexto": "Uma ata registra «A coordenação enviou aos docentes, na sexta-feira, a proposta de calendário». A redação precisa permanecer fiel aos papéis de destinatário e conteúdo.",
+    "comando": "Como se classificam os três grupos ligados ao verbo «enviou»?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "«Aos docentes» e «na sexta-feira» são objetos indiretos, e «a proposta de calendário» é objeto direto.",
+        "justificativa": "A preposição em «na sexta-feira» introduz uma expressão temporal. O verbo não seleciona essa circunstância como complemento."
+      },
+      {
+        "letra": "B",
+        "texto": "«A proposta de calendário» é objeto direto, «aos docentes» é objeto indireto e «na sexta-feira» é circunstância de tempo.",
+        "justificativa": "A classificação identifica o conteúdo, o destinatário e o momento do envio de acordo com suas relações com o verbo."
+      },
+      {
+        "letra": "C",
+        "texto": "«A proposta de calendário» é sujeito posposto, «aos docentes» é objeto indireto, e «na sexta-feira» é circunstância temporal.",
+        "justificativa": "«A coordenação» é sujeito. «A proposta de calendário» expressa aquilo que foi enviado."
+      },
+      {
+        "letra": "D",
+        "texto": "«Aos docentes» é adjunto adverbial de lugar, «a proposta de calendário» é objeto direto e «na sexta-feira» indica tempo.",
+        "justificativa": "Aos docentes é o destinatário selecionado pela construção. Pessoas que recebem a proposta exercem função diferente de um local de envio."
+      },
+      {
+        "letra": "E",
+        "texto": "«A proposta de calendário» é objeto direto; «aos docentes» é complemento nominal de «proposta»; «na sexta-feira» indica tempo.",
+        "justificativa": "O grupo «aos docentes» completa a construção de enviar algo a alguém. A relação principal é com o verbo."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "«Enviar» articula o conteúdo enviado a seu destinatário. «A proposta de calendário» é objeto direto, «aos docentes» é indireto, e «na sexta-feira» situa o evento no tempo.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg02-av1-q04",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Complemento nominal e agente da passiva",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u4-complemento-nominal-e-agente-da-passiva"
+    ],
+    "contexto": "Um relatório contém a frase «A necessidade de revisão foi reconhecida pela comissão, durante a reunião». Na passagem para a voz ativa, o redator quer preservar o sentido e os participantes.",
+    "comando": "Qual versão e análise preservam as relações do original?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "«A revisão foi reconhecida pela comissão durante a reunião». «De revisão» indica o agente da passiva.",
+        "justificativa": "A versão converte o conteúdo da necessidade em objeto do reconhecimento e perde o nome que organiza a ideia inicial."
+      },
+      {
+        "letra": "B",
+        "texto": "«A comissão reconheceu durante a revisão a necessidade de reunião». «Durante a reunião» era complemento nominal de «necessidade».",
+        "justificativa": "O grupo introduzido por «durante» situa o reconhecimento no tempo. A redação troca os referentes revisão e reunião."
+      },
+      {
+        "letra": "C",
+        "texto": "«Reconheceram a necessidade de revisão durante a reunião». «Pela comissão» é adjunto adverbial, podendo ser omitido sem perder o responsável.",
+        "justificativa": "A expressão nomeia o agente. Com o sujeito indeterminado, a nova formulação deixa de indicar explicitamente quem reconheceu."
+      },
+      {
+        "letra": "D",
+        "texto": "«A comissão reconheceu a necessidade de revisão durante a reunião». «De revisão» completa «necessidade», e o agente da passiva torna-se sujeito.",
+        "justificativa": "A transformação conserva o agente, o conteúdo reconhecido e o tempo do evento. A relação nominal também permanece."
+      },
+      {
+        "letra": "E",
+        "texto": "«A comissão reconheceu a necessidade de revisão durante a reunião». «De revisão» é objeto indireto de «reconheceu», e a expressão temporal permanece.",
+        "justificativa": "A reescrita está adequada, porém o termo «de revisão» depende do substantivo. O objeto direto de «reconheceu» é «a necessidade de revisão»."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O grupo «de revisão» completa o nome «necessidade». A comissão pratica a ação de reconhecer na passiva e passa a sujeito na ativa. «Durante a reunião» continua sendo circunstância de tempo.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg02-av1-q05",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Subordinação e coordenação em um período misto",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u5-coordenacao-subordinacao-periodo-misto"
+    ],
+    "contexto": "Uma professora escreveu «A turma verificou que o autor mudou o argumento, mas a conclusão permaneceu igual». O exercício exige mapear o que se relaciona com «verificou» e o que é coordenado.",
+    "comando": "Qual descrição dá conta das três orações?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A oração introduzida por «que» funciona como objeto direto de «verificou». A oração iniciada por «mas» estabelece coordenação adversativa.",
+        "justificativa": "«Verificou isso» evidencia a função da substantiva. «Mas» coordena o membro seguinte ao primeiro, que contém a oração subordinada."
+      },
+      {
+        "letra": "B",
+        "texto": "A oração introduzida por «que» é adjetiva restritiva de «turma». A oração iniciada por «mas» estabelece coordenação adversativa.",
+        "justificativa": "O «que» introduz o conteúdo de «verificou» e não caracteriza um antecedente nominal."
+      },
+      {
+        "letra": "C",
+        "texto": "A oração introduzida por «que» apresenta causa. A oração iniciada por «mas» é adverbial concessiva.",
+        "justificativa": "O primeiro segmento completa o verbo e o segundo é membro coordenado. A ideia de contraste não basta para afirmar subordinação."
+      },
+      {
+        "letra": "D",
+        "texto": "As três orações são coordenadas. Os dois conectivos relacionam enunciados que exercem funções equivalentes.",
+        "justificativa": "A oração «que o autor mudou o argumento» ocupa uma função dentro do primeiro membro e depende de «verificou»."
+      },
+      {
+        "letra": "E",
+        "texto": "A oração introduzida por «que» é sujeito de «verificou». A oração iniciada por «mas» é coordenada conclusiva.",
+        "justificativa": "O sujeito de «verificou» é «a turma», e «mas» assinala contraste. A primeira subordinada é objeto direto."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "«Que o autor mudou o argumento» explicita o conteúdo verificado e se subordina ao verbo «verificou». «Mas a conclusão permaneceu igual» se coordena adversativamente ao membro anterior.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "cg02-av1-q06",
+    "disciplina": "CG02",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Concordância e regência na revisão formal",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg02-u6-concordancia-e-regencia"
+    ],
+    "contexto": "Um comunicado diz «Devem haver duas notas anexo. As professoras assistiram a reunião e ficaram favoráveis a proposta». A versão final deve preservar o sentido e atender à norma formal.",
+    "comando": "Qual versão corrige a concordância e a regência dos termos indicados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Devem haver duas notas anexas. As professoras assistiram à reunião e ficaram favoráveis à proposta.",
+        "justificativa": "A regência e o adjetivo estão adequados. Na locução com «haver» existencial, «deve» permanece no singular."
+      },
+      {
+        "letra": "B",
+        "texto": "Deve haver duas notas anexas. As professoras assistiram a reunião e ficaram favoráveis à proposta.",
+        "justificativa": "A acepção de «assistir» como presenciar pede, na norma formal, a preposição «a», fundida com o artigo."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve haver duas notas anexas. As professoras assistiram à reunião e ficaram favoráveis à proposta.",
+        "justificativa": "A forma atende à impessoalidade, à concordância nominal e às duas regências preposicionadas."
+      },
+      {
+        "letra": "D",
+        "texto": "Deve haver duas notas anexa. As professoras assistiram à reunião e ficaram favoráveis à proposta.",
+        "justificativa": "As regências foram ajustadas, mas «anexa» precisa concordar no plural com «notas»."
+      },
+      {
+        "letra": "E",
+        "texto": "Deve haver duas notas anexas. As professoras assistiram à reunião e ficaram favorável à proposta.",
+        "justificativa": "O predicativo «favorável» precisa concordar em número com «as professoras»."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "«Haver» existencial é impessoal. «Anexas» concorda com «notas». «Assistir» no sentido de presenciar e «favorável» regem «a», que se funde com o artigo antes de «reunião» e «proposta».",
+    "atualizadoEm": "2026-12-12"
+  }
+]
