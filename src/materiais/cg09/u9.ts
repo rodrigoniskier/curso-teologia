@@ -1,7 +1,7 @@
 import type { MaterialUnidade } from '../../tipos';
 
 export const material: MaterialUnidade = {
-  "id": "cg09-u9-pais-igreja",
+  id: "cg09-u9-pais-igreja",
   "disciplina": "CG09",
   "unidade": 9,
   "titulo": "Filosofia Patrística I",

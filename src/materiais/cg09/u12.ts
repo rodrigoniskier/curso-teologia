@@ -1,7 +1,7 @@
 import type { MaterialUnidade } from '../../tipos';
 
 export const material: MaterialUnidade = {
-  "id": "cg09-u12-boecio-anselmo",
+  id: "cg09-u12-boecio-anselmo",
   "disciplina": "CG09",
   "unidade": 12,
   "titulo": "Filosofia Medieval I",

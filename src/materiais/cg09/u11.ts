@@ -1,7 +1,7 @@
 import type { MaterialUnidade } from '../../tipos';
 
 export const material: MaterialUnidade = {
-  "id": "cg09-u11-agostinho-vontade-graca-cidades",
+  id: "cg09-u11-agostinho-vontade-graca-cidades",
   "disciplina": "CG09",
   "unidade": 11,
   "titulo": "Filosofia Patrística III",

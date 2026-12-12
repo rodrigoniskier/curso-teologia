@@ -1,7 +1,7 @@
 import type { MaterialUnidade } from '../../tipos';
 
 export const material: MaterialUnidade = {
-  "id": "cg09-u15-tomas-lei-bem-comum",
+  id: "cg09-u15-tomas-lei-bem-comum",
   "disciplina": "CG09",
   "unidade": 15,
   "titulo": "Filosofia Medieval IV",
