@@ -85,9 +85,10 @@ export const material: MaterialUnidade = {
       enunciado: "Um colega escreveu na apostila que Esdras 1 data a entrada de Ciro na Babilônia em 539 a.C. e que o templo já estava pronto quando o primeiro grupo chegou.",
       itens: [
         "Leia Esdras 1:1–5 e 6:14–15 e aponte o que cada passagem situa.",
+        "Compare com o quadro cronológico de Michael Zank no acervo. Identifique a data da conquista da Babilônia e a referência à retomada do culto em Jerusalém.",
         "Reescreva o parágrafo distinguindo data de referência, autorização e conclusão."
       ],
-      resposta: "539 a.C. é a data de referência da conquista persa da Babilônia. Esdras 1 situa a autorização no primeiro ano de Ciro e narra a preparação para subir a Jerusalém. Esdras 6 situa a conclusão no sexto ano de Dario. São eventos diferentes em uma reconstrução com várias etapas."
+      resposta: "O quadro de Zank situa a conquista persa da Babilônia em 539 a.C. e a retomada do culto em Jerusalém por volta de 515 a.C. Esdras 1 situa a autorização no primeiro ano de Ciro e narra a preparação para subir a Jerusalém. Esdras 6 situa a conclusão do templo no sexto ano de Dario. Na sua linha do tempo, anote de onde veio cada data e registre a autorização e a conclusão em entradas distintas."
     }
   ],
   fontes: [
@@ -126,7 +127,18 @@ export const material: MaterialUnidade = {
       tipo: "curso",
       acesso: "livre",
       nota: "Aula e transcrição públicas. Use o panorama do antigo Oriente Próximo e a cronologia introdutória da monarquia, de Samaria e de Jerusalém."
+    },
+    {
+      id: "zank-bu-cronologia-israel",
+      autor: "Michael Zank",
+      titulo: "Israelite History in the Context of the Ancient Near East",
+      publicacao: "Boston University",
+      url: "https://www.bu.edu/mzank/Jerusalem/cp/ANE.html",
+      idioma: "en",
+      tipo: "curso",
+      acesso: "livre",
+      nota: "Material didático aberto. O quadro de datas situa a tomada de Jerusalém em 597 a.C., a conquista persa da Babilônia e a retomada do culto no período do Segundo Templo."
     }
   ],
-  atualizadoEm: "2026-12-11"
+  atualizadoEm: "2026-12-12"
 };

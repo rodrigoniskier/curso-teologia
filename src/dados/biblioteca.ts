@@ -1683,6 +1683,19 @@ export const biblioteca: ObraLivre[] = [
     nota: 'Aula e transcrição públicas. Use o panorama do antigo Oriente Próximo e a cronologia introdutória da monarquia, de Samaria e de Jerusalém.',
     base: 'edição autorizada',
   },
+  {
+    id: 'zank-bu-cronologia-israel',
+    autor: 'Michael Zank',
+    ano: '—',
+    titulo: 'Israelite History in the Context of the Ancient Near East',
+    publicacao: 'Boston University',
+    url: 'https://www.bu.edu/mzank/Jerusalem/cp/ANE.html',
+    idioma: 'en',
+    acesso: 'livre',
+    disciplinas: ['TE01'],
+    nota: 'Material didático aberto. O quadro de datas situa a tomada de Jerusalém em 597 a.C., a conquista persa da Babilônia e a retomada do culto no período do Segundo Templo.',
+    base: 'edição autorizada',
+  },
 ];
 
 export const porDisciplina = (codigo: string) =>
