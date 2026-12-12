@@ -34,7 +34,7 @@ export const homiletica: Verbete = {
         {
           escola: 'Sermão textual',
           sintese:
-            'Toma um versículo ou frase curta e extrai dele os pontos do sermão, muitas vezes pela estrutura das palavras. Fica a meio caminho: usa o texto como fonte dos tópicos, mas normalmente sem o contexto que lhes dá sentido.',
+            'Toma um versículo ou frase curta e extrai dele os pontos do sermão, muitas vezes pela estrutura das palavras. Usar um texto breve pede atenção ao argumento que o cerca. Há exposição quando o sentido contextual do trecho governa os pontos e a aplicação.',
         },
         {
           escola: 'Sermão expositivo',
@@ -51,7 +51,7 @@ export const homiletica: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'A distinção decisiva não é o tamanho da passagem nem a quantidade de grego citado. É esta: em uma exposição, alguém que discordasse do pregador poderia verificar a mensagem abrindo a Bíblia — porque o sermão se oferece à conferência do texto. Nos outros modelos, a mensagem depende da autoridade de quem fala.',
+        'A distinção decisiva não é o tamanho da passagem nem a quantidade de grego citado. É esta: em uma exposição, alguém que discordasse do pregador poderia verificar a mensagem abrindo a Bíblia — porque o sermão se oferece à conferência do texto. Uma mensagem temática também se oferece à conferência quando demonstra a contribuição de cada texto em seu contexto.',
     },
     { tipo: 'secao', titulo: 'A ideia central', nivel: 2 },
     {
@@ -68,13 +68,13 @@ export const homiletica: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'A ideia central do texto ainda não é a ideia central do sermão. Entre uma e outra há uma segunda pergunta: o que este texto, dito a estes ouvintes, exige? A ideia homilética é a ideia exegética dirigida a alguém. É aqui que a exposição se separa da aula: a aula informa, a pregação interpela.',
+        'A ideia central do texto ainda não é a ideia central do sermão. Entre uma e outra há uma segunda pergunta: o que este texto, dito a estes ouvintes, exige? A ideia homilética é a ideia exegética dirigida a alguém. Na pregação, a explicação prepara uma resposta concreta da assembleia à Palavra proclamada.',
     },
     { tipo: 'secao', titulo: 'Pregar Cristo sem alegorizar', nivel: 2 },
     {
       tipo: 'paragrafo',
       texto:
-        'A tradição reformada insiste que todo o cânon aponta para Cristo, e tem base explícita para isso: no caminho de Emaús, "começando por Moisés e discorrendo por todos os profetas, expôs-lhes o que a seu respeito constava em todas as Escrituras" (Lc 24.27). Pregar o Antigo Testamento como se Cristo não existisse é pregá-lo como um rabino o pregaria.',
+        'A tradição reformada insiste que todo o cânon aponta para Cristo, e tem base explícita para isso: no caminho de Emaús, "começando por Moisés e discorrendo por todos os profetas, expôs-lhes o que a seu respeito constava em todas as Escrituras" (Lc 24.27). A pregação cristã situa cada passagem do Antigo Testamento nessa história e demonstra a relação por meio do testemunho do cânon.',
     },
     {
       tipo: 'paragrafo',
@@ -99,7 +99,7 @@ export const homiletica: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'A forma do sermão não é questão de gosto. Se a estrutura do texto governa a estrutura da mensagem, então um texto narrativo pregado em três pontos alinhados está sendo traído na forma ainda que respeitado no conteúdo — porque a narrativa comunica por tensão e desfecho, não por enumeração.',
+        'A forma do sermão não é questão de gosto. Se a estrutura do texto governa a estrutura da mensagem, uma narrativa pode ser exposta em movimentos que acompanham sua tensão e seu desfecho. Um esboço em pontos é útil quando deixa audível a função das cenas e preserva esse percurso.',
     },
     {
       tipo: 'citacao',
@@ -112,7 +112,7 @@ export const homiletica: Verbete = {
     {
       tipo: 'paragrafo',
       texto:
-        'Sobre a entrega, a tradição é mais sóbria do que se supõe. Não recomenda leitura de manuscrito nem improviso: recomenda domínio tal do material que o pregador possa olhar as pessoas enquanto fala. O que se prega é uma mensagem dirigida a alguém, e mensagens dirigidas se dizem olhando para quem as recebe.',
+        'Sobre a entrega, a tradição é mais sóbria do que se supõe. Manuscrito, esboço ou notas breves podem servir a quem domina o material. O modo de entrega deve permitir que o pregador dirija suas palavras às pessoas e acompanhe sua escuta. O que se prega é uma mensagem dirigida a alguém, e mensagens dirigidas se dizem olhando para quem as recebe.',
     },
     { tipo: 'secao', titulo: 'A doutrina', nivel: 2 },
     {
@@ -150,7 +150,7 @@ export const homiletica: Verbete = {
       idioma: 'en',
       tipo: 'obra-primaria',
       acesso: 'livre',
-      nota: 'A segunda série trata sobretudo da entrega e da voz — o material da unidade 4 do programa de TP14.',
+      nota: 'A segunda série inclui palestras sobre postura, ação, gestos e o zelo ministerial, temas da unidade 4 de TP14.',
     },
     {
       id: 'calvino-institutas',
