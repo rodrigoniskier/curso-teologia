@@ -10,7 +10,7 @@ export const bibliotecaTp14: ObraLivre[] = [
     url: 'https://ebible.org/porbr2018/',
     idioma: 'pt',
     acesso: 'livre',
-    disciplinas: ['TP14'],
+    disciplinas: ['TP14', 'TE01'],
     nota: 'Edição em português atualizada a partir da tradução de Almeida de 1819, oferecida integralmente sob licença CC BY 3.0 Brasil.',
     base: 'edição autorizada',
   },
