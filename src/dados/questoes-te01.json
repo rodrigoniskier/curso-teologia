@@ -358,5 +358,320 @@
     "gabarito": "C",
     "justificativa": "A posse da terra e o livramento por um líder não dispensam discernimento moral. A aplicação procura o julgamento construído por cada narrativa. Em Rute, o cuidado é reconhecido a partir de atos concretos de proteção e acolhimento.",
     "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q01",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Ênfases narrativas em Reis e Crônicas",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u9-samuel-reis-cronicas"
+    ],
+    "contexto": "Para uma exposição sobre Manassés, uma turma lê 2 Reis 21:1–18 e 2 Crônicas 33:1–20. Uma pessoa menciona a culpa de Judá. Outra chama atenção para a oração e o retorno do rei.",
+    "comando": "Escolha a síntese que respeita o que cada narrativa afirma.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Reis apresenta a conversão do rei como motivo da prosperidade de Judá. Crônicas relaciona a política de Manassés exclusivamente com a queda de Jerusalém.",
+        "justificativa": "A humilhação e a reforma são relatadas em Crônicas. Reis dá destaque à idolatria de Manassés e às consequências coletivas do reinado."
+      },
+      {
+        "letra": "B",
+        "texto": "Ambos registram a infidelidade. Reis desenvolve a culpa de Judá e Crônicas acrescenta a humilhação, a oração e a reforma do rei.",
+        "justificativa": "A resposta conserva o dado compartilhado e reconhece as seleções e finalidades próprias das duas narrativas."
+      },
+      {
+        "letra": "C",
+        "texto": "Como Reis silencia sobre a oração de Manassés, a passagem afirma que o rei morreu sem se humilhar. Crônicas expressa a posição oposta.",
+        "justificativa": "O silêncio de Reis sobre a humilhação não constitui uma afirmação de que ela não aconteceu."
+      },
+      {
+        "letra": "D",
+        "texto": "Crônicas acrescenta uma mudança no rei e, assim, revoga a avaliação de Reis sobre os efeitos públicos de seu governo.",
+        "justificativa": "A mudança posterior do rei não apaga o que as duas obras afirmam acerca da infidelidade e de seu efeito no povo."
+      },
+      {
+        "letra": "E",
+        "texto": "A diferença mostra que os dois textos usam o mesmo nome para governantes de gerações distintas, permitindo separar os relatos.",
+        "justificativa": "Os livros apresentam o mesmo rei de Judá. A diferença é de seleção narrativa, e não de identificação do personagem."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Reis e Crônicas descrevem a infidelidade de Manassés. Ao contarem a história segundo suas finalidades, Reis expõe consequências coletivas e Crônicas registra humilhação, oração e mudança.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q02",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Alcance e limites da restauração no período persa",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u10-esdras-neemias-ester"
+    ],
+    "contexto": "Uma igreja estuda Esdras 6:14–22, Neemias 5:1–13 e 9:36–37. O grupo quer usar a reconstrução como palavra de esperança para lidar com um problema comunitário.",
+    "comando": "Qual síntese relaciona adequadamente os três textos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A conclusão do templo encerrou a sujeição política a potências estrangeiras. A oração em Neemias trata apenas dos anos anteriores à reconstrução.",
+        "justificativa": "Neemias 9 fala da sujeição presente, embora já houvesse culto em Judá."
+      },
+      {
+        "letra": "B",
+        "texto": "A reconstrução do templo torna secundária a crise de dívidas. Neemias 5 trata de um assunto separado do modo de viver diante de Deus.",
+        "justificativa": "O tratamento dado aos endividados é parte da responsabilidade da comunidade restaurada e ocupa lugar decisivo na narrativa."
+      },
+      {
+        "letra": "C",
+        "texto": "O problema de dívidas transforma a alegria da inauguração do templo em celebração imprópria. O culto poderia recomeçar depois que a situação social fosse resolvida.",
+        "justificativa": "Esdras registra a alegria da dedicação. Neemias acrescenta exigências de justiça sem desautorizar a celebração narrada."
+      },
+      {
+        "letra": "D",
+        "texto": "A dedicação do templo celebra a retomada do culto. A crise de dívidas exige reforma interna, e a oração reconhece que a comunidade continua sob domínio imperial.",
+        "justificativa": "A resposta preserva a alegria da restauração, suas responsabilidades concretas e os limites do avanço político."
+      },
+      {
+        "letra": "E",
+        "texto": "A oração pela restauração afirma que a principal obra inacabada era o muro. Depois de concluí-lo, a narrativa apresenta o fim dos conflitos e do poder persa.",
+        "justificativa": "Neemias 9 mantém a referência à sujeição imperial. As reformas do final de Neemias também mostram a continuidade dos problemas."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A restauração envolveu culto e reconstrução. Os relatos também examinam o modo como a comunidade trata os vulneráveis e reconhecem a continuidade da sujeição política.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q03",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 11,
+    "tipoItem": "resposta-unica",
+    "tema": "O sofrimento sem diagnóstico apressado",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u11-jo-eclesiastes-cantares"
+    ],
+    "contexto": "Em uma visita, duas pessoas citam Jó 4:7–8 e Eclesiastes 2:18–26. A primeira supõe que uma perda revela uma culpa oculta. A segunda conclui que trabalhar perdeu o sentido porque outra pessoa receberá os resultados.",
+    "comando": "Escolha a resposta que se apoia melhor na leitura dos dois livros.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tome a fala de Elifaz como diagnóstico presumido e leia Eclesiastes como chamado a garantir por escrito o destino do trabalho.",
+        "justificativa": "A moldura de Jó põe em questão a acusação dos amigos. O problema em Eclesiastes inclui limites que um acordo humano não elimina."
+      },
+      {
+        "letra": "B",
+        "texto": "Use a restauração de Jó para prever a restituição de toda perda e entenda a satisfação em Eclesiastes como prêmio proporcional ao esforço.",
+        "justificativa": "O final de Jó não constitui promessa de compensação idêntica a todos. A satisfação em Eclesiastes é recebida como dádiva."
+      },
+      {
+        "letra": "C",
+        "texto": "Leia a acusação de Elifaz à luz de Jó 1 e 42. Em Eclesiastes, reconheça o limite do controle sobre o futuro e a possibilidade de receber satisfação como dádiva.",
+        "justificativa": "A opção respeita as vozes de Jó e a tensão observada em Eclesiastes entre trabalho, fragilidade e gratidão."
+      },
+      {
+        "letra": "D",
+        "texto": "Considere os amigos de Jó plenamente corretos no caso concreto e use Eclesiastes para desligar escolhas presentes de qualquer responsabilidade moral.",
+        "justificativa": "Deus repreende os amigos. Eclesiastes chama a temer a Deus e inclui o juízo divino em 12:13–14."
+      },
+      {
+        "letra": "E",
+        "texto": "Suponha que Jó conhece o desafio do acusador, assim como o leitor, e faça de Eclesiastes uma promessa de que o trabalhador verá todo o fruto da sua obra.",
+        "justificativa": "A moldura revela algo ao leitor que Jó não recebe no debate. Eclesiastes sublinha a perda de controle sobre o que fica para outros."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "O narrador não fornece base para deduzir culpa do sofrimento de Jó. Eclesiastes reconhece a limitação do trabalhador e conserva espaço para a alegria recebida de Deus.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q04",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 12,
+    "tipoItem": "resposta-unica",
+    "tema": "Lamento e discernimento na fala",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u12-salmos-proverbios"
+    ],
+    "contexto": "Num encontro pastoral, uma pessoa sugere usar os Salmos 42–43 e Provérbios 15:1 para tratar de um conflito. O grupo quer encorajar a oração e orientar uma resposta cuidadosa.",
+    "comando": "Qual uso dos textos respeita melhor a função de cada gênero?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deixe que a oração dê voz à aflição e à esperança. Use o provérbio para orientar o modo de responder, reconhecendo que a reação da outra pessoa não está sob nosso controle.",
+        "justificativa": "Os Salmos têm um movimento de queixa, pedido e esperança. O provérbio descreve o efeito ordinário da mansidão e convida ao discernimento."
+      },
+      {
+        "letra": "B",
+        "texto": "Leia somente o refrão dos Salmos 42–43 para evitar a queixa e use Provérbios 15:1 como garantia de que a outra pessoa irá se acalmar.",
+        "justificativa": "O refrão adquire função na oração completa. O dito sapiencial orienta a conduta, mas não determina todas as reações."
+      },
+      {
+        "letra": "C",
+        "texto": "Trate o lamento como fórmula para mudar a resposta do interlocutor e reserve o provérbio para prever o desfecho da intervenção.",
+        "justificativa": "Os poemas se dirigem a Deus. O provérbio orienta o modo de falar e não é um instrumento para prever resultados."
+      },
+      {
+        "letra": "D",
+        "texto": "Transforme o lamento em instrução direta para corrigir a outra pessoa e tome a resposta branda como obrigação de omitir o problema.",
+        "justificativa": "O lamento traz a dor diante do Senhor. A mansidão não impede uma correção leal e fundamentada."
+      },
+      {
+        "letra": "E",
+        "texto": "Use o provérbio para despedir a pessoa que expressa aflição e aplique o refrão dos salmos como sinal de que o conflito já terminou.",
+        "justificativa": "Os textos permitem oração mesmo durante a aflição. A esperança repetida nos salmos não pressupõe que a situação já tenha mudado."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "A oração orienta o que se leva diante de Deus. O provérbio orienta como agir diante do próximo. A aplicação ganha precisão ao distinguir essas funções.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q05",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 13,
+    "tipoItem": "resposta-unica",
+    "tema": "Profecia em contexto e recepção canônica",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u13-isaias-jeremias"
+    ],
+    "contexto": "Uma turma compara Isaías 7:1–17 com Mateus 1:22–23 e Jeremias 31:31–34 com Hebreus 8:6–13. O professor pede que cada grupo exponha a situação original e a leitura do Novo Testamento.",
+    "comando": "Qual proposta cumpre as duas tarefas?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Interprete Isaías somente pelo nascimento de Jesus e Jeremias somente pelo sacerdócio de Cristo, deixando a crise de Acaz e a situação de Judá para outra aula.",
+        "justificativa": "A recepção cristã precisa ser demonstrada sem retirar o sentido das duas palavras para seus primeiros ouvintes."
+      },
+      {
+        "letra": "B",
+        "texto": "Limite Isaías à crise de Acaz e Jeremias à volta do exílio. Trate os usos em Mateus e Hebreus apenas como repetições de vocabulário.",
+        "justificativa": "Mateus afirma cumprimento, e Hebreus apresenta Jesus como mediador da nova aliança ao citar a promessa."
+      },
+      {
+        "letra": "C",
+        "texto": "Aplique o sinal de Isaías à garantia de estabilidade política e reduza a nova aliança de Jeremias à recobrança do território.",
+        "justificativa": "O contexto do sinal é mais amplo do que uma garantia política genérica. Jeremias promete lei no coração, conhecimento de Deus e perdão."
+      },
+      {
+        "letra": "D",
+        "texto": "Faça de Mateus a primeira explicação da nova aliança e de Hebreus a primeira interpretação do sinal dado à casa de Davi.",
+        "justificativa": "A associação inverte as passagens. Mateus recebe a promessa de Emanuel, e Hebreus cita Jeremias sobre a nova aliança."
+      },
+      {
+        "letra": "E",
+        "texto": "Explique o sinal à casa de Davi durante a crise de Acaz e o cumprimento reconhecido por Mateus. Depois, situe a nova aliança prometida a Israel e Judá e sua recepção em Hebreus.",
+        "justificativa": "A resposta demonstra a pertinência de cada palavra profética e o desenvolvimento canônico que o Novo Testamento explicita."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A leitura pode começar por destinatários e crise histórica, e então seguir a afirmação de cumprimento feita por Mateus e a exposição da mediação de Cristo em Hebreus.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q06",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 14,
+    "tipoItem": "resposta-unica",
+    "tema": "A explicação bíblica das visões",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u14-ezequiel-daniel"
+    ],
+    "contexto": "Um grupo lê Ezequiel 37:1–14 e Daniel 7:2–27. Em vez de começar por um quadro de acontecimentos contemporâneos, o professor pede que os estudantes encontrem as explicações oferecidas nas próprias passagens.",
+    "comando": "Qual resultado corresponde ao método proposto?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os ossos representam nações vizinhas, e os animais de Daniel representam os deportados de Judá que esperam retornar.",
+        "justificativa": "Ezequiel 37:11 identifica os ossos como a casa de Israel. Daniel associa os animais aos reis ou reinos."
+      },
+      {
+        "letra": "B",
+        "texto": "Os ossos apresentam apenas a ressurreição de cada pessoa, e os animais estabelecem uma data contemporânea para o fim.",
+        "justificativa": "A interpretação de Ezequiel começa com a restauração da casa de Israel. Daniel 7 explica o destino dos poderes sem fornecer essa data."
+      },
+      {
+        "letra": "C",
+        "texto": "Os ossos dão imagem à casa de Israel sem esperança, e Daniel relaciona os animais a poderes julgados antes da entrega de um reino duradouro.",
+        "justificativa": "A leitura parte das identificações feitas nos textos e acompanha o clímax de cada visão."
+      },
+      {
+        "letra": "D",
+        "texto": "A visão dos ossos termina quando o povo define sua estratégia de retorno, e Daniel identifica a perseverança com a ampliação do poder das bestas.",
+        "justificativa": "A restauração é obra do Senhor em Ezequiel. Em Daniel, o tribunal limita a autoridade do poder arrogante."
+      },
+      {
+        "letra": "E",
+        "texto": "Ambas as passagens deixam os símbolos sem interpretação, de modo que o leitor precisa recorrer a uma chave externa antes de ler o desfecho.",
+        "justificativa": "Ezequiel 37:11–14 e Daniel 7:15–27 fornecem explicações integradas às respectivas visões."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Os profetas fornecem chaves dentro das próprias passagens. Elas fazem a interpretação começar pela restauração da casa de Israel e pelo juízo dos poderes em relação ao reino do Altíssimo.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "te01-av2-q07",
+    "disciplina": "TE01",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "A distinção entre oráculos dirigidos a Nínive",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "te01-u15-os-doze-profetas"
+    ],
+    "contexto": "Uma turma compara Jonas 3–4 e Naum 1:7–8 e 3:1–7. Dois participantes estranham ouvir, sobre a mesma cidade, uma narrativa de livramento e um anúncio de ruína.",
+    "comando": "Qual síntese explica o contraste preservando o argumento de cada livro?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Jonas descreve Nínive já destruída, enquanto Naum descreve a pregação que leva a cidade a arrepender-se.",
+        "justificativa": "A sequência inverte os livros. Em Jonas, a cidade reage à pregação. Naum anuncia a ruína."
+      },
+      {
+        "letra": "B",
+        "texto": "Ambos descrevem a reação daquela mesma geração ao mesmo oráculo, com finais diferentes para um único episódio.",
+        "justificativa": "Os livros apresentam situações e modos de escrever distintos. A identificação da cidade não prova que seja o mesmo episódio."
+      },
+      {
+        "letra": "C",
+        "texto": "Naum retoma a última pergunta de Jonas e declara que o arrependimento da cidade nunca teve valor.",
+        "justificativa": "Jonas 3 narra o livramento diante da resposta da cidade. Naum denuncia a violência imperial no contexto do seu próprio anúncio."
+      },
+      {
+        "letra": "D",
+        "texto": "Jonas confronta a resistência do profeta à misericórdia para com uma cidade que se arrepende. Naum anuncia juízo sobre Nínive e alívio diante da sua violência.",
+        "justificativa": "A resposta mantém o sentido narrativo de Jonas e a acusação e o consolo do oráculo de Naum."
+      },
+      {
+        "letra": "E",
+        "texto": "O destaque principal de Jonas é o poder militar de Judá, e o de Naum é o abandono de Jerusalém pelos deportados.",
+        "justificativa": "Jonas examina a compaixão do Senhor e a reação do profeta. Naum concentra sua palavra no fim de Nínive."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "O contraste permite comparar como misericórdia e juízo são anunciados em situações diversas. Em Jonas, a resposta de Nínive põe em questão a atitude do profeta. Em Naum, a violência do império está no centro da denúncia.",
+    "atualizadoEm": "2026-12-12"
   }
 ]
