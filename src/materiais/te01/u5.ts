@@ -183,15 +183,15 @@ export const material: MaterialUnidade = {
       nota: "Decreto de 8 de abril de 1546, na tradução de Theodore Alois Buckley. Compare a lista e o parágrafo sobre os livros com todas as suas partes."
     },
     {
-      id: "peshitta-edicao-nli",
-      autor: "Bas ter Haar Romeny e Wido Th. van Peursen (orgs.)",
-      titulo: "Peshitta Online — descrição da edição crítica",
-      publicacao: "Biblioteca Nacional de Israel",
-      url: "https://www.nli.org.il/en/books/NNL_ALEPH997010684599705171/NLI",
+      id: "etcbc-peshitta-text-fabric",
+      autor: "Eep Talstra Centre for Bible and Computer",
+      titulo: "Peshitta — The Syriac Old Testament in Text-Fabric",
+      publicacao: "GitHub",
+      url: "https://github.com/ETCBC/peshitta",
       idioma: "en",
       tipo: "acervo",
       acesso: "livre",
-      nota: "A ficha pública apresenta o projeto editorial e identifica o texto siríaco como tradução antiga a partir do hebraico. O acesso à ficha é livre."
+      nota: "Acervo aberto para pesquisa do Antigo Testamento siríaco. A apresentação do projeto descreve a versão antiga, identifica o corpus e remete à documentação sobre a procedência do texto."
     },
     {
       id: "iaa-rolos-linguas-testemunhas",
