@@ -1,0 +1,122 @@
+name: Inspeção em navegador — TS01 U01
+on:
+  push:
+    branches: [verify/ts01-u1-96694e8]
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: 96694e8a4e38c6238b805345d529acd1f5eee204
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Compilar o commit do PR
+        run: |
+          test "$(git rev-parse HEAD)" = "96694e8a4e38c6238b805345d529acd1f5eee204"
+          npm ci
+          npm run build
+      - name: Inspecionar a aula em Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/portal-chromium" --no-fund --no-audit playwright@1.56.1
+          "$RUNNER_TEMP/portal-chromium/node_modules/.bin/playwright" install --with-deps --only-shell chromium
+          npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > "$RUNNER_TEMP/portal-preview.log" 2>&1 &
+          portal_server_pid=$!
+          trap 'kill "$portal_server_pid" 2>/dev/null || true' EXIT
+          curl --retry 15 --retry-connrefused --retry-delay 1 --fail --silent --show-error http://127.0.0.1:4173/ --output /dev/null
+          mkdir -p inspecao-ts01
+          export PORTAL_PLAYWRIGHT="$RUNNER_TEMP/portal-chromium/node_modules/playwright"
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+          const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
+          const origin = 'http://127.0.0.1:4173';
+          const unitPath = '/disciplina/TS01/unidade/1';
+          const articlePath = '/disciplina/TS01/ts01-prolegomenos';
+          const sources = [
+            'https://ebible.org/porbr2018/',
+            'https://ipib.org.br/confissao-de-fe-de-westminster/',
+            'https://www.ccel.org/ccel/calvin/institutes.all.html'
+          ];
+
+          async function checkLayout(page) {
+            const layout = await page.evaluate(async () => {
+              await document.fonts.ready;
+              const main = document.querySelector('main') ?? document.body;
+              return {
+                overflow: document.documentElement.scrollWidth > window.innerWidth,
+                text: main.innerText
+              };
+            });
+            assert.equal(layout.overflow, false, 'Transbordo horizontal');
+            assert.doesNotMatch(layout.text, /\*|não (?:encontrad[oa]|foi possível carregar)|ainda não foi publicado/i);
+          }
+
+          async function checkViewport(browser, name, viewport) {
+            const page = await browser.newPage({ viewport, isMobile: name === 'celular', hasTouch: name === 'celular' });
+            const errors = [];
+            page.on('pageerror', error => errors.push(error.message));
+            page.on('console', message => {
+              if (message.type() === 'error') errors.push(message.text());
+            });
+            try {
+              const response = await page.goto(origin + unitPath);
+              assert.equal(response.status(), 200);
+              await page.getByText('Aula da unidade', { exact: true }).waitFor();
+              await page.getByText(/concluída e verificada/).waitFor();
+              const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
+              assert.equal(await sections.count(), 5);
+              const answers = page.getByText('Conferir resposta comentada', { exact: true });
+              assert.equal(await answers.count(), 3);
+              for (const answer of await answers.all()) {
+                await answer.click();
+                assert.equal(await answer.evaluate(summary => summary.parentElement.open), true);
+                assert.ok((await answer.evaluate(summary => summary.nextElementSibling.innerText)).trim().length > 30);
+              }
+              await checkLayout(page);
+              for (const source of sources) {
+                assert.equal(await page.locator('article a[href="' + source + '"]').count(), 1);
+              }
+              await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
+
+              await page.locator('a[href="' + articlePath + '"]').click();
+              await page.getByRole('heading', { name: 'O que é Teologia Sistemática', exact: true }).waitFor();
+              await checkLayout(page);
+              for (const id of ['ts01-revelacao', 'ts01-inspiracao']) {
+                assert.ok(await page.locator('a[href="/disciplina/TS01/' + id + '"]').count() > 0);
+              }
+              await page.locator('a[href="/disciplina/TS01/ts01-revelacao"]').first().click();
+              await page.getByRole('heading', { name: 'A Revelação Geral e a Revelação Especial', exact: true }).waitFor();
+              assert.ok(await page.locator('a[href="' + articlePath + '"]').count() > 0, 'Relação de volta não encontrada');
+              await checkLayout(page);
+              assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
+              console.log(name + ': aula, três respostas, fontes, navegação, reciprocidade e layout conferidos em ' + viewport.width + '×' + viewport.height);
+            } finally {
+              await page.close();
+            }
+          }
+
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              await checkViewport(browser, 'desktop', { width: 1366, height: 900 });
+              await checkViewport(browser, 'celular', { width: 390, height: 844 });
+            } finally {
+              await browser.close();
+            }
+          })().catch(error => {
+            console.error(error);
+            process.exitCode = 1;
+          });
+          NODE
+      - name: Guardar capturas da inspeção
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: inspecao-ts01-u01
+          path: inspecao-ts01
+          retention-days: 14
