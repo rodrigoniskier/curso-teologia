@@ -2177,6 +2177,19 @@ export const biblioteca: ObraLivre[] = [
     nota: 'Guia público de educação financeira. O módulo 2 trabalha orçamento pessoal e familiar por planejamento, registro, agrupamento e avaliação.',
     base: 'edição autorizada',
   },
+  {
+    id: 'ipb-gtsi-parte-comum',
+    autor: 'Igreja Presbiteriana do Brasil',
+    ano: '2019',
+    titulo: 'Guia de Trabalho das Sociedades Internas — Parte Comum',
+    publicacao: 'IPB — Guia unificado',
+    url: 'https://ipbgraca.org.br/documentos/manual_unificado_IPB2019.pdf',
+    idioma: 'pt',
+    acesso: 'livre',
+    disciplinas: ['TP02'],
+    nota: 'A Parte Comum reúne as regras de organização e supervisão das sociedades internas. A edição reproduz a aprovação do relatório pela CE-SC/IPB em 2015.',
+    base: 'edição autorizada',
+  },
 ];
 
 export const porDisciplina = (codigo: string) =>

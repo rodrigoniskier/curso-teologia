@@ -358,5 +358,320 @@
     "gabarito": "C",
     "justificativa": "Romanos 12 e 1 Coríntios 12 orientam a avaliação sóbria e o serviço ao corpo. Experiência acompanhada, retorno da comunidade e definição de responsabilidades ajudam a decidir sobre eventual ampliação da incumbência.",
     "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q01",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Edificação espiritual e responsabilidade compartilhada",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u9-responsabilidade-espiritual-pelo-rebanho"
+    ],
+    "contexto": "O Conselho verifica que a pregação tem continuidade, mas pessoas recém-chegadas relatam que ninguém as acompanha entre os encontros. Os oficiais descobrem que vários nomes ficaram apenas na agenda pessoal do pastor.",
+    "comando": "Qual decisão aplica Atos 20:28 e Efésios 4:11–16 ao problema identificado?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Preservar o ensino, atribuir acompanhamentos a pessoas preparadas e verificar com os oficiais se os contatos estão ocorrendo.",
+        "justificativa": "A medida enfrenta o problema observado e equipa outras pessoas para dar continuidade ao cuidado."
+      },
+      {
+        "letra": "B",
+        "texto": "Reunir os nomes na agenda do pastor e reservar um único turno mensal para que ele decida quais pessoas visitar.",
+        "justificativa": "A agenda concentra justamente o que já falhou e deixa descoberto o período entre os encontros."
+      },
+      {
+        "letra": "C",
+        "texto": "Criar uma campanha pública de integração e usar a frequência aos cultos como principal indicador do acompanhamento.",
+        "justificativa": "A frequência pode ajudar a avaliar participação. Sozinha, não demonstra que as pessoas receberam o cuidado previsto."
+      },
+      {
+        "letra": "D",
+        "texto": "Repassar os contatos aos grupos da igreja e encerrar a revisão pelo Conselho depois da primeira rodada de visitas.",
+        "justificativa": "Cooperar com os grupos pode ser apropriado. O cuidado pede cobertura e retorno que permitam corrigir falhas recorrentes."
+      },
+      {
+        "letra": "E",
+        "texto": "Inserir uma advertência sobre comunhão nas pregações e deixar aos recém-chegados a iniciativa de solicitar visita.",
+        "justificativa": "O ensino pode contribuir para a integração. A pergunta do caso exige que os responsáveis acompanhem quem ficou sem referência de cuidado."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Os textos associam o cuidado dos responsáveis e o amadurecimento do corpo. Uma mudança verificável preserva o ensino e faz o acompanhamento chegar às pessoas, com tarefas e prestação de contas.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q02",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Tempo parcial, trabalho externo e cobertura pastoral",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u10-tempo-parcial-e-trabalho-externo"
+    ],
+    "contexto": "Um pastor que ensina pela manhã recebe a proposta de ampliar suas tarefas na igreja. O Conselho considera que ele pode compensar o aumento atendendo mensagens ao longo das aulas e transferindo o preparo para depois das reuniões noturnas.",
+    "comando": "Qual acordo atende às duas responsabilidades de trabalho e ao cuidado com a igreja?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter todos os chamados no telefone do pastor, com a expectativa de responder apenas quando houver uma pausa entre as aulas.",
+        "justificativa": "A pausa pode ser breve ou inexistente. A igreja precisa de uma cobertura conhecida para as situações que não podem esperar."
+      },
+      {
+        "letra": "B",
+        "texto": "Reservar as noites para toda a preparação e revisar o arranjo apenas quando surgirem atrasos persistentes nos cultos.",
+        "justificativa": "A proposta não contabiliza a carga de reuniões e reduz a observação da qualidade do trabalho ao cumprimento de um horário."
+      },
+      {
+        "letra": "C",
+        "texto": "Pedir aos membros que procurem um oficial da igreja para todos os assuntos e rever a participação do pastor apenas ao fim do semestre.",
+        "justificativa": "Cobertura precisa distribuir os atendimentos sem interromper os deveres próprios do pastor. A revisão deve permitir correção enquanto o arranjo está em uso."
+      },
+      {
+        "letra": "D",
+        "texto": "Pactuar atribuições e horários reais, garantir cobertura no período das aulas e estabelecer uma data próxima para revisar a carga.",
+        "justificativa": "A opção define disponibilidade e continuidade e dá à liderança condições de corrigir um compromisso cujo custo ainda será observado."
+      },
+      {
+        "letra": "E",
+        "texto": "Compartilhar a responsabilidade com voluntários e manter as expectativas originais, desde que os pedidos de apoio sejam informais.",
+        "justificativa": "Os colaboradores precisam conhecer atribuições e a igreja deve aprender qual canal usar. Um acerto informal não resolve a discrepância de carga."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A disponibilidade pactuada precisa considerar preparo e deslocamento, limites da função externa e cobertura real. A liderança pode revisar a carga à luz dos deveres pastorais e dos dados da execução.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q03",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 11,
+    "tipoItem": "resposta-unica",
+    "tema": "Provimento do pastorado auxiliar na IPB",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u11-pastor-auxiliar-e-efetivo"
+    ],
+    "contexto": "Uma igreja da IPB deseja um pastor auxiliar para fortalecer a formação de professores. O pastor fez a indicação de um ministro e a diretoria da Escola Dominical pergunta quem dará prosseguimento ao processo.",
+    "comando": "Qual encaminhamento corresponde ao art. 34, alínea c, da Constituição da IPB?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A Assembleia elege o auxiliar por até cinco anos e o Presbitério dá posse na forma prevista para o pastor efetivo.",
+        "justificativa": "A eleição por prazo de até cinco anos descreve outro modo de provimento, referente ao efetivo eleito."
+      },
+      {
+        "letra": "B",
+        "texto": "O Conselho designa por um ano, mediante indicação prévia do pastor e aprovação do Presbitério, e o pastor dá posse perante o Conselho.",
+        "justificativa": "Corresponde à regra quanto aos órgãos envolvidos, ao prazo e à posse."
+      },
+      {
+        "letra": "C",
+        "texto": "O Presbitério designa diretamente por prazo definido a pedido da igreja sem nome indicado, e a posse ocorre perante o Presbitério.",
+        "justificativa": "A hipótese indicada corresponde ao efetivo designado pelo Presbitério."
+      },
+      {
+        "letra": "D",
+        "texto": "O pastor indica e designa por um ano, o Conselho aprova depois da posse e o Presbitério recebe apenas a comunicação.",
+        "justificativa": "O Conselho tem competência para a designação mediante os requisitos citados, entre os quais está a aprovação do Presbitério."
+      },
+      {
+        "letra": "E",
+        "texto": "O Conselho designa por prazo definido no calendário da Escola Dominical, e o superintendente realiza a posse diante dos professores.",
+        "justificativa": "O calendário pedagógico pode informar o plano de trabalho. O prazo e a posse do auxiliar decorrem da regra eclesiástica."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A regra distingue indicação, designação, aprovação e posse. O encargo pastoral é tratado pelas instâncias eclesiásticas, com as equipes de ensino esclarecendo a necessidade e cooperando na execução.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q04",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 12,
+    "tipoItem": "resposta-unica",
+    "tema": "Filosofia ministerial e uso responsável do tempo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u12-filosofia-ministerial-e-planejamento"
+    ],
+    "contexto": "Uma igreja se comprometeu a fortalecer a assistência a membros enfermos. No primeiro mês, os blocos reservados para visitas foram ocupados por reuniões recorrentes, enquanto a assistência ficou a cargo de quem estivesse livre.",
+    "comando": "Qual revisão traduz a convicção pastoral em um plano verificável?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Enviar uma orientação sobre o dever de visitar e manter a agenda para testar se a motivação das equipes é suficiente.",
+        "justificativa": "A orientação é pertinente, mas o problema demonstrado é a ocupação dos horários e a ausência de cobertura definida."
+      },
+      {
+        "letra": "B",
+        "texto": "Concentrar as visitas em uma ação trimestral e manter no relatório mensal somente as que o pastor conseguiu realizar pessoalmente.",
+        "justificativa": "A periodicidade proposta pode deixar períodos sem cuidado e o relatório não informa o trabalho distribuído entre os oficiais."
+      },
+      {
+        "letra": "C",
+        "texto": "Transferir todos os encontros administrativos para depois dos cultos e revisar os resultados somente no encerramento do ano.",
+        "justificativa": "A mudança reserva tempo, porém ignora a responsabilidade de organizar cobertura, registrar o que ocorre e rever o plano em prazo útil."
+      },
+      {
+        "letra": "D",
+        "texto": "Estabelecer uma meta de número de visitas sem alterar a agenda, deixando a escolha dos casos para o fim de cada semana.",
+        "justificativa": "Uma meta abstrata não modifica a disponibilidade e pode deixar sem cuidado pessoas cuja situação já foi identificada."
+      },
+      {
+        "letra": "E",
+        "texto": "Priorizar visitas conforme necessidade, proteger horários, acordar cobertura e rever com o Conselho se a assistência ocorreu.",
+        "justificativa": "A opção vincula o dever ao uso concreto do tempo, nomeia uma maneira de sustentar o cuidado e permite avaliação."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Uma convicção precisa produzir consequências na agenda e no cuidado compartilhado. Responsáveis, cobertura e observação das visitas realizadas tornam possível avaliar e corrigir o plano.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q05",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 13,
+    "tipoItem": "resposta-unica",
+    "tema": "Organização das sociedades internas e papel do conselheiro",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u13-sociedades-internas"
+    ],
+    "contexto": "Uma diretoria de sociedade interna propõe usar verbas da igreja em um projeto que concorre com o calendário já aprovado. A equipe quer comunicar o projeto à federação na mesma semana.",
+    "comando": "Qual atuação respeita a iniciativa da diretoria e a supervisão da igreja local?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Pedir ao conselheiro que autorize a verba e a nova data em definitivo, deixando ao Conselho apenas o registro da decisão.",
+        "justificativa": "O conselheiro é interlocutor e colaborador. A decisão de competência do Conselho precisa chegar ao Conselho."
+      },
+      {
+        "letra": "B",
+        "texto": "Buscar primeiro aprovação da federação para confirmar a data local e registrar o assunto na sociedade após iniciar as despesas.",
+        "justificativa": "A ligação externa não resolve um conflito de calendário ou uma autorização financeira no âmbito local."
+      },
+      {
+        "letra": "C",
+        "texto": "Documentar objetivo, alternativas de data e recursos, encaminhar pelo conselheiro e aguardar a deliberação competente antes de assumir compromissos.",
+        "justificativa": "A proposta preserva iniciativa, interlocução institucional e supervisão local sobre os pontos do caso."
+      },
+      {
+        "letra": "D",
+        "texto": "Pedir que o pastor assuma o projeto e use sua presença como aprovação da data, comunicando a decisão ao conselheiro depois.",
+        "justificativa": "A presença do pastor não substitui a tramitação que envolve os responsáveis pelo calendário e pelo uso de verbas."
+      },
+      {
+        "letra": "E",
+        "texto": "Retirar o pedido de verba e confirmar unilateralmente a data para evitar interdependência com a programação da igreja.",
+        "justificativa": "A retirada da verba não resolve a concorrência de agenda nem o dever de coordenação com a comunidade."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A proposta pode ser preparada pela diretoria, encaminhada com a participação do conselheiro e examinada na instância que responde pelo calendário e pelos recursos da igreja. A ligação federativa é compatível com a supervisão local.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q06",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 14,
+    "tipoItem": "resposta-unica",
+    "tema": "Gestão da Escola Dominical e formação de professores",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u14-escola-dominical"
+    ],
+    "contexto": "O superintendente descobriu que a classe de adolescentes terá duas ausências no próximo mês. Uma pessoa em formação já observou uma aula e sabe resumir a passagem, mas ainda tem dificuldade para acolher perguntas.",
+    "comando": "Que plano oferece continuidade a essa turma e ajuda a preparar a pessoa para ensinar?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Definir substitutos, planejar com o pastor o conteúdo e atribuir à pessoa em formação um trecho da aula acompanhado de retorno.",
+        "justificativa": "O plano cobre as ausências, mantém o eixo do ensino e usa uma prática supervisionada ligada à necessidade observada."
+      },
+      {
+        "letra": "B",
+        "texto": "Entregar todas as aulas à pessoa em formação e medir sua evolução principalmente pela presença dos alunos a cada semana.",
+        "justificativa": "A presença não demonstra clareza nem capacidade para trabalhar as dúvidas. A atribuição ultrapassa a experiência já observada."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender a turma até o retorno do professor e substituir toda a prática presencial da pessoa em formação por leitura individual.",
+        "justificativa": "A leitura individual pode contribuir, mas a turma perde continuidade e a necessidade de observar respostas a perguntas continua."
+      },
+      {
+        "letra": "D",
+        "texto": "Enviar um plano uniforme a todas as classes e pedir que a pessoa o siga sem adaptação até dominar o conteúdo.",
+        "justificativa": "Um plano orienta o eixo comum. A capacidade pedagógica inclui interpretar necessidades da turma e responder perguntas com acompanhamento."
+      },
+      {
+        "letra": "E",
+        "texto": "Delegar ao superintendente a orientação doutrinária e pedir ao pastor apenas que verifique a escala depois de concluído o ciclo.",
+        "justificativa": "O caso pede coordenação pedagógica na escala e interação entre orientação pastoral, supervisão da liderança e preparação de quem ensinará."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "A continuidade depende de uma escala com cobertura, enquanto a preparação de um futuro professor requer experiência acompanhada, retorno e ampliação gradual de tarefas.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av2-q07",
+    "disciplina": "TP02",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "Discernimento do repertório e treinamento musical",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u15-musica-na-igreja"
+    ],
+    "contexto": "A equipe deseja substituir um cântico conhecido por outro cuja letra se ajusta ao tema do culto. No ensaio, a maioria das vozes tem dificuldade no refrão, e a introdução deixa incerta a entrada da congregação.",
+    "comando": "Qual encaminhamento avalia a música e orienta a equipe segundo a finalidade do canto congregacional?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aprovar a substituição porque a letra combina com a pregação e deixar a equipe ensaiar a peça no arranjo original.",
+        "justificativa": "A combinação temática é uma parte da avaliação. A dificuldade de cantar e reconhecer a entrada precisa de atenção própria."
+      },
+      {
+        "letra": "B",
+        "texto": "Reprovar a letra devido à baixa participação no ensaio e escolher uma nova composição com estrutura semelhante.",
+        "justificativa": "A baixa participação pode decorrer de extensão, tom ou condução. É preciso separar a análise da letra do teste de execução."
+      },
+      {
+        "letra": "C",
+        "texto": "Introduzir a música com maior volume de acompanhamento e avaliar se o público reconheceu o tema do culto.",
+        "justificativa": "Mais volume pode dificultar a escuta das vozes e não resolve necessariamente tom ou entradas."
+      },
+      {
+        "letra": "D",
+        "texto": "Confirmar a adequação litúrgica e testar tom e sinais de entrada com a equipe, ensinando o refrão antes do uso regular.",
+        "justificativa": "A proposta preserva o critério teológico e dá condições práticas para que a congregação aprenda a cantar."
+      },
+      {
+        "letra": "E",
+        "texto": "Ensinar o refrão apenas aos instrumentistas e conservar a marcação original, pedindo que a igreja acompanhe a letra projetada.",
+        "justificativa": "A letra projetada pode auxiliar. A dificuldade relatada envolve também a voz e a entrada de quem irá cantar."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "Letra, função no culto e condições para a participação congregacional são critérios distintos e complementares. Para dificuldades musicais observáveis, ajuste e teste o arranjo antes de considerar a inclusão.",
+    "atualizadoEm": "2026-12-12"
   }
 ]
