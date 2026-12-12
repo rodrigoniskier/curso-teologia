@@ -44,6 +44,7 @@ export function ProgramaUnidades({ disciplina }: { disciplina: Disciplina }) {
       <ol className="mt-5 space-y-3">
         {disciplina.unidades.map((u) => {
           const concluida = unidadeEstaConcluida(disciplina.codigo, u.numero);
+          const titulo = u.titulo.trim();
           return (
             <li key={u.numero} className="border-l-2 border-margem pl-4">
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
@@ -51,8 +52,8 @@ export function ProgramaUnidades({ disciplina }: { disciplina: Disciplina }) {
                   to={`/disciplina/${disciplina.codigo}/unidade/${u.numero}`}
                   className="flex-1 font-sans text-[0.9rem] font-semibold text-neutral-800 hover:text-tinta-700 hover:underline"
                 >
-                  <span className="mr-2 text-tinta-400">{u.numero}.</span>
-                  {u.titulo}
+                  {titulo && <span className="mr-2 text-tinta-400">{u.numero}.</span>}
+                  {titulo || `Unidade ${u.numero}`}
                 </Link>
                 <span
                   className={`font-sans text-[0.65rem] font-semibold uppercase tracking-wide ${

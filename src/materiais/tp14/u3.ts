@@ -82,16 +82,16 @@ export const material: MaterialUnidade = {
   ],
   fontes: [
     {
-      id: "biblia-naa-youversion",
-      autor: "Sociedade Bíblica do Brasil",
-      ano: "2017",
-      titulo: "Bíblia Sagrada — Nova Almeida Atualizada",
-      publicacao: "YouVersion",
-      url: "https://www.bible.com/versions/1840-naa-nova-almeida-atualizada",
+      id: "biblia-livre-ebible",
+      autor: "Diego Santos, Mario Sérgio e Marco Teles",
+      ano: "2018",
+      titulo: "Bíblia Livre",
+      publicacao: "eBible.org",
+      url: "https://ebible.org/porbr2018/",
       idioma: "pt",
       tipo: "traducao",
       acesso: "livre",
-      nota: "Texto bíblico disponibilizado pela plataforma com a identificação da Sociedade Bíblica do Brasil."
+      nota: "Edição em português atualizada a partir da tradução de Almeida de 1819, oferecida integralmente sob licença CC BY 3.0 Brasil."
     },
     {
       id: "cfw-ipib",
@@ -118,16 +118,16 @@ export const material: MaterialUnidade = {
       nota: "A página oficial do periódico oferece o PDF com os caminhos de leitura cristocêntrica e o estudo de Gênesis 15:1–6."
     },
     {
-      id: "chapell-mensagem-cristocentrica-aula",
+      id: "chapell-christ-centered-sermons-excerto",
       autor: "Bryan Chapell",
-      ano: "—",
-      titulo: "The Hands of a Christ-centered Message",
-      publicacao: "BiblicalTraining",
-      url: "https://www.biblicaltraining.org/learn/foundations/pr100-introduction-to-public-speaking/pr100-02-the-hands-of-a-christ-centered-message",
+      ano: "2013",
+      titulo: "Christ-Centered Sermons: Models of Redemptive Preaching — excerto",
+      publicacao: "Baker Academic",
+      url: "https://cdn-static.supadu.com/baker-academic-us/pdf/Excerpt_9780801048692.pdf",
       idioma: "en",
-      tipo: "curso",
+      tipo: "livro",
       acesso: "livre",
-      nota: "A página pública oferece o texto da aula sobre a condição humana compartilhada pelos ouvintes e a intenção da passagem."
+      nota: "Excerto editorial autorizado. Consulte a introdução sobre a condição humana abordada pela passagem e a resposta que nela depende da graça."
     }
   ],
   atualizadoEm: "2026-12-11"

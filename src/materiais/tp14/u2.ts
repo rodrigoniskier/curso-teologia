@@ -33,7 +33,7 @@ export const material: MaterialUnidade = {
       paragrafos: [
         "Explicar responde pelo sentido de uma expressão ou pelo nexo de uma afirmação. No segundo movimento, o espelho ilustra a escuta esquecida. A comparação depende do contraste com quem persevera. Ilustrar oferece uma forma de ver ou recordar esse nexo. Pense em alguém que vê uma rachadura ao inspecionar a casa, reconhece o problema e termina o dia sem tomar medida alguma. A imagem esclarece o esquecimento prático e tem alcance limitado. Um defeito na parede não compreende tudo o que Tiago afirma sobre a Palavra.",
         "Aplicar indica a resposta que o texto pede de pessoas reais. Em uma comunidade em conflito, pode pedir a quem feriu alguém com a fala que procure essa pessoa para ouvir, reconhecer o dano e reparar o que puder. Em outra situação, pode levar a comunidade a perguntar quem precisa de visita e auxílio material. Especifique o que o texto exige e deixe espaço para caminhos prudenciais distintos. A mesma pessoa pode precisar de consolo pela graça e de confronto quanto à negligência.",
-        "A aula de Bryan Chapell ajuda a perguntar qual necessidade humana o texto e os ouvintes têm em comum. Uma abordagem orientada por essa questão pode impedir a escolha de um tópico apenas interessante. Ainda é preciso demonstrar que a necessidade emerge da passagem. Em Tiago, a distância entre a escuta e o agir fornece essa conexão. Evite convocar uma resposta meramente emotiva quando a passagem dá sinais que a comunidade pode praticar e acompanhar."
+        "A introdução de Christ-Centered Sermons, de Bryan Chapell, ajuda a perguntar qual necessidade humana o texto e os ouvintes têm em comum. Uma abordagem orientada por essa questão pode impedir a escolha de um tópico apenas interessante. Ainda é preciso demonstrar que a necessidade emerge da passagem. Em Tiago, a distância entre a escuta e o agir fornece essa conexão. Evite convocar uma resposta meramente emotiva quando a passagem dá sinais que a comunidade pode praticar e acompanhar."
       ]
     },
     {
@@ -83,16 +83,16 @@ export const material: MaterialUnidade = {
   ],
   fontes: [
     {
-      id: "biblia-naa-youversion",
-      autor: "Sociedade Bíblica do Brasil",
-      ano: "2017",
-      titulo: "Bíblia Sagrada — Nova Almeida Atualizada",
-      publicacao: "YouVersion",
-      url: "https://www.bible.com/versions/1840-naa-nova-almeida-atualizada",
+      id: "biblia-livre-ebible",
+      autor: "Diego Santos, Mario Sérgio e Marco Teles",
+      ano: "2018",
+      titulo: "Bíblia Livre",
+      publicacao: "eBible.org",
+      url: "https://ebible.org/porbr2018/",
       idioma: "pt",
       tipo: "traducao",
       acesso: "livre",
-      nota: "Texto bíblico disponibilizado pela plataforma com a identificação da Sociedade Bíblica do Brasil."
+      nota: "Edição em português atualizada a partir da tradução de Almeida de 1819, oferecida integralmente sob licença CC BY 3.0 Brasil."
     },
     {
       id: "westminster-diretorio-culto-publico",
@@ -119,16 +119,16 @@ export const material: MaterialUnidade = {
       nota: "Consulte as partes sobre arranjo do sermão e entrega para comparar os recursos de organização e comunicação."
     },
     {
-      id: "chapell-mensagem-cristocentrica-aula",
+      id: "chapell-christ-centered-sermons-excerto",
       autor: "Bryan Chapell",
-      ano: "—",
-      titulo: "The Hands of a Christ-centered Message",
-      publicacao: "BiblicalTraining",
-      url: "https://www.biblicaltraining.org/learn/foundations/pr100-introduction-to-public-speaking/pr100-02-the-hands-of-a-christ-centered-message",
+      ano: "2013",
+      titulo: "Christ-Centered Sermons: Models of Redemptive Preaching — excerto",
+      publicacao: "Baker Academic",
+      url: "https://cdn-static.supadu.com/baker-academic-us/pdf/Excerpt_9780801048692.pdf",
       idioma: "en",
-      tipo: "curso",
+      tipo: "livro",
       acesso: "livre",
-      nota: "A página pública oferece o texto da aula sobre a condição humana compartilhada pelos ouvintes e a intenção da passagem."
+      nota: "Excerto editorial autorizado. Consulte a introdução sobre a condição humana abordada pela passagem e a resposta que nela depende da graça."
     }
   ],
   atualizadoEm: "2026-12-11"

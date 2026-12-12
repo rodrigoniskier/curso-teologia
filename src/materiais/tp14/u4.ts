@@ -83,16 +83,16 @@ export const material: MaterialUnidade = {
   ],
   fontes: [
     {
-      id: "biblia-naa-youversion",
-      autor: "Sociedade Bíblica do Brasil",
-      ano: "2017",
-      titulo: "Bíblia Sagrada — Nova Almeida Atualizada",
-      publicacao: "YouVersion",
-      url: "https://www.bible.com/versions/1840-naa-nova-almeida-atualizada",
+      id: "biblia-livre-ebible",
+      autor: "Diego Santos, Mario Sérgio e Marco Teles",
+      ano: "2018",
+      titulo: "Bíblia Livre",
+      publicacao: "eBible.org",
+      url: "https://ebible.org/porbr2018/",
       idioma: "pt",
       tipo: "traducao",
       acesso: "livre",
-      nota: "Texto bíblico disponibilizado pela plataforma com a identificação da Sociedade Bíblica do Brasil."
+      nota: "Edição em português atualizada a partir da tradução de Almeida de 1819, oferecida integralmente sob licença CC BY 3.0 Brasil."
     },
     {
       id: "catecismo-maior",
