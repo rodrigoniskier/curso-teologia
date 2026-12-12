@@ -358,5 +358,320 @@
     "gabarito": "C",
     "justificativa": "Na tradição pirrônica, a aparente equivalência de razões pode levar à suspensão do juízo. A conduta conforme as aparências permanece possível mesmo quando o assentimento teórico é suspenso.",
     "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q01",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Autoridade e usos da filosofia nos Pais da Igreja",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u9-pais-igreja"
+    ],
+    "contexto": "Num seminário sobre o mundo greco-romano, a turma lê a Segunda Apologia 13, Stromata I.5 e A Prescrição contra os Hereges 7 e 13. Os grupos devem explicar por que os três autores tratam da filosofia em escritos com propósitos distintos.",
+    "comando": "Escolha a comparação que corresponde ao propósito dos três textos.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Justino e Clemente tratam a concordância com filósofos como critério final de doutrina. Tertuliano exige consenso filosófico antes de citar a regra da fé.",
+        "justificativa": "Justino distingue a percepção parcial do Logos, que identifica com Cristo. Clemente atribui à filosofia uma função preparatória. Em Tertuliano, a regra da fé delimita o uso de premissas externas."
+      },
+      {
+        "letra": "B",
+        "texto": "Clemente põe a preparação intelectual a serviço dos gregos. Tertuliano emprega a mesma ideia para defender as escolas filosóficas como intérpretes da regra da fé.",
+        "justificativa": "A primeira frase reconhece a função formativa. A segunda inverte o sentido da advertência de Tertuliano no tratado."
+      },
+      {
+        "letra": "C",
+        "texto": "A leitura de Justino de Sócrates delimita quais livros cristãos podem ser lidos. Clemente e Tertuliano escrevem para resolver a mesma questão de cânon.",
+        "justificativa": "Os três textos lidam com debates em torno da fé em sentidos diversos. Delimitar o cânon não é o propósito que explica esses trechos."
+      },
+      {
+        "letra": "D",
+        "texto": "Justino reconhece percepções parciais do Logos. Clemente vê uma função preparatória na filosofia. Tertuliano contesta a revisão da fé recebida por especulações de escolas rivais.",
+        "justificativa": "A alternativa distingue uma defesa pública, um propósito formativo e uma demarcação doutrinária."
+      },
+      {
+        "letra": "E",
+        "texto": "Justino e Tertuliano fazem da razão filosófica um critério autônomo. Clemente é quem condiciona o exame à regra da fé transmitida no tratado.",
+        "justificativa": "O texto de Tertuliano invoca a regra da fé. As aproximações de Justino e de Clemente também atribuem à filosofia alcances teologicamente situados."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A leitura por gênero e finalidade permite distinguir os usos da filosofia e a autoridade que cada autor lhe atribui.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q02",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Corrupção e privação em Agostinho",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u10-agostinho-mal-conhecimento"
+    ],
+    "contexto": "Ao ler Confissões VII.12, uma equipe estuda a falsificação intencional de um depoimento. A falsificação envolve memória, linguagem e escolha, e compromete o testemunho devido a terceiros.",
+    "comando": "Identifique a interpretação coerente com o argumento de Agostinho.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A falsificação é um ato real que usa capacidades criadas e apresenta uma privação da veracidade que deveria orientar o depoimento.",
+        "justificativa": "A desordem do ato pressupõe os bens dos quais depende. Ela pode produzir danos reais, mesmo quando o mal é entendido como privação."
+      },
+      {
+        "letra": "B",
+        "texto": "A falsificação é má porque a memória e a linguagem que a tornam possível são de natureza má.",
+        "justificativa": "O argumento trata as capacidades reais como bens e explica a corrupção pelo modo como são usadas."
+      },
+      {
+        "letra": "C",
+        "texto": "A falsificação é má no mesmo sentido em que é má a incapacidade de uma pedra de testemunhar.",
+        "justificativa": "Uma pedra não possui a obrigação ou a capacidade própria de prestar testemunho. A privação exige um bem devido ao sujeito."
+      },
+      {
+        "letra": "D",
+        "texto": "A falsificação se torna propriamente má quando a privação de verdade adquire existência separada no depoimento.",
+        "justificativa": "A tese distingue a perda que afeta um bem de uma entidade maligna independente."
+      },
+      {
+        "letra": "E",
+        "texto": "A condição de privação é suficiente para identificar, sem examinar o ocorrido, que dano a vítima recebeu e qual reparação é devida.",
+        "justificativa": "A análise metafísica esclarece o tipo de mal. As consequências e medidas concretas requerem informação e juízo adicionais."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Agostinho reconhece a realidade do ato e de suas consequências e identifica o caráter privativo da desordem moral.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q03",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 11,
+    "tipoItem": "resposta-unica",
+    "tema": "Graça, agência e paz temporal em Agostinho",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u11-agostinho-vontade-graca-cidades"
+    ],
+    "contexto": "Uma igreja avalia participar de uma campanha de recuperação de moradias junto a voluntários de convicções diferentes. No debate, uma pessoa considera desnecessária qualquer exortação ao dever diante da graça divina. Outra considera a cooperação uma declaração de que todos compartilham a mesma esperança final.",
+    "comando": "Qual resposta recorre de modo coerente a A Graça e o Livre-arbítrio e A Cidade de Deus XIX?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A exortação é relevante porque a vontade pode inaugurar por si só a conversão. A cooperação pressupõe a mesma esperança última.",
+        "justificativa": "Agostinho relaciona resposta responsável e dependência da graça. A concordância civil pode ocorrer sem uma esperança última comum."
+      },
+      {
+        "letra": "B",
+        "texto": "A graça age no coração e torna a exortação dispensável. A paz civil permanece acessível pela cooperação entre vizinhos.",
+        "justificativa": "A segunda frase preserva o caráter compartilhável da paz civil. A primeira ignora o papel dos mandamentos no tratado sobre a graça."
+      },
+      {
+        "letra": "C",
+        "texto": "O mandamento e a graça podem coexistir. Qualquer paz temporal entre voluntários é, em virtude do acordo, a própria paz final da cidade celestial.",
+        "justificativa": "A primeira proposição é compatível com o tratado. A conclusão confunde a concordância temporal com um fim distinto descrito na Cidade de Deus."
+      },
+      {
+        "letra": "D",
+        "texto": "A resposta humana é responsável e por isso independente da graça. A paz civil pode ser comum a pessoas com esperanças diferentes.",
+        "justificativa": "O bem temporal é compartilhável. Responsabilidade humana e dependência da graça são afirmadas conjuntamente por Agostinho."
+      },
+      {
+        "letra": "E",
+        "texto": "A graça sustenta uma resposta humana à exortação. A cooperação pode promover a paz temporal mesmo quando o fim último esperado pelos participantes difere.",
+        "justificativa": "As duas afirmações preservam as distinções presentes nas obras indicadas."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Exortar uma pessoa responsável e orar pela graça dizem respeito ao mesmo agente. A paz civil pode ser buscada em comum sem identificar os fins últimos dos participantes.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q04",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 12,
+    "tipoItem": "resposta-unica",
+    "tema": "Necessidade condicional em Boécio",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u12-boecio-anselmo"
+    ],
+    "contexto": "Uma aluna lê a prosa 6 do livro V da Consolação da Filosofia. Ela propõe que, porque o conhecimento divino é infalível, uma escolha conhecida por Deus ocorre com a mesma necessidade de um acontecimento que segue de uma causa natural necessária.",
+    "comando": "Qual distinção responde diretamente à inferência?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O que Deus conhece é necessário no mesmo sentido em que a escolha é causada por Deus mediante constrangimento.",
+        "justificativa": "A prosa 6 distingue a necessidade sob uma condição da necessidade simples do ato."
+      },
+      {
+        "letra": "B",
+        "texto": "Se Deus conhece um ato, o ato ocorre sob essa condição. Isso não decide se o ato, considerado em si, procede de necessidade simples ou da deliberação do agente.",
+        "justificativa": "A distinção entre as duas necessidades impede tratar a certeza do conhecimento como coerção intrínseca do ato."
+      },
+      {
+        "letra": "C",
+        "texto": "O que Deus conhece só se torna determinado quando termina a deliberação humana e Deus passa a conhecê-lo.",
+        "justificativa": "A eternidade, na proposta boeciana, impede descrever o conhecimento divino como aquisição que aguarda a conclusão de eventos."
+      },
+      {
+        "letra": "D",
+        "texto": "A liberdade de deliberar exige que a ciência divina seja revisável, embora mais ampla do que a ciência humana.",
+        "justificativa": "A conciliação de Boécio procura preservar a infalibilidade divina e analisar separadamente a contingência do ato humano."
+      },
+      {
+        "letra": "E",
+        "texto": "A necessidade do ato se prova pela ordem temporal entre a previsão divina e o início da ação.",
+        "justificativa": "O quadro de um presente eterno não situa o saber divino como etapa temporal anterior. Também não demonstra necessidade simples do ato."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Para Boécio, a necessidade na suposição de que algo é conhecido tem alcance distinto da necessidade de um acontecimento em si.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q05",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 13,
+    "tipoItem": "resposta-unica",
+    "tema": "Dialética de Abelardo e organização de Lombardo",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u13-abelardo-lombardo"
+    ],
+    "contexto": "Uma professora entrega a um grupo um conjunto de testemunhos patrísticos que parecem discordar. Ao outro, entrega o índice dos quatro livros das Sentenças. Ela pede que cada grupo explique o trabalho intelectual que o arranjo dos textos propõe.",
+    "comando": "Associe a forma textual a sua operação predominante.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Sic et Non elimina previamente as discordâncias e oferece uma síntese doutrinária acabada. As Sentenças deixam as matérias sem encadeamento sistemático.",
+        "justificativa": "Sic et Non propõe a investigação de divergências aparentes. As Sentenças ordenam temas e questões em sequência doutrinária."
+      },
+      {
+        "letra": "B",
+        "texto": "Sic et Non trata toda discordância como erro de cópia. As Sentenças organizam opiniões apenas por anterioridade histórica.",
+        "justificativa": "Abelardo propõe mais de uma hipótese, inclusive polissemia e mudança de posição. Lombardo ordena por matéria e relações conceituais."
+      },
+      {
+        "letra": "C",
+        "texto": "Sic et Non treina a investigação do sentido e do contexto de autoridades em aparente desacordo. As Sentenças reúnem autoridades em torno de uma ordem doutrinária.",
+        "justificativa": "A descrição distingue a função dialética do primeiro arranjo e a organização teológica do segundo."
+      },
+      {
+        "letra": "D",
+        "texto": "Sic et Non confere aos comentadores a mesma autoridade dos escritos canônicos. As Sentenças resolvem cada questão pela autoridade de um único comentador.",
+        "justificativa": "O prólogo de Abelardo distingue os tipos de autoridade. Lombardo emprega múltiplas fontes e discernimento autoral."
+      },
+      {
+        "letra": "E",
+        "texto": "Sic et Non organiza seus materiais como uma suma em artigos. As Sentenças foram concebidas como comentários universitários sobre o texto de Abelardo.",
+        "justificativa": "A presença de questões não torna idênticos os gêneros. Os comentários universitários posteriores incidiram sobre as próprias Sentenças."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Exercitar o juízo sobre autoridades e organizar uma sequência de questões são operações distintas que se tornam legíveis pelo gênero de cada obra.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q06",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 14,
+    "tipoItem": "resposta-unica",
+    "tema": "Conhecimento a partir dos efeitos em Tomás",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u14-tomas-razao-ser"
+    ],
+    "contexto": "Na leitura da Suma Teológica I, q. 2, um grupo compara a primeira via de Tomás com o argumento de Anselmo em Proslogion 2. O grupo deve indicar a diferença de ponto de partida e delimitar a conclusão pretendida pela via.",
+    "comando": "Assinale a reconstrução que preserva a especificidade da primeira via.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ela parte da mudança observada e examina a dependência entre potência e ato para argumentar em favor de um primeiro atualizador.",
+        "justificativa": "O ponto de partida é um efeito que se conhece pela experiência. A ordem de dependência explica a busca do primeiro princípio na via."
+      },
+      {
+        "letra": "B",
+        "texto": "Ela parte daquilo acima do qual nada maior pode ser pensado e conclui que o referente precisa existir também na realidade.",
+        "justificativa": "Essa reconstrução descreve a passagem central exposta no Proslogion 2, que o grupo deveria distinguir da primeira via."
+      },
+      {
+        "letra": "C",
+        "texto": "Ela deriva o primeiro atualizador de uma data demonstrada para o primeiro evento temporal do universo.",
+        "justificativa": "Tomás parte do movimento ou mudança observável. A questão do começo temporal é examinada separadamente."
+      },
+      {
+        "letra": "D",
+        "texto": "Ela parte do uso da palavra bom e conclui que Deus possui a bondade no mesmo modo em que uma pessoa justa a possui.",
+        "justificativa": "Aqui se troca a primeira via pela questão dos nomes divinos. A formulação também atribui univocidade onde Tomás propõe analogia."
+      },
+      {
+        "letra": "E",
+        "texto": "Ela começa pela necessidade de revelação e deduz a existência de Deus da afirmação de que a encarnação é conhecida pela fé.",
+        "justificativa": "A primeira via é apresentada como raciocínio a partir de efeitos, distinto da comunicação de verdades reveladas."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Comparar o modo de inferir permite distinguir a via tomista do raciocínio de Anselmo e da tarefa de interpretar verdades reveladas.",
+    "atualizadoEm": "2026-12-11"
+  },
+  {
+    "id": "cg09-av2-q07",
+    "disciplina": "CG09",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "Lei natural, lei humana e bem comum",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "cg09-u15-tomas-lei-bem-comum"
+    ],
+    "contexto": "Um conselho municipal debate como proteger crianças no trajeto à escola. Os moradores concordam sobre a necessidade de reduzir acidentes, mas discordam sobre redutores de velocidade, faixas ou desvio do tráfego em certos horários.",
+    "comando": "Segundo a análise tomista da lei, qual é a forma mais adequada de avançar no debate?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deduzir do princípio de proteger a vida qual é a única posição possível para a faixa de pedestres.",
+        "justificativa": "A necessidade de proteger a vida fornece uma razão geral. A posição de uma faixa requer dados do local e uma determinação prudencial."
+      },
+      {
+        "letra": "B",
+        "texto": "Concluir que o desacordo sobre a medida dissolve qualquer razão comum para proteger usuários da via.",
+        "justificativa": "A divergência entre modos de determinar a regra é compatível com a presença de um bem comum que sustenta a decisão."
+      },
+      {
+        "letra": "C",
+        "texto": "Punir toda motivação egoísta dos condutores antes de discutir regras públicas sobre o trajeto.",
+        "justificativa": "A lei humana se ocupa de condutas e bens que podem ser regulados em vista do bem comum. O alcance da formação moral é mais amplo que o da coerção civil."
+      },
+      {
+        "letra": "D",
+        "texto": "Distinguir o princípio de proteção da vida das medidas concretas e escolher uma norma proporcionada aos danos e às condições locais.",
+        "justificativa": "O caso exemplifica uma determinação humana em vista de um bem comum. As condições locais informam a escolha entre alternativas compatíveis."
+      },
+      {
+        "letra": "E",
+        "texto": "Considerar a preferência da maioria suficiente para instituir a norma, independentemente de sua relação com o bem comum e da competência para promulgá-la.",
+        "justificativa": "A teoria requer uma ordenação da razão para o bem comum e atribui a promulgação a quem tem o cuidado da comunidade."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A lei humana pode determinar como se realiza numa situação concreta um princípio de razão prática. Proporcionalidade, dados e competência pesam na decisão.",
+    "atualizadoEm": "2026-12-11"
   }
 ]
