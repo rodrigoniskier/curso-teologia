@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tp02-av1-q01",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Oração, jejum e meditação diante de uma decisão",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u1-disciplinas-espirituais"
+    ],
+    "contexto": "O Conselho está dividindo uma tarefa exigente e propõe um período de oração, meditação e jejum. Alguns esperam que a prática produza uma confirmação imediata da decisão a tomar.",
+    "comando": "À luz de Mateus 6:5–18 e Salmo 1:1–3, qual proposta orienta melhor a decisão?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orar e jejuar até que uma mesma impressão surja em todos, tomando a convergência como critério decisivo.",
+        "justificativa": "A convergência pode ser considerada durante a conversa, mas uma impressão comum não recebe por isso a autoridade da Escritura."
+      },
+      {
+        "letra": "B",
+        "texto": "Orar e jejuar como expressão de dependência e meditar na Palavra para avaliar motivos, deveres e alternativas.",
+        "justificativa": "A proposta reúne as finalidades das práticas e conserva o dever de examinar a situação segundo a Palavra."
+      },
+      {
+        "letra": "C",
+        "texto": "Definir em votação o resultado provável e usar a meditação para reunir passagens que justifiquem a opção vencedora.",
+        "justificativa": "Nesse procedimento, a conclusão controla a seleção das passagens. O texto precisa poder corrigir a conclusão."
+      },
+      {
+        "letra": "D",
+        "texto": "Delegar o jejum aos líderes que sustentam a proposta e usar a decisão da maioria como confirmação da resposta divina.",
+        "justificativa": "A distribuição condiciona as práticas à posição de cada grupo e atribui ao resultado da votação um significado que ele não demonstra."
+      },
+      {
+        "letra": "E",
+        "texto": "Meditar apenas depois da deliberação para preservar a neutralidade e concentrar a oração na execução do encaminhamento.",
+        "justificativa": "A Palavra também examina os motivos e critérios durante o discernimento, assim como a oração pode acompanhar a deliberação."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Em Mateus 6, oração e jejum são dirigidos a Deus. A meditação forma o juízo pela Palavra. A prática da devoção sustenta a submissão e o discernimento responsável do Conselho.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q02",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Vontade revelada e prudência em decisões pastorais",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u2-confianca-direcao-de-deus"
+    ],
+    "contexto": "Um ministro recebe convite de outra igreja. Sente paz com a possibilidade, mas surgiram dúvidas pertinentes sobre atribuições, condições de sustento e responsabilidades já assumidas.",
+    "comando": "Que encaminhamento expressa confiança na direção de Deus nesta situação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tratar a paz sentida como confirmação do chamado e discutir as atribuições depois de comunicar a saída.",
+        "justificativa": "A paz percebida não resolve os deveres envolvidos. A comunicação da saída pressupõe deliberação responsável."
+      },
+      {
+        "letra": "B",
+        "texto": "Tomar o aparecimento de dificuldades como resposta suficiente para recusar o convite e evitar novas conversas.",
+        "justificativa": "Dificuldades podem ser relevantes, mas é preciso saber de que se trata antes de interpretá-las e decidir."
+      },
+      {
+        "letra": "C",
+        "texto": "Escolher a oportunidade que promete maior alcance ministerial e submeter a decisão ao conselho depois da aceitação.",
+        "justificativa": "Alcance é um dado possível de avaliação. Não substitui o exame das responsabilidades e o devido encaminhamento eclesiástico."
+      },
+      {
+        "letra": "D",
+        "texto": "Esclarecer condições, examinar deveres e ouvir quem tem responsabilidade no caso, dando à impressão peso proporcional.",
+        "justificativa": "Esse percurso combina submissão à Palavra, apreciação das circunstâncias e compromisso com a decisão assumida."
+      },
+      {
+        "letra": "E",
+        "texto": "Esperar um sinal que elimine a necessidade de pesar as alternativas, mantendo os compromissos em suspenso até lá.",
+        "justificativa": "A busca de certeza por sinal pode paralisar deveres que já estão claros e que podem ser cumpridos durante o discernimento."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A unidade distingue deveres revelados e circunstâncias que pedem avaliação responsável. Impressões e oportunidades podem entrar na deliberação com peso proporcional, sob os critérios da Palavra.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q03",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Vigilância e uso do púlpito sob pressão",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u3-tentacoes-frustracoes-ministerio"
+    ],
+    "contexto": "Um pastor recebe uma crítica pertinente misturada a uma afirmação injusta. Na preparação do sermão, cogita fazer uma aplicação indireta para que os responsáveis reconheçam o episódio.",
+    "comando": "Qual conduta preserva a responsabilidade pelo ensino e permite tratar o ocorrido?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Examinar se a aplicação decorre do texto, acolher o trecho verdadeiro e tratar a parte injusta no foro adequado.",
+        "justificativa": "A proposta protege a exposição bíblica e dá lugar à correção tanto do próprio ministro quanto da afirmação injusta."
+      },
+      {
+        "letra": "B",
+        "texto": "Manter a aplicação se o tema geral do texto combinar com a crítica e evitar nomes para preservar os envolvidos.",
+        "justificativa": "Alusão reconhecível pode usar o púlpito para responder à disputa mesmo quando os nomes são omitidos."
+      },
+      {
+        "letra": "C",
+        "texto": "Compartilhar a íntegra da crítica com todos os líderes antes do sermão para que avaliem a intenção de quem a fez.",
+        "justificativa": "A circulação integral pode ultrapassar a necessidade de cuidado ou apuração. A intenção requer exame direto e contexto."
+      },
+      {
+        "letra": "D",
+        "texto": "Preservar a aplicação e pedir a outro pregador que a apresente, reduzindo o vínculo pessoal do sermão com o episódio.",
+        "justificativa": "Transferir a fala não torna a aplicação mais fiel à passagem nem resolve o uso da exposição para a divergência."
+      },
+      {
+        "letra": "E",
+        "texto": "Suspender a questão por tempo indeterminado e usar a reação da comunidade à pregação para avaliar a crítica.",
+        "justificativa": "A reação pública ao sermão não separa o que foi demonstrado do que precisa de verificação no caso concreto."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "Vigiar envolve examinar a intenção, distinguir o que é verdadeiro e tratar cada aspecto da questão no contexto em que há responsabilidade e possibilidade de resposta.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q04",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Cuidado com saúde, agenda e privacidade",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u4-cuidado-com-o-corpo"
+    ],
+    "contexto": "Há várias semanas um ministro relata sono ruim e dificuldade de concentração e tem cancelado compromissos. Ele pediu ajuda a um colega da liderança e deseja discrição.",
+    "comando": "Qual encaminhamento integra as responsabilidades de cuidado abordadas na unidade?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter a escala habitual, pedir ajuda para preparar os próximos sermões e aguardar a conclusão do trimestre para rever os sintomas.",
+        "justificativa": "A ajuda pontual não revê a carga que já causa prejuízo. A persistência das dificuldades justifica tratar o cuidado agora."
+      },
+      {
+        "letra": "B",
+        "texto": "Pedir à família que informe detalhadamente o estado do ministro a toda a liderança antes de começar os ajustes.",
+        "justificativa": "A cobertura pode ser organizada com o mínimo de informação necessária, preservando a privacidade do ministro."
+      },
+      {
+        "letra": "C",
+        "texto": "Liberar todas as tarefas mediante uma decisão entre colegas e definir a duração antes de discutir o caso com o ministro.",
+        "justificativa": "O ajuste precisa ser combinado com quem tem atribuição e com o próprio ministro, de acordo com as necessidades e as orientações pertinentes."
+      },
+      {
+        "letra": "D",
+        "texto": "Propor mudança de rotina e um plano devocional, condicionando a busca de avaliação de saúde à adesão completa às duas medidas.",
+        "justificativa": "O apoio prático e espiritual pode acompanhar a avaliação em saúde sem funcionar como requisito para seu início."
+      },
+      {
+        "letra": "E",
+        "texto": "Escutá-lo, apoiar a procura de avaliação profissional e combinar cobertura com a liderança, preservando detalhes pessoais.",
+        "justificativa": "A opção reúne cuidado da pessoa, acesso a apoio adequado, organização do serviço e discrição."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "As condições de trabalho precisam ser avaliadas com a pessoa e a liderança. Apoio pastoral e procura de avaliação em saúde podem ocorrer ao mesmo tempo, com circulação limitada dos detalhes pessoais.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q05",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Orçamento doméstico e separação de recursos",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u5-vida-financeira"
+    ],
+    "contexto": "Uma família pastoral apura receitas de R$ 5.000. As despesas essenciais somam R$ 3.700, as parcelas R$ 900 e as demais despesas recorrentes R$ 650. Há ainda um reembolso ministerial em análise e uma oferta designada a um projeto da igreja.",
+    "comando": "Como a família e a igreja podem tratar esses dados com responsabilidade?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Registrar déficit de R$ 250 e compensá-lo com parte da oferta, anotando o valor para devolver no mês seguinte.",
+        "justificativa": "O cálculo está correto, mas a oferta designada tem destinação própria e não integra o orçamento doméstico."
+      },
+      {
+        "letra": "B",
+        "texto": "Registrar saldo de R$ 400, deixando gastos recorrentes não essenciais para a avaliação depois do fechamento.",
+        "justificativa": "Considerar apenas despesas essenciais e parcelas oculta gastos que já fazem parte do mês."
+      },
+      {
+        "letra": "C",
+        "texto": "Registrar déficit de R$ 250, rever as despesas em família e encaminhar reembolso e oferta pelos procedimentos próprios.",
+        "justificativa": "A resposta calcula a diferença e separa o ajuste doméstico da prestação de contas da igreja."
+      },
+      {
+        "letra": "D",
+        "texto": "Registrar o reembolso previsto como receita recorrente e usar a oferta designada para reduzir os gastos do projeto até a decisão.",
+        "justificativa": "Um reembolso em análise não corrige o déficit recorrente e tem tratamento distinto da oferta."
+      },
+      {
+        "letra": "E",
+        "texto": "Registrar saldo zero após excluir a oferta e suspender a revisão das despesas até o reembolso ser pago.",
+        "justificativa": "Excluir a oferta da conta familiar é correto. Pelos valores informados, o saldo é negativo e deve ser tratado."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "As despesas recorrentes chegam a R$ 5.250. O déficit de R$ 250 precisa aparecer no orçamento. Reembolso e oferta têm finalidades e tramitação próprias.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q06",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Estudo pastoral e verificação de fontes",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u6-vida-intelectual"
+    ],
+    "contexto": "Uma professora usa em aula uma imagem que atribui determinada norma a uma resolução de concílio. O pastor recebe a pergunta sobre sua vigência antes da reunião de oficiais.",
+    "comando": "Qual procedimento corresponde ao método de estudo apresentado na unidade?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Reunir versões da imagem, verificar se ela circula entre oficiais e usar a concordância como evidência da vigência.",
+        "justificativa": "A circulação de uma atribuição pode demonstrar que ela é conhecida. A vigência depende do documento competente em seu contexto."
+      },
+      {
+        "letra": "B",
+        "texto": "Ler a resolução e a referência vigente, anotar data, alcance e dúvidas, e comunicar o que as fontes permitem afirmar.",
+        "justificativa": "O procedimento preserva a fonte primária, registra condições de interpretação e reconhece dúvidas reais."
+      },
+      {
+        "letra": "C",
+        "texto": "Usar a transcrição mais recente de um comentário e consultar o documento original caso alguma pessoa discorde.",
+        "justificativa": "A data da leitura secundária não demonstra que a redação citada esteja em vigor. A hipótese requer exame desde o início."
+      },
+      {
+        "letra": "D",
+        "texto": "Verificar a redação original e aplicar a norma imediatamente, já que o texto confirma a origem da afirmação.",
+        "justificativa": "Confirmar a origem não resolve as perguntas sobre revisões posteriores, competência ou âmbito de aplicação."
+      },
+      {
+        "letra": "E",
+        "texto": "Pedir que a turma vote na interpretação mais provável e registrar o resultado como entendimento da resolução.",
+        "justificativa": "A conversa pode levantar dúvidas. A compreensão da norma continua dependendo de sua redação e de seu contexto."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "O estudo começa formulando a pergunta e localizando a fonte contextualizada. A redação, sua abrangência e as revisões precisam sustentar a conclusão comunicada à igreja.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q07",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 7,
+    "tipoItem": "resposta-unica",
+    "tema": "Convívio, descanso e cobertura pastoral",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u7-relacionamentos-sociais-e-lazer"
+    ],
+    "contexto": "A família de um pastor reservou a tarde para um passeio. Um membro comunica uma necessidade urgente de acompanhamento e outro pede ajuda com uma reunião do mês seguinte. Existe um revezamento de oficiais para casos urgentes.",
+    "comando": "Qual reação aplica adequadamente o acordo de disponibilidade?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Responder às duas mensagens pessoalmente e encurtar o passeio, pois ambas encerram pedidos legítimos da igreja.",
+        "justificativa": "A legitimidade de uma tarefa não determina que ela seja atendida durante o descanso. A reunião futura pode esperar."
+      },
+      {
+        "letra": "B",
+        "texto": "Aguardar o fim do passeio para enviar as duas mensagens ao oficial de plantão e evitar interferência na escala.",
+        "justificativa": "A urgência precisa chegar a quem pode avaliá-la logo. A reunião de rotina pode ser encaminhada no horário de trabalho."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender a saída enquanto a família define a gravidade dos dois pedidos e avisar ao oficial depois da decisão.",
+        "justificativa": "Quem está de plantão tem a incumbência de receber a demanda. A família não precisa avaliar dados do atendimento."
+      },
+      {
+        "letra": "D",
+        "texto": "Atender por conta própria a necessidade urgente e manter a reunião para o dia seguinte, sem acionar o revezamento.",
+        "justificativa": "A reunião pode esperar. O acordo de cobertura permite avaliar se a presença do próprio pastor é necessária antes de interromper o passeio."
+      },
+      {
+        "letra": "E",
+        "texto": "Acionar a cobertura para a urgência, retomar a demanda rotineira no horário de trabalho e reorganizar o passeio se sua presença for necessária.",
+        "justificativa": "A resposta usa o revezamento, distingue prazos e preserva o compromisso de convivência mesmo diante de uma exceção."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A cobertura identifica e acompanha a necessidade urgente segundo o acordo. Demandas rotineiras aguardam o horário apropriado. Quando uma exceção exige interromper o descanso, o compromisso familiar pode ser retomado.",
+    "atualizadoEm": "2026-12-12"
+  },
+  {
+    "id": "tp02-av1-q08",
+    "disciplina": "TP02",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Liderança pastoral e reconhecimento de dons",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "tp02-u8-lideranca-e-aperfeicoamento-dons"
+    ],
+    "contexto": "Uma voluntária ensina com clareza em pequenos grupos. A igreja quer ampliar a equipe. Parte dos membros propõe que ela assuma imediatamente toda a coordenação por ser a professora mais elogiada.",
+    "comando": "Qual encaminhamento liga o reconhecimento de um dom ao seu aperfeiçoamento e ao bem comum?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Confirmar a coordenação porque a clareza no ensino demonstra preparo para administrar a equipe e formar outros professores.",
+        "justificativa": "Conduzir uma turma evidencia capacidade de ensinar. Coordenação, formação e acompanhamento são responsabilidades próprias que pedem avaliação."
+      },
+      {
+        "letra": "B",
+        "texto": "Pedir um resultado em questionário de dons antes de permitir outra experiência, usando a pontuação como critério suficiente.",
+        "justificativa": "Um questionário pode estimular reflexão. O exercício acompanhado e o retorno sobre o bem produzido são evidências mais diretamente ligadas à tarefa."
+      },
+      {
+        "letra": "C",
+        "texto": "Atribuir uma tarefa de ensino acompanhada, colher retorno de alunos e colegas e combinar desenvolvimento antes de decidir nova incumbência.",
+        "justificativa": "O processo distingue dom, prática e responsabilidade, dando à liderança evidência para uma decisão proporcional."
+      },
+      {
+        "letra": "D",
+        "texto": "Manter a voluntária nas mesmas tarefas até concluir um curso, mesmo se houver supervisão e oportunidade real de crescimento.",
+        "justificativa": "Formação formal pode contribuir. O exercício acompanhado permite desenvolver e avaliar a capacidade enquanto ela recebe formação."
+      },
+      {
+        "letra": "E",
+        "texto": "Autorizar um trimestre de coordenação autônoma como experiência e avaliar apenas quantos novos membros frequentam as classes.",
+        "justificativa": "Uma experiência responsável pede limites e supervisão. Frequência é um dado parcial do benefício e pode refletir fatores externos à atuação."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Romanos 12 e 1 Coríntios 12 orientam a avaliação sóbria e o serviço ao corpo. Experiência acompanhada, retorno da comunidade e definição de responsabilidades ajudam a decidir sobre eventual ampliação da incumbência.",
+    "atualizadoEm": "2026-12-12"
+  }
+]
