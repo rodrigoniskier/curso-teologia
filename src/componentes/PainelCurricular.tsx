@@ -81,7 +81,8 @@ export function PainelCurricular({ disciplina }: { disciplina: Disciplina }) {
               {rotuloStatus(avaliacao)}
             </p>
             <p className="mt-2 font-sans text-[0.7rem] text-neutral-400">
-              Módulo estruturado · 0 questões publicadas
+              Módulo estruturado · {avaliacao.questoes.length}{' '}
+              {avaliacao.questoes.length === 1 ? 'questão publicada' : 'questões publicadas'}
             </p>
           </Link>
         ))}
