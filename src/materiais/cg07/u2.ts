@@ -84,11 +84,11 @@ export const material: MaterialUnidade = {
   fontes: [
     {
       id: "openstax-psychology-2e",
-      autor: "Rose M. Spielman, William J. Jenkins e Marilyn D. Lovett",
+      autor: "Rose M. Spielman; William J. Jenkins; Marilyn D. Lovett",
       ano: "2020",
       titulo: "Psychology 2e",
-      publicacao: "OpenStax / Rice University",
-      url: "https://openstax.org/books/psychology-2e/pages/preface",
+      publicacao: "OpenStax, Rice University",
+      url: "https://openstax.org/books/psychology-2e/pages/1-introduction",
       idioma: "en",
       acesso: "livre",
       nota: "Seções 5.1 sobre sensação e percepção, 10.1 sobre motivação e 14.4 sobre respostas ao estresse.",
