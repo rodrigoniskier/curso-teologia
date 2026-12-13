@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U10
+name: Inspeção em navegador — TS01 U11
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 391bd2d6a60ece3efadbcf82122aae72784784fa
+          ref: ba1d4f302533548a934e04be407903cbd079a2ea
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "391bd2d6a60ece3efadbcf82122aae72784784fa"
+          test "$(git rev-parse HEAD)" = "ba1d4f302533548a934e04be407903cbd079a2ea"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,7 +35,7 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/10';
+          const unitPath = '/disciplina/TS01/unidade/11';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
@@ -82,12 +82,19 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
+              const verbetePath = subjectPath + '/ts01-atributos';
+              const verbeteLink = page.locator('a[href="' + verbetePath + '"]');
+              await verbeteLink.click();
+              await page.waitForURL(origin + verbetePath);
+              await page.getByRole('heading', { name: 'Os Atributos de Deus', exact: true }).waitFor();
+              await page.goBack();
+              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 1', exact: true }).waitFor();
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'O ser e os nomes de Deus: a natureza de Deus: a doutrina de Deus na Teologia Sistemática e a imanência e a transcendência de Deus', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 1', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -113,6 +120,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u10
+          name: inspecao-ts01-u11
           path: inspecao-ts01
           retention-days: 14
