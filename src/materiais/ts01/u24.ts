@@ -77,7 +77,7 @@ export const material: MaterialUnidade = {
       tipo: "atividade",
       id: "ts01-u24-a2",
       titulo: "Compare duas propostas de leitura",
-      enunciado: "Escolha dias corridos ou dia-era e compare com estrutura literária ou dias analógicos. Consulte a seção V do relatório da PCA.",
+      enunciado: "Escolha dias corridos ou dia-era e compare com estrutura literária ou dias analógicos. Consulte a seção IV do relatório da PCA.",
       itens: [
         "Indique um dado de Gênesis e um dado de Êxodo que as duas leituras precisam explicar.",
         "Formule uma pergunta crítica para cada proposta escolhida."
@@ -131,7 +131,7 @@ export const material: MaterialUnidade = {
       idioma: "en",
       tipo: "obra-primaria",
       acesso: "livre",
-      nota: "Parte I, capítulo X, §§ 6–7. Leia a discussão oitocentista do relato mosaico e da geologia."
+      nota: "Parte I, capítulo X, § 6. Leia a discussão oitocentista do relato mosaico e da geologia."
     },
     {
       id: "pca-relatorio-criacao-2000",
@@ -143,7 +143,7 @@ export const material: MaterialUnidade = {
       idioma: "en",
       tipo: "documento",
       acesso: "livre",
-      nota: "Seção V, com as leituras dos dias corridos, dia-era, estrutura literária e dias analógicos. O relatório é um documento histórico da PCA."
+      nota: "Seção IV, com as leituras dos dias corridos, dia-era, estrutura literária e dias analógicos. O relatório é um documento histórico da PCA."
     },
     {
       id: "nasa-universo-idades",
