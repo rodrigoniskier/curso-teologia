@@ -16,7 +16,7 @@ export const bibliotecaFinal: ObraLivre[] = [
     url: 'https://ccel.org/ccel/schaff/creeds2/creeds2.toc.html',
     idioma: 'en',
     acesso: 'livre',
-    disciplinas: ['TS53', 'TH01', 'TH02'],
+    disciplinas: ['TS53', 'TH01', 'TH02', 'TS01'],
     nota: 'Reúne regras de fé antigas, Credo Apostólico, Niceia-Constantinopla, Calcedônia e outros símbolos em textos comparáveis. É a fonte aberta mais útil para acompanhar a formação dos credos ecumênicos sem depender de citações de segunda mão.',
     base: 'domínio público',
   },
