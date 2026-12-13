@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: e822af93bbed41820afef9bfea7961e7fb0c4c80
+          ref: 0ec7752b9118341ff4e6e35fe12858c436f61703
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "e822af93bbed41820afef9bfea7961e7fb0c4c80"
+          test "$(git rev-parse HEAD)" = "0ec7752b9118341ff4e6e35fe12858c436f61703"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
