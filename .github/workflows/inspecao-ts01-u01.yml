@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 08d11b8937cdf8a2a83cfd8ee06afe6657af8852
+          ref: 7e86b7d3c698c0448ab892f270772960ca3e3e41
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "08d11b8937cdf8a2a83cfd8ee06afe6657af8852"
+          test "$(git rev-parse HEAD)" = "7e86b7d3c698c0448ab892f270772960ca3e3e41"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -40,7 +40,7 @@ jobs:
           const sources = [
             'https://ebible.org/porbr2018/',
             'https://ipib.org.br/confissao-de-fe-de-westminster/',
-            'https://research.birmingham.ac.uk/en/publications/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/' ];
+            'https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476' ];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
