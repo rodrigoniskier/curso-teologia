@@ -132,8 +132,8 @@ export const biblioteca: ObraLivre[] = [
     url: 'https://www.ccel.org/ccel/hodge/theology2.toc.html',
     idioma: 'en',
     acesso: 'livre',
-    disciplinas: ['TS02', 'TS03'],
-    nota: 'Criação, imagem de Deus, pacto das obras, queda, pecado original e livre-arbítrio: o programa de TS02 inteiro.',
+    disciplinas: ['TS01', 'TS02', 'TS03'],
+    nota: 'Criação, imagem de Deus, pacto das obras, queda, pecado original e livre-arbítrio. A Parte III, capítulo I, §§ 2–3, expõe a distinção supra e infralapsariana para TS01.',
     base: 'domínio público',
   },
   {
