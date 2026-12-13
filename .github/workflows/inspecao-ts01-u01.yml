@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 4b84b7f15a46f8a8aba95ebdadd31c792438966d
+          ref: b2fd9dc9e0c9a6f30b01af3551cb6d6da1ae1ea3
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "4b84b7f15a46f8a8aba95ebdadd31c792438966d"
+          test "$(git rev-parse HEAD)" = "b2fd9dc9e0c9a6f30b01af3551cb6d6da1ae1ea3"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -37,7 +37,7 @@ jobs:
           const origin = 'http://127.0.0.1:4173';
           const unitPath = '/disciplina/TS01/unidade/24';
           const subjectPath = '/disciplina/TS01';
-          const sources = ["https://ebible.org/porbr2018/","https://ipib.org.br/confissao-de-fe-de-westminster/","https://www.ccel.org/ccel/hodge/theology1.toc.html","https://pcahistory.org/pca/digest/studies/creation/report.pdf","https://science.nasa.gov/exoplanets/what-is-the-universe/","https://www.nationalacademies.org/read/11876/chapter/3"];
+          const sources = ["https://ebible.org/porbr2018/","https://ipib.org.br/confissao-de-fe-de-westminster/","https://www.ccel.org/ccel/hodge/theology1.toc.html","https://pcahistory.org/pca/digest/studies/creation/report.pdf","https://science.nasa.gov/exoplanets/what-is-the-universe/","https://decapoda.nhm.org/pdfs/27680/27680.pdf"];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
