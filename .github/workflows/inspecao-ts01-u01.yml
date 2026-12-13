@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U04
+name: Inspeção em navegador — TS01 U05
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: b622f62988f0185e7bab0a85624f6250785a1c9e
+          ref: 316193ed8d25c6b411e2ff7101ccd865e5f3cf64
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "b622f62988f0185e7bab0a85624f6250785a1c9e"
+          test "$(git rev-parse HEAD)" = "316193ed8d25c6b411e2ff7101ccd865e5f3cf64"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,12 +35,12 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/4';
+          const unitPath = '/disciplina/TS01/unidade/5';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
             'https://ipib.org.br/confissao-de-fe-de-westminster/',
-            'https://www.ccel.org/ccel/calvin/institutes.all.html' ];
+            'https://www.ccel.org/ccel/hodge/theology1.toc.html' ];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -87,7 +87,7 @@ jobs:
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A doutrina da Revelação parte 2', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A doutrina da Inspiração das Escrituras I', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -113,6 +113,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u04
+          name: inspecao-ts01-u05
           path: inspecao-ts01
           retention-days: 14
