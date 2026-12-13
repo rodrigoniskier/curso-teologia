@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U20
+name: Inspeção em navegador — TS01 U21
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 0ec7752b9118341ff4e6e35fe12858c436f61703
+          ref: d4d5575af3c0ae1c004f8b4ed25e1ce8e35e1e8c
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "0ec7752b9118341ff4e6e35fe12858c436f61703"
+          test "$(git rev-parse HEAD)" = "d4d5575af3c0ae1c004f8b4ed25e1ce8e35e1e8c"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,9 +35,9 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/20';
+          const unitPath = '/disciplina/TS01/unidade/21';
           const subjectPath = '/disciplina/TS01';
-          const sources = ["https://ebible.org/porbr2018/","https://www.newadvent.org/fathers/15121.htm","https://www.newadvent.org/summa/1023.htm","https://www.ccel.org/ccel/calvin/institutes.all.html","https://ccel.org/ccel/schaff/creeds3/creeds3.iv.xv.html","https://www.crcna.org/welcome/beliefs/confessions/canons-dort","https://ipib.org.br/confissao-de-fe-de-westminster/"];
+          const sources = ["https://ebible.org/porbr2018/","https://ipib.org.br/confissao-de-fe-de-westminster/","https://www.crcna.org/welcome/beliefs/confessions/canons-dort","https://www.ccel.org/ccel/hodge/theology2.toc.html"];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -64,7 +64,7 @@ jobs:
               assert.equal(response.status(), 200);
               await page.getByText('Aula da unidade', { exact: true }).waitFor();
               await page.getByText(/concluída e verificada/).waitFor();
-              await page.getByText("A doutrina da predestinação na história e termos bíblicos para a predestinação", { exact: true }).first().waitFor();
+              await page.getByText("Autor e objetos da predestinação, as partes da predestinação e Supra e Infralapsarianismo", { exact: true }).first().waitFor();
               const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
               assert.equal(await sections.count(), 5);
               const answers = page.getByText('Conferir resposta comentada', { exact: true });
@@ -80,13 +80,13 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
-              await page.getByRole('heading', { level: 1, name: 'Predestinação 1', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Predestinação 2', exact: true }).waitFor();
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'Predestinação 1', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Predestinação 2', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -112,6 +112,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u20
+          name: inspecao-ts01-u21
           path: inspecao-ts01
           retention-days: 14
