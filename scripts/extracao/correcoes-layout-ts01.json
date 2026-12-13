@@ -21,6 +21,13 @@
           "História da Teologia Sistemática, método da Teologia Sistemática e fontes da Teologia Sistemática"
         ]
       }
+    ],
+    "unidadeTitulos": [
+      {
+        "numero": 10,
+        "esperado": "O ser e os nomes de Deus: a natureza de Deus: a doutrina de Deus na e a imanência e a transcendência de Deus",
+        "valor": "O ser e os nomes de Deus: a natureza de Deus: a doutrina de Deus na Teologia Sistemática e a imanência e a transcendência de Deus"
+      }
     ]
   }
 ]

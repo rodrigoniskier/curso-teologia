@@ -51,8 +51,20 @@ for manifesto, correcao in correcoes:
 
     destino = por_codigo[codigo]
     for chave, valor in correcao.items():
-        if chave not in {'codigo', 'bibliografiaItens', 'unidadeTopicos'}:
+        if chave not in {'codigo', 'bibliografiaItens', 'unidadeTopicos', 'unidadeTitulos'}:
             destino[chave] = deepcopy(valor)
+
+    for ajuste in correcao.get('unidadeTitulos', []):
+        numero = ajuste['numero']
+        unidade = next((u for u in destino.get('unidades', []) if u.get('numero') == numero), None)
+        if unidade is None:
+            raise SystemExit(f'{manifesto}: unidade {numero} inexistente em {codigo}')
+        if unidade.get('titulo') != ajuste['esperado']:
+            raise SystemExit(f'{manifesto}: título inesperado em {codigo} unidade {numero}: {unidade.get("titulo")!r}')
+        valor = ajuste['valor']
+        if not isinstance(valor, str) or not valor.strip():
+            raise SystemExit(f'{manifesto}: título saneado inválido em {codigo} unidade {numero}')
+        unidade['titulo'] = valor
 
     ajustes_topicos = correcao.get('unidadeTopicos', [])
     if not isinstance(ajustes_topicos, list):
