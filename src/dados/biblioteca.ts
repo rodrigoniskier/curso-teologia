@@ -753,11 +753,11 @@ export const biblioteca: ObraLivre[] = [
     ano: '2023',
     titulo: 'Unfinished Business: The Ending of Mark in Two Catena Manuscripts',
     publicacao: 'New Testament Studies, 69(1), p. 35–42',
-    url: 'https://research.birmingham.ac.uk/en/publications/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/',
+    url: 'https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476',
     idioma: 'en',
     acesso: 'livre',
     disciplinas: ['TS01'],
-    nota: 'Artigo acadêmico sobre o final de Marcos com leitura de manuscritos em catena. O repositório institucional oferece a versão final publicada em acesso aberto CC BY.',
+    nota: 'Artigo acadêmico sobre o final de Marcos com leitura de manuscritos em catena. O periódico disponibiliza o texto integral em acesso aberto CC BY.',
     base: 'edição autorizada',
   },
   {

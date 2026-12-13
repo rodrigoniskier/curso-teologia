@@ -129,7 +129,7 @@ export const material: MaterialUnidade = {
       ano: "2023",
       titulo: "Unfinished Business: The Ending of Mark in Two Catena Manuscripts",
       publicacao: "New Testament Studies, 69(1), p. 35–42",
-      url: "https://research.birmingham.ac.uk/en/publications/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/",
+      url: "https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476",
       idioma: "en",
       tipo: "artigo",
       acesso: "livre",
