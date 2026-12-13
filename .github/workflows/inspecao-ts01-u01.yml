@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U07
+name: Inspeção em navegador — TS01 U08
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 7e86b7d3c698c0448ab892f270772960ca3e3e41
+          ref: af9bfa28a957c862aa17b7390330082c2fae3527
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "7e86b7d3c698c0448ab892f270772960ca3e3e41"
+          test "$(git rev-parse HEAD)" = "af9bfa28a957c862aa17b7390330082c2fae3527"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,12 +35,15 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/7';
+          const unitPath = '/disciplina/TS01/unidade/8';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
-            'https://ipib.org.br/confissao-de-fe-de-westminster/',
-            'https://www.cambridge.org/core/journals/new-testament-studies/article/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/549D874ACAA4D63CAD6BC4137214F476' ];
+            'https://sourcebooks.web.fordham.edu/basis/anselm-proslogium.asp',
+            'https://www.newadvent.org/summa/',
+            'https://www.ccel.org/ccel/hodge/theology1.toc.html',
+            'https://www.ccel.org/ccel/calvin/institutes.all.html',
+            'https://plato.stanford.edu/entries/atheism-agnosticism/' ];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -87,7 +90,7 @@ jobs:
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A Bíblia como Palavra de Deus', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Panorama histórico das provas da existência de Deus e a questão do ateísmo', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -113,6 +116,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u07
+          name: inspecao-ts01-u08
           path: inspecao-ts01
           retention-days: 14
