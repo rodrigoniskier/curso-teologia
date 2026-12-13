@@ -109,6 +109,12 @@ export const bibliotecaExtra: ObraLivre[] = [
     id: 'agostinho-predestinacao-santos', autor: 'Agostinho de Hipona', ano: '428–429', titulo: 'On the Predestination of the Saints, livro I', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/15121.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia os capítulos 2–5 sobre a origem da fé e o chamado de Deus.', base: 'domínio público',
   },
   {
+    id: 'atanasio-encarnacao-criacao', autor: 'Atanásio de Alexandria', ano: 'séc. IV', titulo: 'On the Incarnation of the Word', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/2802.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia as seções 1–3. Observe como Atanásio apresenta a criação do nada pelo Verbo e relaciona criação e redenção.', base: 'domínio público',
+  },
+  {
+    id: 'tomas-suma-inicio-do-mundo', autor: 'Tomás de Aquino', ano: 'séc. XIII', titulo: 'Suma Teológica, I, questão 46: O começo da duração das criaturas', publicacao: 'New Advent', url: 'https://www.newadvent.org/summa/1046.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia o artigo 2, especialmente a resposta sobre a diferença entre demonstração filosófica e conhecimento do começo do mundo pela revelação.', base: 'edição autorizada',
+  },
+  {
     id: 'tomas-suma-predestinacao', autor: 'Tomás de Aquino', ano: 'séc. XIII', titulo: 'Suma Teológica, I, questão 23: Predestinação', publicacao: 'New Advent', url: 'https://www.newadvent.org/summa/1023.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia o artigo 5, especialmente a resposta e a distinção entre a predestinação em seu conjunto e a ordem de seus efeitos.', base: 'edição autorizada',
   },
   {
