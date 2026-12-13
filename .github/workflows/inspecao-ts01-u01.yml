@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U15
+name: Inspeção em navegador — TS01 AV2
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,17 +11,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 0c78ba4ecd004b25ff4d39ace37367bd6b216209
+          ref: ffecff0884dfd04b869ed5edc9fcf536ee306cce
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "0c78ba4ecd004b25ff4d39ace37367bd6b216209"
+          test "$(git rev-parse HEAD)" = "ffecff0884dfd04b869ed5edc9fcf536ee306cce"
           npm ci
           npm run build
-      - name: Inspecionar a aula em Chromium
+      - name: Inspecionar a avaliação em Chromium
         run: |
           npm install --prefix "$RUNNER_TEMP/portal-chromium" --no-fund --no-audit playwright@1.56.1
           "$RUNNER_TEMP/portal-chromium/node_modules/.bin/playwright" install --with-deps --only-shell chromium
@@ -35,21 +35,20 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/15';
           const subjectPath = '/disciplina/TS01';
-          const sources = ["https://ebible.org/porbr2018/","https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_First_Ecumenical_Council/The_Nicene_Creed","https://ccel.org/ccel/schaff/creeds2/creeds2.toc.html","https://www.ccel.org/ccel/hodge/theology1.toc.html","https://ipib.org.br/confissao-de-fe-de-westminster/"];
+          const assessmentPath = subjectPath + '/avaliacao/av2';
+          const expected = {"ts01-av2-q01":"D","ts01-av2-q02":"A","ts01-av2-q03":"E","ts01-av2-q04":"C","ts01-av2-q05":"B","ts01-av2-q06":"D","ts01-av2-q07":"A","ts01-av2-q08":"C","ts01-av2-q09":"E","ts01-av2-q10":"B"};
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
               await document.fonts.ready;
-              const main = document.querySelector('main') ?? document.body;
               return {
                 overflow: document.documentElement.scrollWidth > window.innerWidth,
-                text: main.innerText
+                text: (document.querySelector('main') ?? document.body).innerText,
               };
             });
             assert.equal(layout.overflow, false, 'Transbordo horizontal');
-            assert.doesNotMatch(layout.text, /\*|não (?:encontrad[oa]|foi possível carregar)|ainda não foi publicado/i);
+            assert.doesNotMatch(layout.text, /\*|não (?:encontrad[oa]|foi possível carregar)|intencionalmente vazio/i);
           }
 
           async function checkViewport(browser, name, viewport) {
@@ -60,42 +59,43 @@ jobs:
               if (message.type() === 'error') errors.push(message.text());
             });
             try {
-              const response = await page.goto(origin + unitPath);
+              const response = await page.goto(origin + assessmentPath);
               assert.equal(response.status(), 200);
-              await page.getByText('Aula da unidade', { exact: true }).waitFor();
-              await page.getByText(/concluída e verificada/).waitFor();
-              const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
-              assert.equal(await sections.count(), 5);
-              const answers = page.getByText('Conferir resposta comentada', { exact: true });
-              assert.equal(await answers.count(), 3);
-              for (const answer of await answers.all()) {
-                await answer.click();
-                assert.equal(await answer.evaluate(summary => summary.parentElement.open), true);
-                assert.ok((await answer.evaluate(summary => summary.nextElementSibling.innerText)).trim().length > 30);
+              await page.getByText('Módulo avaliativo · AV2', { exact: true }).waitFor();
+              await page.getByText('10 questão(ões) publicada(s)', { exact: true }).waitFor();
+              const scope = page.locator('article section').filter({ has: page.getByRole('heading', { name: 'Escopo curricular', exact: true }) });
+              assert.deepEqual(await scope.locator('li > span:first-child').allTextContents(), ['9', '10', '11', '12', '13', '14', '15']);
+              assert.equal(await scope.getByText('concluída', { exact: true }).count(), 7);
+              const correctButton = page.getByRole('button', { name: 'Corrigir avaliação', exact: true });
+              assert.equal(await correctButton.isEnabled(), false);
+              assert.equal(await page.getByRole('radio').count(), 50);
+              const entries = Object.entries(expected);
+              for (const [index, [id, key]] of entries.entries()) {
+                const chosen = index === 0 ? 'A' : key;
+                const radios = page.locator('input[type="radio"][name="' + id + '"]');
+                assert.equal(await radios.count(), 5);
+                await radios.and(page.locator('[value="' + chosen + '"]')).check();
               }
+              await page.getByText('10/10 respondidas', { exact: true }).waitFor();
               await checkLayout(page);
-              for (const source of sources) {
-                assert.equal(await page.locator('article a[href="' + source + '"]').count(), 1);
-              }
+              await correctButton.click();
+              await page.getByText('Resultado: 9/10', { exact: true }).waitFor();
+              assert.equal(await page.getByText('Resposta correta.', { exact: true }).count(), 9);
+              await page.getByText('Sua resposta: A. Resposta correta: D.', { exact: true }).waitFor();
+              await page.getByText('Por que D é correta:', { exact: true }).waitFor();
+              await checkLayout(page);
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
-
-              await page.getByRole('heading', { level: 1, name: 'A doutrina da Trindade I:', exact: true }).waitFor();
-              const verbetePath = subjectPath + '/ts01-trindade';
-              await page.locator('a[href="' + verbetePath + '"]').click();
-              await page.waitForURL(origin + verbetePath);
-              await page.getByRole('heading', { level: 1, name: 'A Doutrina da Trindade', exact: true }).waitFor();
-              await page.getByRole('link', { name: /Os Atributos de Deus/i }).waitFor();
-              await page.goBack();
-              await page.waitForURL(origin + unitPath);
+              await page.getByRole('button', { name: 'Refazer avaliação', exact: true }).click();
+              await page.getByText('0/10 respondidas', { exact: true }).waitFor();
+              assert.equal(await correctButton.isEnabled(), false);
+              assert.equal(await page.locator('input[type="radio"]:checked').count(), 0);
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
-              const unitLink = page.locator('a[href="' + unitPath + '"]');
-              await unitLink.waitFor();
-              await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A doutrina da Trindade I:', exact: true }).waitFor();
-              await checkLayout(page);
+              await page.locator('a[href="' + assessmentPath + '"]').click();
+              await page.waitForURL(origin + assessmentPath);
+              await page.getByText('10 questão(ões) publicada(s)', { exact: true }).waitFor();
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
-              console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
+              console.log(name + ': escopo U09–U15, dez questões, correção 9/10, comentários, reinício, navegação e layout conferidos');
             } finally {
               await page.close();
             }
@@ -118,6 +118,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u15
+          name: inspecao-ts01-av2
           path: inspecao-ts01
           retention-days: 14
