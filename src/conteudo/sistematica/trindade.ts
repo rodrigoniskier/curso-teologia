@@ -8,7 +8,7 @@ export const trindade: Verbete = {
   subtitulo: 'Como a Igreja chegou a uma fórmula que ninguém queria inventar',
   objetivo:
     'Ao final, você saberá por que a Trindade não foi imposta ao texto mas extraída dele, o que significam exatamente ousia, hypostasis e processão, por que cada heresia trinitária resolve o problema sacrificando algo essencial, e o que a doutrina muda na vida de quem ora.',
-  atualizadoEm: '2026-08-14',
+  atualizadoEm: '2026-12-13',
   verMais: ['ts01-atributos', 'ts01-prolegomenos'],
   blocos: [
     {
@@ -107,7 +107,7 @@ export const trindade: Verbete = {
       tipo: 'termo',
       termo: 'Homoousios',
       texto:
-        'Da mesma essência. O termo decisivo de Niceia contra Ário, que aceitava homoiousios — de essência semelhante. A diferença é uma única letra grega, o iota, e nela se decidia se Cristo é Deus ou a mais nobre das criaturas. A expressão "não faz diferença nem um iota" tem origem exatamente aqui, e é irônica: fazia toda a diferença.',
+        'Da mesma essência. O termo decisivo de Niceia contra a posição de Ário sobre o Filho. Em debates posteriores ao concílio, alguns grupos adotaram homoiousios, que significa semelhante em essência. A diferença de um iota entre as duas expressões gregas assinala uma diferença real entre as fórmulas.',
     },
     {
       tipo: 'paragrafo',
@@ -125,7 +125,7 @@ export const trindade: Verbete = {
       itens: [
         'O Pai é ingênito: não procede de ninguém. É a fonte sem fonte da divindade.',
         'O Filho é gerado do Pai — eternamente, e não em algum momento. A geração eterna significa que a relação Pai-Filho não teve começo: Deus não passou a ser Pai.',
-        'O Espírito procede do Pai e do Filho — a cláusula filioque, acrescentada no Ocidente e nunca aceita pelo Oriente, causa da ruptura de 1054 e sustentada pela tradição reformada.',
+        'O Espírito procede do Pai e do Filho — segundo a tradição ocidental recebida na confissão reformada. O texto grego do credo confessa a processão do Pai. A cláusula filioque, incorporada no Ocidente, tornou-se um dos pontos de divergência no processo de afastamento entre Oriente e Ocidente.',
       ],
     },
     {
