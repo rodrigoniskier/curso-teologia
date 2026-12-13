@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U08
+name: Inspeção em navegador — TS01 AV1
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,17 +11,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: af9bfa28a957c862aa17b7390330082c2fae3527
+          ref: c78ed1a704b9a0bb367b40b218ee9b2a4d79e1a1
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "af9bfa28a957c862aa17b7390330082c2fae3527"
+          test "$(git rev-parse HEAD)" = "c78ed1a704b9a0bb367b40b218ee9b2a4d79e1a1"
           npm ci
           npm run build
-      - name: Inspecionar a aula em Chromium
+      - name: Inspecionar a avaliação em Chromium
         run: |
           npm install --prefix "$RUNNER_TEMP/portal-chromium" --no-fund --no-audit playwright@1.56.1
           "$RUNNER_TEMP/portal-chromium/node_modules/.bin/playwright" install --with-deps --only-shell chromium
@@ -35,75 +35,78 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/8';
-          const subjectPath = '/disciplina/TS01';
-          const sources = [
-            'https://ebible.org/porbr2018/',
-            'https://sourcebooks.web.fordham.edu/basis/anselm-proslogium.asp',
-            'https://www.newadvent.org/summa/',
-            'https://www.ccel.org/ccel/hodge/theology1.toc.html',
-            'https://www.ccel.org/ccel/calvin/institutes.all.html',
-            'https://plato.stanford.edu/entries/atheism-agnosticism/' ];
-
+          const path = '/disciplina/TS01/avaliacao/av1';
+          const subject = '/disciplina/TS01';
+          const answerKey = ['A', 'D', 'A', 'E', 'C', 'A', 'D', 'B', 'E', 'C'];
+          
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
               await document.fonts.ready;
-              const main = document.querySelector('main') ?? document.body;
+              const area = document.querySelector('article') ?? document.body;
               return {
-                overflow: document.documentElement.scrollWidth > window.innerWidth,
-                text: main.innerText
+                horizontalOverflow: document.documentElement.scrollWidth > window.innerWidth,
+                text: area.innerText
               };
             });
-            assert.equal(layout.overflow, false, 'Transbordo horizontal');
-            assert.doesNotMatch(layout.text, /\*|não (?:encontrad[oa]|foi possível carregar)|ainda não foi publicado/i);
+            assert.equal(layout.horizontalOverflow, false, 'Transbordo horizontal');
+            assert.doesNotMatch(layout.text, /\*|não (?:encontrad[oa]|foi possível carregar)/i);
           }
-
-          async function checkViewport(browser, name, viewport) {
-            const page = await browser.newPage({ viewport, isMobile: name === 'celular', hasTouch: name === 'celular' });
+          
+          async function checkViewport(browser, label, viewport) {
+            const mobile = label === 'celular';
+            const page = await browser.newPage({viewport, isMobile: mobile, hasTouch: mobile});
             const errors = [];
             page.on('pageerror', error => errors.push(error.message));
             page.on('console', message => {
               if (message.type() === 'error') errors.push(message.text());
             });
             try {
-              const response = await page.goto(origin + unitPath);
+              const response = await page.goto(origin + path);
               assert.equal(response.status(), 200);
-              await page.getByText('Aula da unidade', { exact: true }).waitFor();
-              await page.getByText(/concluída e verificada/).waitFor();
-              const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
-              assert.equal(await sections.count(), 5);
-              const answers = page.getByText('Conferir resposta comentada', { exact: true });
-              assert.equal(await answers.count(), 3);
-              for (const answer of await answers.all()) {
-                await answer.click();
-                assert.equal(await answer.evaluate(summary => summary.parentElement.open), true);
-                assert.ok((await answer.evaluate(summary => summary.nextElementSibling.innerText)).trim().length > 30);
+              await page.getByRole('heading', {name: 'Questões de múltipla escolha'}).waitFor();
+              await page.getByText('10 questão(ões) publicada(s)', {exact: true}).waitFor();
+              assert.equal(await page.getByRole('radio').count(), 50);
+              for (let unit = 1; unit <= 8; unit += 1) {
+                assert.equal(await page.locator('article a[href="' + subject + '/unidade/' + unit + '"]').count(), 1);
               }
+              const correct = page.getByRole('button', {name: 'Corrigir avaliação'});
+              assert.ok(await correct.isDisabled());
               await checkLayout(page);
-              for (const source of sources) {
-                assert.equal(await page.locator('article a[href="' + source + '"]').count(), 1);
+              await page.screenshot({path: 'inspecao-ts01/' + label + '.png'});
+          
+              for (const [index, answer] of answerKey.entries()) {
+                const id = 'ts01-av1-q' + String(index + 1).padStart(2, '0');
+                await page.locator('input[name="' + id + '"][value="' + answer + '"]').check();
               }
-              await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
-
-              await page.locator('article a[href="' + subjectPath + '"]').click();
-              await page.waitForURL(origin + subjectPath);
-              const unitLink = page.locator('a[href="' + unitPath + '"]');
-              await unitLink.waitFor();
-              await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'Panorama histórico das provas da existência de Deus e a questão do ateísmo', exact: true }).waitFor();
+              await page.getByText('10/10 respondidas', {exact: true}).waitFor();
+              assert.ok(await correct.isEnabled());
+              await correct.click();
+              await page.getByText('Resultado: 9/10', {exact: true}).waitFor();
+              await page.getByText('Sua resposta: A. Resposta correta: B.', {exact: true}).waitFor();
+              await page.getByText('Por que B é correta:', {exact: true}).waitFor();
+              assert.equal(await page.getByText('Resposta correta.', {exact: true}).count(), 9);
               await checkLayout(page);
+              await page.screenshot({path: 'inspecao-ts01/' + label + '-resultado.png'});
+              await page.getByRole('button', {name: 'Refazer avaliação'}).click();
+              await page.getByText('0/10 respondidas', {exact: true}).waitFor();
+              assert.ok(await correct.isDisabled());
+              await page.locator('article a[href="' + subject + '"]').click();
+              await page.waitForURL(origin + subject);
+              await page.locator('a[href="' + path + '"]').first().click();
+              await page.waitForURL(origin + path);
+              await page.getByText('10 questão(ões) publicada(s)', {exact: true}).waitFor();
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
-              console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
+              console.log(label + ': 10 questões, 8 unidades, correção 9/10, justificativas, reinício, navegação e layout conferidos.');
             } finally {
               await page.close();
             }
           }
-
+          
           (async () => {
             const browser = await chromium.launch();
             try {
-              await checkViewport(browser, 'desktop', { width: 1366, height: 900 });
-              await checkViewport(browser, 'celular', { width: 390, height: 844 });
+              await checkViewport(browser, 'desktop', {width: 1366, height: 900});
+              await checkViewport(browser, 'celular', {width: 390, height: 844});
             } finally {
               await browser.close();
             }
@@ -116,6 +119,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u08
+          name: inspecao-ts01-av1
           path: inspecao-ts01
           retention-days: 14
