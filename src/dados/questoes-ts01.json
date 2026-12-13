@@ -1,0 +1,452 @@
+[
+  {
+    "id": "ts01-av1-q01",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 1,
+    "tipoItem": "resposta-unica",
+    "tema": "Princípios do ser e do conhecimento",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u1-principios-e-prolegomeno"
+    ],
+    "contexto": "Uma equipe prepara uma declaração doutrinária para novos membros. O primeiro redator passa de uma convicção pessoal diretamente para uma conclusão e a chama de princípio da teologia. Outro propõe distinguir Deus, a revelação escrita e o modo pelo qual ela é recebida.",
+    "comando": "Qual proposta aplica corretamente os três princípios estudados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A convicção da igreja é o princípio do ser, a Escritura é o princípio interno e a oração é o princípio externo.",
+        "justificativa": "A convicção da igreja pertence ao plano da recepção. A Escritura oferece a norma escrita, e a oração acompanha o trabalho do intérprete."
+      },
+      {
+        "letra": "B",
+        "texto": "Deus é o princípio do ser, sua revelação é o princípio externo do conhecimento e a fé, iluminada pelo Espírito, diz respeito à recepção interna.",
+        "justificativa": "A proposta distingue o fundamento da teologia, a fonte revelada e a recepção humana da verdade."
+      },
+      {
+        "letra": "C",
+        "texto": "Deus é o princípio do ser, o consenso da tradição é o princípio externo e a certeza do redator é o princípio interno.",
+        "justificativa": "A tradição pode orientar o estudo, mas a revelação de Deus fornece o princípio externo. A segurança do redator pode coexistir com erro."
+      },
+      {
+        "letra": "D",
+        "texto": "A razão é o princípio do ser, a Escritura é o princípio externo e a tradição interpretativa é o princípio interno.",
+        "justificativa": "A razão é um instrumento do teólogo. Deus é o fundamento do ser, e o princípio interno diz respeito à recepção da verdade."
+      },
+      {
+        "letra": "E",
+        "texto": "A Escritura é o princípio do ser, Deus é o princípio externo e a coerência da declaração é o princípio interno.",
+        "justificativa": "A Escritura comunica a revelação de Deus. A coerência é uma propriedade desejável da declaração, distinta da recepção da verdade."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A distinção orienta a prática. A equipe parte do Deus que se revela, examina sua afirmação pela Escritura e busca receber a verdade com fé, oração e disposição para correção.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q02",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "Método de síntese e hierarquia das fontes",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u2-historia-metodo-e-fontes"
+    ],
+    "contexto": "Uma comissão estuda uma posição histórica da igreja. A confissão apresenta uma síntese, um manual reúne versículos e um expositor observa que uma das passagens foi citada fora do argumento da carta.",
+    "comando": "Que procedimento oferece a revisão mais consistente com a Teologia Sistemática reformada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Conservar a conclusão por já constar da confissão e trocar a passagem por outra com vocabulário semelhante.",
+        "justificativa": "A confissão tem função doutrinária subordinada. Sem examinar o argumento da nova passagem, trocar o versículo pode repetir o mesmo problema."
+      },
+      {
+        "letra": "B",
+        "texto": "Retirar toda contribuição histórica e formular a doutrina a partir da passagem originalmente contestada.",
+        "justificativa": "A contribuição histórica ajuda a testar a leitura. A formulação sistemática considera o conjunto do testemunho bíblico pertinente."
+      },
+      {
+        "letra": "C",
+        "texto": "Contar quantas passagens cada posição cita e adotar aquela com maior número de referências.",
+        "justificativa": "O número de referências não resolve se elas sustentam a proposição. É preciso examinar a função de cada passagem."
+      },
+      {
+        "letra": "D",
+        "texto": "Reler a passagem no contexto, examinar outros textos pertinentes, comparar a síntese com a tradição e ajustar a formulação conforme a Escritura.",
+        "justificativa": "O procedimento combina exegese, síntese e diálogo histórico, preservando a autoridade normativa da Escritura."
+      },
+      {
+        "letra": "E",
+        "texto": "Suspender a síntese enquanto houver interpretações concorrentes e manter em uso apenas o comentário do expositor.",
+        "justificativa": "A divergência pede avaliação, e o comentário é uma contribuição revisável. A comissão ainda pode formular uma conclusão sustentada por razões."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A prática da unidade volta da formulação ao texto. Credos, confissões e manuais ajudam a reconhecer perguntas e alternativas, enquanto a Escritura fornece o critério da revisão.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q03",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 2,
+    "tipoItem": "resposta-unica",
+    "tema": "História das formas de ensinar a doutrina",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u2-historia-metodo-e-fontes"
+    ],
+    "contexto": "Um seminarista compara a Suma Teológica, as Institutas e a Teologia Sistemática de Charles Hodge para escolher como organizar um curso. Ele quer aprender com a forma de cada obra.",
+    "comando": "Qual comparação descreve corretamente a contribuição dos três modelos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A Suma explicita objeções e respostas. As Institutas organizam a instrução para servir à leitura bíblica. Hodge enfatiza reunir e ordenar o testemunho das Escrituras.",
+        "justificativa": "Os três exemplos correspondem à forma escolástica, ao propósito pedagógico de Calvino e ao método indutivo apresentado por Hodge."
+      },
+      {
+        "letra": "B",
+        "texto": "A Suma organiza o ensino em torno da redação de uma confissão comum. As Institutas seguem o método experimental. Hodge apresenta uma série de sermões expositivos.",
+        "justificativa": "As obras empregam outras formas. Questões e artigos marcam a Suma, e o método indutivo aparece na exposição de Hodge."
+      },
+      {
+        "letra": "C",
+        "texto": "A Suma abre mão de objeções para favorecer a memorização. As Institutas limitam-se a resolver objeções. Hodge organiza seu texto como um breviário litúrgico.",
+        "justificativa": "As objeções fazem parte do método da Suma. As outras descrições também confundem as finalidades de Calvino e Hodge."
+      },
+      {
+        "letra": "D",
+        "texto": "A Suma e as Institutas adotam a forma de questões e artigos. Hodge organiza sua obra pela sequência dos livros bíblicos.",
+        "justificativa": "As Institutas têm quatro livros organizados por grandes temas. A dogmática de Hodge também expõe temas, com reunião de evidências bíblicas."
+      },
+      {
+        "letra": "E",
+        "texto": "A Suma e Hodge usam o mesmo método de recolher passagens. As Institutas seguem a ordem de uma tradução bíblica.",
+        "justificativa": "A Suma expõe questões, objeções e respostas. A disposição temática das Institutas serve à leitura bíblica sem copiar a sequência de uma tradução."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "A comparação permite usar formas diferentes no ensino. Uma aula pode explicitar objeções, orientar a leitura da Bíblia e organizar o testemunho pertinente, respeitando o contexto literário dos textos.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q04",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 3,
+    "tipoItem": "resposta-unica",
+    "tema": "Revelação geral e especial no diálogo missionário",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u3-revelacao-geral-e-especial"
+    ],
+    "contexto": "Num encontro universitário, uma aluna afirma que a ordem da criação e a responsabilidade moral já lhe dizem tudo de que precisa para conhecer a Deus. Um colega afirma que a criação nada comunica sobre ele. A equipe lê Romanos 1:18–23 e Hebreus 1:1–3.",
+    "comando": "Qual resposta faz jus às duas passagens?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A criação comunica por si a obra salvadora de Cristo, enquanto Hebreus repete numa linguagem religiosa o que já se pode deduzir do mundo.",
+        "justificativa": "Romanos fala de poder e divindade manifestos na criação. Hebreus apresenta a palavra no Filho e sua obra, cujo conteúdo não se deduz dessa manifestação."
+      },
+      {
+        "letra": "B",
+        "texto": "O mundo se torna revelação geral apenas depois da conversão. Antes disso, nem sequer há manifestação de Deus ao observador.",
+        "justificativa": "Paulo descreve uma manifestação efetiva, enfrentada com ingratidão e supressão. A resposta do observador não cria o testemunho."
+      },
+      {
+        "letra": "C",
+        "texto": "A mensagem do Filho torna a criação silenciosa, de modo que a afirmação de Romanos se restringe às gerações anteriores à igreja.",
+        "justificativa": "As duas passagens têm escopos complementares. A comunicação no Filho não elimina o testemunho de Deus por suas obras."
+      },
+      {
+        "letra": "D",
+        "texto": "A diferença principal está na intensidade da percepção. Quando a consciência moral se torna bastante forte, seu conteúdo se equipara ao anúncio do Filho.",
+        "justificativa": "A revelação especial distingue-se pelo conteúdo e pela forma da comunicação. Intensificar uma experiência moral não produz conhecimento da obra de Cristo."
+      },
+      {
+        "letra": "E",
+        "texto": "A criação manifesta verdadeiramente Deus, e a revelação especial comunica a salvação em Cristo. O diálogo pode começar na criação e apresentar o anúncio do Filho.",
+        "justificativa": "A resposta preserva a manifestação universal de Romanos e a especificidade do Filho e de sua obra em Hebreus."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "O testemunho geral é verdadeiro e torna a resposta humana responsável. O conteúdo da promessa salvadora e de seu cumprimento em Cristo vem da revelação especial.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q05",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 4,
+    "tipoItem": "resposta-unica",
+    "tema": "Progressividade da revelação e sua forma",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "alta",
+    "referenciais": [
+      "ts01-u4-progressividade-e-modos"
+    ],
+    "contexto": "Uma professora lê Jeremias 31:31–34 com Hebreus 8:6–13 e 10:11–18. Ela quer mostrar o que acontece com a promessa profética e com as ofertas repetidas quando a turma chega à obra de Cristo.",
+    "comando": "Qual explicação preserva o sentido da promessa e a maneira como Hebreus a usa?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A nova aliança torna a promessa de Jeremias dispensável. A fé cristã pode entender o perdão sem considerar a história em que a promessa foi dada.",
+        "justificativa": "Hebreus usa a própria promessa para explicar a mediação de Cristo. A história anterior ajuda a entender o cumprimento."
+      },
+      {
+        "letra": "B",
+        "texto": "Jeremias ensina a mesma prática litúrgica exigida depois de Cristo. O cumprimento confirma a necessidade de continuar oferecendo sacrifícios pelo pecado.",
+        "justificativa": "Hebreus 10 contrapõe a repetição das ofertas à oferta única de Cristo e extrai consequências para a prática."
+      },
+      {
+        "letra": "C",
+        "texto": "Jeremias comunica uma promessa de Deus. Hebreus a retoma para explicar a mediação de Cristo e o perdão, relacionando a oferta única ao fim da repetição de sacrifícios.",
+        "justificativa": "A explicação acompanha a promessa profética, a citação apostólica e o argumento de Hebreus sobre a oferta de Cristo."
+      },
+      {
+        "letra": "D",
+        "texto": "A nova aliança pressupõe um propósito divino diferente, e a citação de Jeremias funciona apenas porque as duas alianças usam imagens semelhantes.",
+        "justificativa": "O autor trata Jeremias como promessa cuja realização ilumina a nova aliança. A ligação decorre da citação e do argumento, além da semelhança verbal."
+      },
+      {
+        "letra": "E",
+        "texto": "Jeremias registra uma promessa cujo cumprimento depende da renovação dos sacrifícios, enquanto Hebreus adia a explicação do perdão para uma etapa posterior à obra de Cristo.",
+        "justificativa": "Em Hebreus, o perdão prometido está ligado à obra definitiva do Mediador e explica por que não se repete uma oferta pelo pecado."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "O texto profético anuncia e o texto apostólico interpreta o cumprimento. A unidade do propósito divino permite reconhecer mudança na administração da aliança e continuidade na confiança na promessa.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q06",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 5,
+    "tipoItem": "resposta-unica",
+    "tema": "Inspiração e trabalho do autor humano",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u5-inspiracao-das-escrituras"
+    ],
+    "contexto": "Uma equipe compara a pesquisa descrita em Lucas 1:1–4, a afirmação de 2 Timóteo 3:14–17 sobre a Escritura e a condução dos profetas pelo Espírito em 2 Pedro 1:19–21.",
+    "comando": "Qual interpretação leva em conta as três passagens?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O Espírito agiu por meio de autores reais, de modo que a pesquisa e a composição de Lucas são compatíveis com a origem divina e com a inspiração da forma escrita.",
+        "justificativa": "Lucas descreve seu trabalho, Paulo atribui origem divina à Escritura e Pedro afirma a ação do Espírito por meio de quem fala."
+      },
+      {
+        "letra": "B",
+        "texto": "Lucas descreve apenas uma preparação. O texto só se tornou inspirado numa etapa posterior de ditado que substituiu a composição do autor.",
+        "justificativa": "O prólogo atribui a Lucas a decisão de escrever e ordenar a narrativa. As passagens citadas não sustentam essa segunda etapa de ditado."
+      },
+      {
+        "letra": "C",
+        "texto": "A inspiração alcança as ideias transmitidas, enquanto a forma escrita fica necessariamente fora da ação do Espírito.",
+        "justificativa": "Paulo fala da Escritura dada por Deus. A atuação humana na expressão escrita é compatível com a ação do Espírito."
+      },
+      {
+        "letra": "D",
+        "texto": "As Escrituras se tornam inspiradas quando uma igreja reconhece nelas o resultado de boa pesquisa e aceita o ensino.",
+        "justificativa": "O reconhecimento responde à autoridade daquilo que Deus deu. A pesquisa histórica e a recepção eclesiástica não produzem a inspiração."
+      },
+      {
+        "letra": "E",
+        "texto": "A condução dos profetas é uma diferença de intensidade de uma capacidade comum, suficiente para explicar tudo o que Paulo afirma da Escritura.",
+        "justificativa": "Pedro atribui origem à ação do Espírito, e Paulo descreve a Escritura como procedente de Deus. A intensidade de uma capacidade humana não explica essa atribuição."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "A inspiração verbal e plenária considera toda a expressão escrita e reconhece que Deus a deu mediante autores com capacidades, propósitos e modos de composição próprios.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q07",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 6,
+    "tipoItem": "resposta-unica",
+    "tema": "Inerrância, iluminação e testemunho interno",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "alta",
+    "referenciais": [
+      "ts01-u6-inerrancia-e-iluminacao"
+    ],
+    "contexto": "Em uma leitura de Provérbios 26:4–5, uma pessoa chama os conselhos de contraditórios. Outra diz que sua impressão, obtida em oração, obriga a classe inteira a aceitar uma interpretação. O grupo considera Efésios 1:15–23 e Westminster I.4–6.",
+    "comando": "Qual encaminhamento distingue adequadamente o texto e a ação do Espírito na recepção?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Afirmar que a inerrância exige que ambos os versículos tenham a mesma aplicação em qualquer situação e pedir que cada leitor escolha um deles.",
+        "justificativa": "A veracidade deve ser examinada conforme aquilo que o texto afirma. As razões de cada provérbio orientam decisões em situações distintas."
+      },
+      {
+        "letra": "B",
+        "texto": "Resolver a diferença pela impressão mais intensa da classe, pois o testemunho interno certifica a leitura específica que mais comoveu os presentes.",
+        "justificativa": "O testemunho interno persuade da autoridade da Escritura. Uma impressão particular continua sujeita a exame textual."
+      },
+      {
+        "letra": "C",
+        "texto": "Tratar a iluminação como o ato pelo qual Deus inspirou o texto e procurar determinar qual dos dois conselhos foi redigido primeiro.",
+        "justificativa": "A iluminação diz respeito ao leitor. A questão imediata pode ser examinada pelas justificativas dadas em cada verso."
+      },
+      {
+        "letra": "D",
+        "texto": "Ler as razões dos dois conselhos, orar por compreensão e avaliar a interpretação à luz do contexto, distinguindo o testemunho da autoridade bíblica da certeza sobre uma aplicação.",
+        "justificativa": "A resposta integra o exame do que o texto afirma, o pedido de iluminação e o testemunho da autoridade, sem tornar a impressão uma regra para terceiros."
+      },
+      {
+        "letra": "E",
+        "texto": "Concluir que o texto se torna Palavra de Deus quando a classe alcança uma leitura unânime e consegue aplicá-la a um caso.",
+        "justificativa": "A autoridade vem de Deus, autor da Escritura. O acordo do grupo pode ser um fruto de estudo, e permanece sujeito a revisão."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A inerrância se refere ao que a Escritura afirma. Na recepção, a iluminação socorre o entendimento e o testemunho interno persuade da autoridade da própria Palavra.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q08",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 7,
+    "tipoItem": "resposta-unica",
+    "tema": "Suficiência, clareza, preservação e variantes",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u7-suficiencia-clareza-preservacao"
+    ],
+    "contexto": "Uma turma vê uma nota sobre Marcos 16:9–20. Alguns manuscritos antigos terminam em 16:8. A professora quer responder à pergunta textual e mostrar como se pode ensinar a ressurreição com recursos que os alunos conseguem consultar.",
+    "comando": "Qual encaminhamento reúne de modo consistente as três doutrinas estudadas?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Escolher a Bíblia que omite a nota para preservar a confiança e concentrar a explicação da ressurreição exclusivamente no trecho discutido.",
+        "justificativa": "A nota informa sobre a transmissão. Marcos 16:6 e 1 Coríntios 15 já oferecem base clara para o ensino sobre a ressurreição."
+      },
+      {
+        "letra": "B",
+        "texto": "Explicar o que a nota registra sobre os manuscritos, ler Marcos 16:1–8 e 1 Coríntios 15:1–8 e mostrar que o ensino necessário está acessível em passagens claras.",
+        "justificativa": "A prática reconhece a história da transmissão e recorre ao próprio testemunho bíblico para ensinar um conteúdo necessário à fé."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender todo ensino sobre a ressurreição até determinar com certeza como Marcos planejou concluir o livro.",
+        "justificativa": "A evidência sobre o final de Marcos tem alcance próprio. Outros textos proclamam a ressurreição diretamente."
+      },
+      {
+        "letra": "D",
+        "texto": "Tratar a clareza como a obrigação de todo trecho ser igualmente simples e entender que a ajuda de professores contradiz esse princípio.",
+        "justificativa": "A clareza admite textos mais difíceis e o uso de meios ordinários, inclusive tradução, comparação e ensino."
+      },
+      {
+        "letra": "E",
+        "texto": "Tomar a suficiência como promessa de que todas as edições trarão exatamente o mesmo texto e interpretar a nota como deficiência da Escritura.",
+        "justificativa": "Suficiência trata da Escritura como regra para a fé e a vida. A nota registra dados da transmissão, que podem ser examinados."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A transmissão pode ser estudada com rigor e transparência. Uma questão textual localizada não impede que o leitor compreenda e ensine, a partir de passagens claras, o conteúdo necessário à fé.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q09",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Pontos de partida de Anselmo e de Tomás de Aquino",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u8-existencia-de-deus-e-ateismo"
+    ],
+    "contexto": "Em uma roda de leitura, um grupo propõe examinar o que está implicado no conceito do ser supremo. Outro usa a segunda via de Tomás para perguntar pelo fundamento de uma ordem de causas dependentes.",
+    "comando": "Qual análise identifica o tipo de argumento e uma questão que cada grupo ainda precisa justificar?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os dois argumentos são teleológicos. Ambos precisam mostrar que uma ordem mensurável só pode resultar de planejamento.",
+        "justificativa": "A ordem de causas e o conceito de ser supremo são pontos de partida diferentes. O argumento teleológico parte de ordem ou orientação a fins."
+      },
+      {
+        "letra": "B",
+        "texto": "O primeiro é cosmológico e precisa defender um princípio causal. O segundo é ontológico e precisa defender a passagem do conceito à realidade.",
+        "justificativa": "A análise troca os pontos de partida das duas propostas."
+      },
+      {
+        "letra": "C",
+        "texto": "O primeiro é moral e precisa explicar a autoridade do dever. O segundo é teleológico e depende de uma analogia com artefatos.",
+        "justificativa": "Nenhum dos grupos parte da obrigação moral. A segunda via trata de causalidade eficiente, não de uma analogia entre artefato e cosmos."
+      },
+      {
+        "letra": "D",
+        "texto": "O primeiro é ontológico e precisa datar o começo do universo. O segundo é cosmológico e se completa quando demonstra que o conceito de Deus é inteligível.",
+        "justificativa": "A inteligibilidade do conceito não estabelece uma causa primeira. Datar o universo também não resolve a transição do conceito para a existência."
+      },
+      {
+        "letra": "E",
+        "texto": "O primeiro é ontológico e precisa defender a passagem do conceito à existência. O segundo é cosmológico e precisa justificar a dependência da ordem causal de um fundamento.",
+        "justificativa": "A análise identifica os pontos de partida e o ônus argumentativo de cada família."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Anselmo discute o que decorre do conceito do ser supremo. Na segunda via, Tomás raciocina sobre uma ordem de causas. A avaliação de cada proposta deve começar por sua premissa própria.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av1-q10",
+    "disciplina": "TS01",
+    "avaliacao": "av1",
+    "unidade": 8,
+    "tipoItem": "resposta-unica",
+    "tema": "Objeção lógica e evidencial do mal",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "alta",
+    "referenciais": [
+      "ts01-u8-existencia-de-deus-e-ateismo"
+    ],
+    "contexto": "Um interlocutor sustenta que o sofrimento que vemos torna menos provável a existência de um Deus bom e poderoso. Uma pessoa responde que basta mostrar a possibilidade lógica de Deus permitir algum mal por uma razão moralmente suficiente.",
+    "comando": "Qual avaliação da resposta representa melhor o argumento do interlocutor?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A resposta é suficiente porque tudo o que é logicamente possível é igualmente provável diante de qualquer evidência.",
+        "justificativa": "Possibilidade lógica é uma condição distinta da plausibilidade. Hipóteses possíveis podem receber apoio diferente dos mesmos dados."
+      },
+      {
+        "letra": "B",
+        "texto": "A resposta erra porque todo argumento relativo ao mal pretende refutar qualquer concepção de divindade.",
+        "justificativa": "O interlocutor trabalha com uma concepção específica. Uma objeção local pode ter alcance definido."
+      },
+      {
+        "letra": "C",
+        "texto": "A resposta ajuda a enfrentar uma alegação de incompatibilidade. A objeção apresentada ainda pede examinar o peso do sofrimento observado entre as hipóteses em disputa.",
+        "justificativa": "A avaliação distingue a tese de que as proposições são incompatíveis da tese de que a evidência torna uma delas menos plausível."
+      },
+      {
+        "letra": "D",
+        "texto": "A objeção é uma declaração de simples ausência de crença, por isso nenhum exame de premissas é necessário.",
+        "justificativa": "O interlocutor apresenta uma inferência sobre o peso de determinada evidência. Isso oferece uma proposição que pode ser discutida."
+      },
+      {
+        "letra": "E",
+        "texto": "Só se pode responder à objeção se for demonstrado por que Deus permitiu cada sofrimento mencionado.",
+        "justificativa": "Comparar o peso da evidência não exige identificar a razão específica de todo sofrimento. A conversa pastoral também não depende de tal explicação."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "Uma defesa de compatibilidade tem alcance lógico. O argumento evidencial exige comparar expectativas, pressupostos e demais evidências, ouvindo a pessoa com cuidado quando a questão nasce de uma perda.",
+    "atualizadoEm": "2026-12-13"
+  }
+]

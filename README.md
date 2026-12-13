@@ -44,7 +44,7 @@ adotado pelo Seminário Presbiteriano do Norte e demais seminários da IPB.
 | Unidades verificadas | **255 / 1.375** |
 | Disciplinas concluídas | **23 / 121** |
 | Módulos avaliativos estruturados | **242** |
-| Questões avaliativas publicadas | **276** |
+| Questões avaliativas publicadas | **286** |
 
 Os cinco departamentos, conforme o documento oficial:
 
