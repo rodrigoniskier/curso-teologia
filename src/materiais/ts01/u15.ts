@@ -106,7 +106,7 @@ export const material: MaterialUnidade = {
       idioma: "pt",
       tipo: "traducao",
       acesso: "livre",
-      nota: "Leia Deuteronômio 6:4, Mateus 28:19, João 1:1–3, 2 Coríntios 13:13 e Efésios 2:18. Confira no fim de 2 Coríntios a bênção trinitária, numerada 13:14 em algumas edições."
+      nota: "Leia Deuteronômio 6:4, Mateus 28:19, João 1:1–3, 2 Coríntios 13:14 e Efésios 2:18. A bênção trinitária no fim de 2 Coríntios é numerada 13:13 em algumas edições."
     },
     {
       id: "nicea-wikisource",
