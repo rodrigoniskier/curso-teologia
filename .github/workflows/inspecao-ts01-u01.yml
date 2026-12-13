@@ -68,7 +68,7 @@ jobs:
               await page.getByText('Aula da unidade', { exact: true }).waitFor();
               await page.getByText(/concluída e verificada/).waitFor();
               const sections = page.getByRole('heading', { level: 3, name: /^[1-4]\. / });
-              assert.equal(await sections.count(), 5);
+              assert.equal(await sections.count(), 4);
               const answers = page.getByText('Conferir resposta comentada', { exact: true });
               assert.equal(await answers.count(), 3);
               for (const answer of await answers.all()) {
