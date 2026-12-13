@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U22
+name: Inspeção em navegador — TS01 U23
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: dbe2ea3345cba96d6d5d8fa2a24de959aa7c3adf
+          ref: 920f089a381fc00f8427807c7122b57aa17ba1de
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "dbe2ea3345cba96d6d5d8fa2a24de959aa7c3adf"
+          test "$(git rev-parse HEAD)" = "920f089a381fc00f8427807c7122b57aa17ba1de"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,9 +35,9 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/22';
+          const unitPath = '/disciplina/TS01/unidade/23';
           const subjectPath = '/disciplina/TS01';
-          const sources = ["https://ebible.org/porbr2018/","https://www.newadvent.org/fathers/2802.htm","https://www.newadvent.org/summa/1046.htm","https://www.ccel.org/ccel/calvin/institutes.all.html","https://ipib.org.br/confissao-de-fe-de-westminster/"];
+          const sources = ["https://ebible.org/porbr2018/","https://www.monergismo.com/textos/catecismos/catecismomaior_westminster.htm","https://www.ccel.org/ccel/calvin/institutes.all.html","https://www.ccel.org/ccel/hodge/theology1.toc.html"];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -64,7 +64,7 @@ jobs:
               assert.equal(response.status(), 200);
               await page.getByText('Aula da unidade', { exact: true }).waitFor();
               await page.getByText(/concluída e verificada/).waitFor();
-              await page.getByText("A doutrina da Criação na história e prova bíblica da doutrina da Criação", { exact: true }).first().waitFor();
+              await page.getByText("A existência dos anjos, a natureza dos anjos e serviço dos anjos", { exact: true }).first().waitFor();
               const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
               assert.equal(await sections.count(), 5);
               const answers = page.getByText('Conferir resposta comentada', { exact: true });
@@ -80,13 +80,13 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
-              await page.getByRole('heading', { level: 1, name: 'A criação em geral', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A criação do mundo espiritual', exact: true }).waitFor();
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A criação em geral', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A criação do mundo espiritual', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -112,6 +112,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u22
+          name: inspecao-ts01-u23
           path: inspecao-ts01
           retention-days: 14
