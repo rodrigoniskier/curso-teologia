@@ -112,6 +112,15 @@ export const bibliotecaExtra: ObraLivre[] = [
     id: 'atanasio-encarnacao-criacao', autor: 'Atanásio de Alexandria', ano: 'séc. IV', titulo: 'On the Incarnation of the Word', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/2802.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia as seções 1–3. Observe como Atanásio apresenta a criação do nada pelo Verbo e relaciona criação e redenção.', base: 'domínio público',
   },
   {
+    id: 'pca-relatorio-criacao-2000', autor: 'Presbyterian Church in America', ano: '2000', titulo: 'Report of the Creation Study Committee', publicacao: 'PCA Historical Center', url: 'https://pcahistory.org/pca/digest/studies/creation/report.pdf', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Seção V, com as leituras dos dias corridos, dia-era, estrutura literária e dias analógicos. O relatório é um documento histórico da PCA.', base: 'edição autorizada',
+  },
+  {
+    id: 'nasa-universo-idades', autor: 'NASA', ano: 's.d.', titulo: 'What is the Universe?', publicacao: 'NASA Science', url: 'https://science.nasa.gov/exoplanets/what-is-the-universe/', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Na seção sobre a idade do universo, confira as estimativas para a Terra e o universo e a descrição dos métodos usados.', base: 'domínio público',
+  },
+  {
+    id: 'nas-evidencias-evolucao-2008', autor: 'National Academy of Sciences e Institute of Medicine', ano: '2008', titulo: 'Science, Evolution, and Creationism — The Evidence for Biological Evolution', publicacao: 'National Academies Press', url: 'https://www.nationalacademies.org/read/11876/chapter/3', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Capítulo 2, pp. 17–36. Consulte o tratamento do registro fóssil e das comparações moleculares como linhas de evidência.', base: 'edição autorizada',
+  },
+  {
     id: 'tomas-suma-inicio-do-mundo', autor: 'Tomás de Aquino', ano: 'séc. XIII', titulo: 'Suma Teológica, I, questão 46: O começo da duração das criaturas', publicacao: 'New Advent', url: 'https://www.newadvent.org/summa/1046.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia o artigo 2, especialmente a resposta sobre a diferença entre demonstração filosófica e conhecimento do começo do mundo pela revelação.', base: 'edição autorizada',
   },
   {
