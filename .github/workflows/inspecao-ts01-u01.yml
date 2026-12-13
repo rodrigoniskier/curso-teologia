@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U09
+name: Inspeção em navegador — TS01 U10
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 5dfcd1dfd94f2145043a7d3096c8530921be310e
+          ref: 844862a42b5a1216146482e5d34cb2e65f4c6530
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "5dfcd1dfd94f2145043a7d3096c8530921be310e"
+          test "$(git rev-parse HEAD)" = "844862a42b5a1216146482e5d34cb2e65f4c6530"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,13 +35,12 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/9';
+          const unitPath = '/disciplina/TS01/unidade/10';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
-            'https://www.ccel.org/ccel/calvin/institutes.all.html',
-            'https://www.ccel.org/ccel/hodge/theology1.toc.html',
-            'https://ipib.org.br/confissao-de-fe-de-westminster/' ];
+            'https://ipib.org.br/confissao-de-fe-de-westminster/',
+            'https://www.ccel.org/ccel/hodge/theology1.toc.html' ];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -88,7 +87,7 @@ jobs:
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A cognoscibilidade de Deus', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'O ser e os nomes de Deus: a natureza de Deus: a doutrina de Deus na Teologia Sistemática e a imanência e a transcendência de Deus', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -114,6 +113,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u09
+          name: inspecao-ts01-u10
           path: inspecao-ts01
           retention-days: 14
