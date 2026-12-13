@@ -33,7 +33,7 @@ export const material: MaterialUnidade = {
       paragrafos: [
         "Em Gênesis 1:1, Elohim identifica Deus como Criador. A forma hebraica tem aparência plural, mas o verbo da frase está no singular. A passagem apresenta um Criador que age. O sentido de Elohim depende do uso na frase e no livro, e sua forma por si só é insuficiente como prova de uma doutrina sobre a Trindade.",
         "Em Êxodo 3:13–15, Moisés pergunta como deve identificar quem o envia. No versículo 14, Deus responde com uma expressão em primeira pessoa, traduzida na Bíblia Livre como “Eu sou o que sou”. No versículo 15 aparece YHWH, o nome identificado com o Deus de Abraão, Isaque e Jacó. A Bíblia Livre representa esse nome com SENHOR em maiúsculas. A narrativa aproxima a explicação do nome da promessa de presença no versículo 12 e da ação libertadora anunciada nos versículos 7–10. Leia essa sequência antes de fazer uma dedução a partir de uma possível etimologia.",
-        "Adonai é um título de senhorio. Em Salmo 8:1, o texto hebraico justapõe YHWH e um título relacionado a esse vocabulário de senhorio, traduzido na Bíblia Livre como Senhor nosso. Em português, a grafia SENHOR e Senhor pode ajudar a distinguir o nome e o título. Confira a convenção da tradução, pois a diferença tipográfica é uma decisão editorial."
+        "Adonai é um título de senhorio. Em Salmo 8:1, o texto hebraico justapõe YHWH e um título relacionado a esse vocabulário de senhorio, traduzido na Bíblia Livre como nosso Senhor. Nesse salmo, a tradução imprime DEUS para o nome e nosso Senhor para o título. Outras edições usam SENHOR para o nome. Confira a convenção editorial antes de identificar os termos pelo uso de maiúsculas."
       ]
     },
     {
