@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U03
+name: Inspeção em navegador — TS01 U04
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 0352a9df5acc958977c5e537209c62c47d0071ba
+          ref: b622f62988f0185e7bab0a85624f6250785a1c9e
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "0352a9df5acc958977c5e537209c62c47d0071ba"
+          test "$(git rev-parse HEAD)" = "b622f62988f0185e7bab0a85624f6250785a1c9e"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,8 +35,8 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/3';
-          const articlePath = '/disciplina/TS01/ts01-revelacao';
+          const unitPath = '/disciplina/TS01/unidade/4';
+          const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
             'https://ipib.org.br/confissao-de-fe-de-westminster/',
@@ -82,18 +82,15 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
-              await page.locator('a[href="' + articlePath + '"]').click();
-              await page.getByRole('heading', { name: 'A Revelação Geral e a Revelação Especial', exact: true }).waitFor();
-              await checkLayout(page);
-              for (const id of ['ts01-prolegomenos', 'ts01-inspiracao']) {
-                assert.ok(await page.locator('a[href="/disciplina/TS01/' + id + '"]').count() > 0);
-              }
-              await page.locator('a[href="/disciplina/TS01/ts01-prolegomenos"]').first().click();
-              await page.getByRole('heading', { name: 'O que é Teologia Sistemática', exact: true }).waitFor();
-              assert.ok(await page.locator('a[href="' + articlePath + '"]').count() > 0, 'Relação de volta não encontrada');
+              await page.locator('article a[href="' + subjectPath + '"]').click();
+              await page.waitForURL(origin + subjectPath);
+              const unitLink = page.locator('a[href="' + unitPath + '"]');
+              await unitLink.waitFor();
+              await unitLink.click();
+              await page.getByRole('heading', { level: 1, name: 'A doutrina da Revelação parte 2', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
-              console.log(name + ': aula, três respostas, fontes, navegação, reciprocidade e layout conferidos em ' + viewport.width + '×' + viewport.height);
+              console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
             } finally {
               await page.close();
             }
@@ -116,6 +113,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u03
+          name: inspecao-ts01-u04
           path: inspecao-ts01
           retention-days: 14
