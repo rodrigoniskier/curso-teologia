@@ -107,7 +107,7 @@ export const bibliotecaFinal: ObraLivre[] = [
     url: 'https://plato.stanford.edu/entries/atheism-agnosticism/',
     idioma: 'en',
     acesso: 'livre',
-    disciplinas: ['TS55', 'TS51', 'CG65'],
+    disciplinas: ['TS55', 'TS51', 'CG65', 'TS01'],
     nota: 'Distingue usos psicológicos, metafísicos e epistemológicos de ateísmo e agnosticismo. Evita que a apologética responda a uma definição diferente daquela que o interlocutor realmente sustenta.',
     base: 'edição autorizada',
   },

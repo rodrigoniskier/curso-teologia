@@ -440,7 +440,7 @@ export const bibliotecaFilosofia: ObraLivre[] = [
     url: 'https://sourcebooks.web.fordham.edu/basis/anselm-proslogium.asp',
     idioma: 'en',
     acesso: 'livre',
-    disciplinas: ['CG09'],
+    disciplinas: ['CG09', 'TS01'],
     nota: 'Tradução histórica de Sidney Norton Deane. Leia o prefácio e os capítulos 1–4.',
     base: 'edição autorizada',
   },
