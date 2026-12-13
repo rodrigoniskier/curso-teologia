@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: c78ed1a704b9a0bb367b40b218ee9b2a4d79e1a1
+          ref: 949a6a69b0b935adf359fff10e5b77a2bfe5ed07
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "c78ed1a704b9a0bb367b40b218ee9b2a4d79e1a1"
+          test "$(git rev-parse HEAD)" = "949a6a69b0b935adf359fff10e5b77a2bfe5ed07"
           npm ci
           npm run build
       - name: Inspecionar a avaliação em Chromium
