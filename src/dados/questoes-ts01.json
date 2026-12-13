@@ -448,5 +448,455 @@
     "gabarito": "C",
     "justificativa": "Uma defesa de compatibilidade tem alcance lógico. O argumento evidencial exige comparar expectativas, pressupostos e demais evidências, ouvindo a pessoa com cuidado quando a questão nasce de uma perda.",
     "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q01",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Revelação geral, providência e autoconhecimento",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "ts01-u9-cognoscibilidade-de-deus"
+    ],
+    "contexto": "Uma cooperativa agradece pela colheita. Na mesma reunião, quem perdeu a plantação teme ter sido punido por Deus. O dirigente lê Atos 14:15–17, onde Paulo e Barnabé apontam a chuva, os alimentos e as colheitas como testemunho do Deus vivo.",
+    "comando": "Qual orientação faz justiça à passagem e ao que cada família pode concluir?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A diferença de resultados permite discernir quem recebeu aprovação divina naquela estação.",
+        "justificativa": "A passagem chama atenção para os benefícios do Criador. Ela não estabelece uma correspondência entre rendimento e aprovação divina."
+      },
+      {
+        "letra": "B",
+        "texto": "A explicação pela chuva e pelo trabalho deixa o episódio sem lugar numa conversa sobre providência.",
+        "justificativa": "Uma explicação por causas naturais e ações humanas é compatível com o governo de Deus."
+      },
+      {
+        "letra": "C",
+        "texto": "A gratidão só tem fundamento se a cooperativa identificar uma intervenção extraordinária.",
+        "justificativa": "Paulo e Barnabé apontam justamente para bens ordinários como testemunho de Deus."
+      },
+      {
+        "letra": "D",
+        "texto": "A colheita oferece ocasião para reconhecer a bondade de Deus. A perda pede amparo, e sua causa particular no propósito divino exigiria outro fundamento.",
+        "justificativa": "A resposta preserva o testemunho dos dons, reconhece a dependência humana e limita a inferência sobre o propósito de uma perda."
+      },
+      {
+        "letra": "E",
+        "texto": "O testemunho da criação permite conhecer o caminho da reconciliação em Cristo por observação dos acontecimentos.",
+        "justificativa": "O conhecimento salvador em Cristo depende da revelação que o anuncia. Os bens da criação testemunham a bondade do Criador."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "A exposição de Atos 14 sustenta a gratidão a Deus por bens comuns. Reconhecer a própria dependência ajuda a receber esses bens com humildade e a responder à perda alheia com cuidado.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q02",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 9,
+    "tipoItem": "resposta-unica",
+    "tema": "Senso da divindade e consciência",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u9-cognoscibilidade-de-deus"
+    ],
+    "contexto": "Num grupo de estudos, uma pessoa relata que se percebe responsável diante de alguém maior quando considera a ordem do mundo. Outra descreve pensamentos que a acusam depois que ela quebra uma promessa. O grupo compara Romanos 1:18–23 e 2:14–16.",
+    "comando": "Qual leitura distingue melhor os dois relatos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O primeiro relato pode ilustrar o senso da divindade. O segundo exemplifica a consciência moral, cujos juízos podem precisar de correção.",
+        "justificativa": "O primeiro se refere ao reconhecimento de Deus. O segundo trata do juízo sobre a própria conduta."
+      },
+      {
+        "letra": "B",
+        "texto": "O primeiro relato descreve uma consciência moral. O segundo, por expressar culpa, comprova que a pessoa conhece a reconciliação em Cristo.",
+        "justificativa": "A consciência pode acusar de uma falta sem anunciar o evangelho ou dar certeza de reconciliação."
+      },
+      {
+        "letra": "C",
+        "texto": "Os dois relatos exemplificam a consciência moral, pois ambos precisam ser interpretados por quem os experimenta.",
+        "justificativa": "A necessidade de interpretação é comum, mas os dois relatos têm objetos diferentes."
+      },
+      {
+        "letra": "D",
+        "texto": "A possibilidade de distorção em Romanos 1 impede que se reconheça qualquer testemunho verdadeiro por meio da criação.",
+        "justificativa": "Paulo descreve a supressão de uma verdade que Deus manifesta. A reação humana e a realidade do testemunho precisam ser distinguidas."
+      },
+      {
+        "letra": "E",
+        "texto": "O primeiro relato comprova que toda pessoa formula conscientemente as mesmas crenças. O segundo mostra que a consciência sempre julga com exatidão.",
+        "justificativa": "Romanos permite considerar a supressão da verdade e a necessidade de examinar juízos morais."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "O senso da divindade diz respeito ao reconhecimento do Criador. A consciência aprova ou acusa diante de condutas. A finitude e o pecado ajudam a explicar os limites e as distorções no modo de receber ambos.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q03",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Imanência e transcendência",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u10-ser-e-nomes-de-deus"
+    ],
+    "contexto": "Ao preparar uma visita, dois líderes leem Isaías 57:15. Um entende que a santidade de Deus o mantém sempre distante. O outro conclui que a presença divina se confunde com a força das emoções de quem sofre.",
+    "comando": "Qual formulação segue a relação entre santidade e presença no versículo?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deus habita com quem sofre na medida em que reduz sua santidade para se tornar acessível.",
+        "justificativa": "O versículo mantém a santidade daquele que se aproxima para vivificar os abatidos."
+      },
+      {
+        "letra": "B",
+        "texto": "A transcendência significa que Deus age somente por intermediários ausentes do sofrimento.",
+        "justificativa": "O texto atribui ao próprio Deus o ato de habitar com os contritos e vivificá-los."
+      },
+      {
+        "letra": "C",
+        "texto": "O encontro com Deus pode ser identificado pela intensidade da emoção que a pessoa sente.",
+        "justificativa": "O versículo apresenta uma ação graciosa de Deus e não estabelece a intensidade emocional como seu critério."
+      },
+      {
+        "letra": "D",
+        "texto": "A presença divina faz do espírito abatido uma parte do ser de Deus.",
+        "justificativa": "A promessa descreve comunhão e cuidado. Deus e a pessoa a quem ele vivifica permanecem distintos."
+      },
+      {
+        "letra": "E",
+        "texto": "O mesmo Deus elevado e santo se aproxima dos contritos para vivificá-los, preservando a distinção entre Criador e criatura.",
+        "justificativa": "A leitura acompanha as duas afirmações do versículo e o propósito da presença divina."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "Isaías atribui majestade e proximidade ao mesmo Senhor. O aconselhamento pode comunicar sua presença graciosa sem medir a fé pela intensidade das emoções.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q04",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 10,
+    "tipoItem": "resposta-unica",
+    "tema": "Nomes e títulos de Deus no Antigo e no Novo Testamento",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "ts01-u10-ser-e-nomes-de-deus"
+    ],
+    "contexto": "Uma turma compara Isaías 45:22–23 com Filipenses 2:9–11. Um participante entende a palavra Senhor como tratamento respeitoso. Outro vê na dobra dos joelhos a retomada de uma afirmação do Deus de Israel.",
+    "comando": "Que argumento sustenta a leitura do título Senhor em Filipenses?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O termo grego kýrios designa, por seu significado lexical, apenas o Deus de Israel.",
+        "justificativa": "O termo também pode expressar tratamento respeitoso ou autoridade humana. Seu peso precisa ser examinado na passagem."
+      },
+      {
+        "letra": "B",
+        "texto": "A leitura depende de verificar se uma edição em português imprime Senhor em letras maiúsculas.",
+        "justificativa": "A convenção gráfica varia. A relação entre os textos fornece evidência mais forte para a interpretação."
+      },
+      {
+        "letra": "C",
+        "texto": "A referência universal à dobra dos joelhos aproxima a confissão de Jesus da linguagem do senhorio divino em Isaías. A cena glorifica o Pai.",
+        "justificativa": "A interpretação se apoia na retomada da linguagem de Isaías e no contexto em que Jesus é confessado Senhor."
+      },
+      {
+        "letra": "D",
+        "texto": "Filipenses usa linguagem de Isaías para ensinar que Jesus substituiu o Pai como único Senhor digno de glória.",
+        "justificativa": "O texto diz que a confissão de Jesus como Senhor se dá para a glória de Deus Pai."
+      },
+      {
+        "letra": "E",
+        "texto": "Como ambas as passagens falam de submissão, o título pode ser explicado por completo como exercício de autoridade política.",
+        "justificativa": "A linguagem comum ajuda a perceber a alusão, mas seu alcance inclui o senhorio divino e a glória que o texto atribui ao Pai."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A interpretação cristológica surge da leitura conjunta das passagens. Em Êxodo 3, também estudado na unidade, a narrativa da promessa e da libertação ajuda a interpretar o nome revelado.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q05",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 11,
+    "tipoItem": "resposta-unica",
+    "tema": "Aseidade, imutabilidade e oração",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u11-aseidade-e-imutabilidade"
+    ],
+    "contexto": "Uma equipe sugere multiplicar as orações para que Deus receba de seus membros algo de que precisa. Outra pessoa conclui que um Deus imutável jamais pode agir em resposta à oração. O grupo lê Atos 17:24–25 e Jonas 3–4.",
+    "comando": "Qual resposta pastoral usa as duas passagens de modo coerente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deus recebe da igreja o que lhe falta, e essa troca permite que responda sem alterar seu caráter.",
+        "justificativa": "Atos afirma que o Criador dá vida e não depende do serviço de mãos humanas."
+      },
+      {
+        "letra": "B",
+        "texto": "Deus sustenta a vida por si mesmo. A oração é expressão de dependência, e Deus pode agir na história em consonância com seu caráter constante.",
+        "justificativa": "A resposta preserva a autossuficiência divina e permite explicar o trato real de Deus com pessoas que se voltam para ele."
+      },
+      {
+        "letra": "C",
+        "texto": "A imutabilidade exige que todo anúncio de juízo se cumpra do mesmo modo, inclusive depois do arrependimento.",
+        "justificativa": "Jonas narra que a cidade muda de conduta e é poupada. O próprio profeta relaciona o desfecho à misericórdia de Deus."
+      },
+      {
+        "letra": "D",
+        "texto": "A mudança no trato com Nínive significa que Deus adquiriu misericórdia depois de observar a resposta da cidade.",
+        "justificativa": "Em Jonas 4, o profeta reconhece que Deus já era misericordioso. A mudança na história é coerente com esse caráter."
+      },
+      {
+        "letra": "E",
+        "texto": "A oração pode mudar o estado interior da pessoa, enquanto a imutabilidade exclui que Deus produza efeitos por meio dela.",
+        "justificativa": "A constância do ser e do caráter divinos é compatível com ações de Deus que produzem efeitos novos na criação."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "Deus possui vida em si mesmo, e seu caráter é constante. Os ninivitas mudam de conduta e Deus os poupa, em conformidade com a misericórdia que Jonas já conhecia.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q06",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 12,
+    "tipoItem": "resposta-unica",
+    "tema": "Infinidade, unidade e culto",
+    "taxonomiaBloom": "aplicar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u12-infinidade-e-unidade"
+    ],
+    "contexto": "Uma família se muda e teme que o Senhor a ouça apenas no edifício onde foi batizada. Na visita, uma pessoa lê 1 Reis 8:27–30 e Deuteronômio 6:4–9.",
+    "comando": "Que orientação decorre da leitura conjunta das passagens?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deus pode ouvir de qualquer lugar porque cada parte da criação contém uma parte dele.",
+        "justificativa": "A infinidade divina diz respeito ao ser de Deus e à plenitude de suas perfeições. Ela não faz de Deus um ser repartido pela criação."
+      },
+      {
+        "letra": "B",
+        "texto": "Salomão associa o lugar de culto ao nome do Senhor. Essa associação limita a oração eficaz ao edifício dedicado.",
+        "justificativa": "Salomão dedica a casa e pede que Deus ouça, mesmo afirmando que os céus são incapazes de contê-lo."
+      },
+      {
+        "letra": "C",
+        "texto": "Confessar o único Senhor torna secundário ensinar a fé em casa, pois a lealdade é vivida apenas no culto reunido.",
+        "justificativa": "Deuteronômio liga a confissão ao ensino em casa e no caminho e ao amor em toda a vida."
+      },
+      {
+        "letra": "D",
+        "texto": "O Senhor ouve sem estar contido no edifício. A família pode orar em casa e cultivar a lealdade ao único Deus também na vida da congregação.",
+        "justificativa": "A resposta distingue a função do lugar de culto da grandeza divina e aplica a unidade de Deus à lealdade cotidiana."
+      },
+      {
+        "letra": "E",
+        "texto": "A infinidade de Deus torna dispensável o culto reunido sempre que a oração individual for possível.",
+        "justificativa": "O alcance da presença de Deus não elimina o lugar do culto público. Salomão ora justamente na dedicação da casa."
+      }
+    ],
+    "gabarito": "D",
+    "justificativa": "Salomão celebra a casa dedicada ao nome do Senhor e confessa que nem os céus o contêm. Deuteronômio une a confissão do único Senhor ao ensino e à obediência no cotidiano.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q07",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 13,
+    "tipoItem": "resposta-unica",
+    "tema": "Sabedoria, justiça, misericórdia e fidelidade",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "ts01-u13-atributos-intelectuais-e-morais"
+    ],
+    "contexto": "Um líder confessa que omitiu despesas da igreja. Uma pessoa sugere tratar o caso como questão encerrada porque houve confissão. Outra insiste que a justiça de Deus torna o perdão impossível. A equipe lê 1 João 1:5–2:2.",
+    "comando": "Qual encaminhamento aplica melhor os atributos estudados à situação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A fidelidade e a justiça de Deus sustentam o perdão em Cristo. A igreja pode acolher a confissão, corrigir os registros e tratar da restituição.",
+        "justificativa": "A formulação preserva a promessa de perdão e liga o chamado a andar na luz à responsabilidade por um dano concreto."
+      },
+      {
+        "letra": "B",
+        "texto": "A misericórdia autoriza dispensar a revisão dos registros, pois qualquer reparação colocaria em dúvida o perdão.",
+        "justificativa": "A reparação responde ao dano causado. Ela pode acompanhar a confissão sem funcionar como preço do perdão."
+      },
+      {
+        "letra": "C",
+        "texto": "A santidade divina impede acolher a pessoa até que ela tenha reparado integralmente o prejuízo.",
+        "justificativa": "João aponta para Cristo como advogado do pecador. A restauração comunitária pode envolver responsabilidades distintas."
+      },
+      {
+        "letra": "D",
+        "texto": "A onisciência de Deus dispensa quem foi encarregado de esclarecer as despesas de ouvir as pessoas envolvidas.",
+        "justificativa": "O conhecimento pleno é divino. A equipe continua responsável por esclarecer fatos que desconhece."
+      },
+      {
+        "letra": "E",
+        "texto": "A sabedoria divina permite afirmar que a fraude ocorreu para ensinar exatamente uma lição à igreja.",
+        "justificativa": "Paulo louva caminhos que ultrapassam a investigação humana. A igreja pode agir com sabedoria sem anunciar um propósito secreto."
+      }
+    ],
+    "gabarito": "A",
+    "justificativa": "João apresenta Jesus Cristo como advogado e propiciação. A comunidade acolhe quem confessa, esclarece o dano e protege quem foi lesado. Essa resposta mantém no mesmo quadro misericórdia, verdade e justiça.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q08",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 14,
+    "tipoItem": "resposta-unica",
+    "tema": "Soberania, providência e causas secundárias",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u14-atributos-de-soberania"
+    ],
+    "contexto": "Em Atos 27, Paulo anuncia que as pessoas a bordo sobreviverão e depois adverte os soldados sobre a fuga dos marinheiros. Os soldados cortam os cabos do bote. Um leitor pergunta se essa decisão foi indispensável para entender o relato.",
+    "comando": "Qual leitura explica a relação entre a promessa e a ação na narrativa?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A advertência cancela a promessa anterior e indica que Paulo corrigiu uma previsão infundada.",
+        "justificativa": "Lucas registra a promessa, a advertência e o cumprimento dentro da mesma sequência."
+      },
+      {
+        "letra": "B",
+        "texto": "A certeza da promessa torna a ação dos soldados irrelevante para a sobrevivência narrada.",
+        "justificativa": "O relato atribui consequências reais à decisão sobre o bote e a outras ações realizadas no navio."
+      },
+      {
+        "letra": "C",
+        "texto": "A advertência leva a uma ação que participa do caminho da preservação anunciada. A promessa e os meios pertencem à mesma história.",
+        "justificativa": "Essa leitura preserva a iniciativa divina e o efeito real das decisões humanas."
+      },
+      {
+        "letra": "D",
+        "texto": "A decisão dos soldados transforma a sobrevivência num acontecimento fora da providência divina.",
+        "justificativa": "A descrição de meios humanos é compatível com a providência conforme Westminster V.1–3."
+      },
+      {
+        "letra": "E",
+        "texto": "A promessa de sobrevivência elimina a necessidade de distinguir o desígnio divino das escolhas que os agentes fizeram.",
+        "justificativa": "A distinção ajuda a dizer como Deus governa e como as pessoas agem com responsabilidade dentro da história."
+      }
+    ],
+    "gabarito": "C",
+    "justificativa": "A providência abrange meios e resultados. A promessa encoraja Paulo a agir e a orientar ações que Lucas apresenta como parte da preservação das vidas.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q09",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "Niceia e a distinção entre geração e criação",
+    "taxonomiaBloom": "analisar",
+    "nivelDificuldade": "media",
+    "referenciais": [
+      "ts01-u15-historia-da-doutrina-da-trindade"
+    ],
+    "contexto": "Uma apostila afirma que o credo de Niceia, em 325, chamou o Filho de semelhante ao Pai e deixou em aberto a hipótese de ele ter começado a existir. Uma turma consulta o símbolo e as fórmulas rejeitadas ao final.",
+    "comando": "Qual correção corresponde ao texto de 325?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O credo tratou apenas do Espírito Santo. A relação entre o Pai e o Filho foi reservada a Constantinopla.",
+        "justificativa": "O texto de 325 afirma que o Filho é da mesma substância do Pai e dedica grande parte de sua formulação a essa relação."
+      },
+      {
+        "letra": "B",
+        "texto": "O credo aceitou a expressão essência semelhante como forma equivalente de confessar a plena divindade do Filho.",
+        "justificativa": "A expressão pertence a debates posteriores e não equivale à identidade de essência confessada em 325."
+      },
+      {
+        "letra": "C",
+        "texto": "O credo atribuiu ao Filho um começo anterior ao mundo. Sua diferença das criaturas seria apenas de precedência.",
+        "justificativa": "O texto distingue geração e criação e rejeita expressamente que tenha havido um tempo em que o Filho não existia."
+      },
+      {
+        "letra": "D",
+        "texto": "O credo afirmou que o Filho é da mesma substância do Pai e encerrou de imediato todas as disputas sobre os termos.",
+        "justificativa": "A primeira afirmação corresponde ao texto, mas a recepção de Niceia conheceu novas controvérsias durante o século IV."
+      },
+      {
+        "letra": "E",
+        "texto": "O credo afirmou que o Filho é da mesma substância do Pai, distinguiu sua geração da criação e rejeitou que tivesse começado a existir.",
+        "justificativa": "A alternativa reúne a formulação afirmativa e uma das posições que o próprio documento recusa."
+      }
+    ],
+    "gabarito": "E",
+    "justificativa": "A fórmula nicena delimita o sentido em que o Filho é confessado como Deus. O Verbo, por meio de quem tudo veio a existir em João 1, não fica entre as coisas criadas.",
+    "atualizadoEm": "2026-12-13"
+  },
+  {
+    "id": "ts01-av2-q10",
+    "disciplina": "TS01",
+    "avaliacao": "av2",
+    "unidade": 15,
+    "tipoItem": "resposta-unica",
+    "tema": "Constantinopla, recepção ocidental e Westminster",
+    "taxonomiaBloom": "avaliar",
+    "nivelDificuldade": "dificil",
+    "referenciais": [
+      "ts01-u15-historia-da-doutrina-da-trindade"
+    ],
+    "contexto": "Uma turma compara o símbolo de 325, a forma ampliada associada a Constantinopla em 381 e Westminster II.3. A exposição precisa explicar a confissão do Espírito e identificar a origem histórica do filioque.",
+    "comando": "Qual síntese preserva a sequência dos documentos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A fórmula de 325 já descrevia a processão do Espírito do Pai e do Filho. Constantinopla apenas traduziu essa cláusula para o grego.",
+        "justificativa": "Niceia menciona o Espírito de forma breve. A cláusula e do Filho pertence à recepção latina posterior."
+      },
+      {
+        "letra": "B",
+        "texto": "A forma ampliada reconhece o Espírito como Senhor e doador da vida e confessa sua processão do Pai. A recepção ocidental inclui e do Filho, como faz Westminster.",
+        "justificativa": "A resposta distingue o texto do credo recebido em grego da formulação ocidental e identifica a recepção reformada."
+      },
+      {
+        "letra": "C",
+        "texto": "O símbolo de 325 omitia o Espírito. Westminster introduziu sua participação na adoração cristã ao acrescentar o filioque.",
+        "justificativa": "Niceia já professa fé no Espírito. A forma ampliada do credo explicita que ele é adorado e glorificado com o Pai e o Filho."
+      },
+      {
+        "letra": "D",
+        "texto": "Constantinopla formulou o filioque para afirmar a mesma substância do Filho. Westminster conservou somente essa formulação.",
+        "justificativa": "A mesma substância do Filho pertence à formulação nicena de 325. Filioque diz respeito à processão do Espírito no Ocidente."
+      },
+      {
+        "letra": "E",
+        "texto": "Westminster recebeu a formulação trinitária porque atribui autoridade final às decisões conciliares sobre a interpretação bíblica.",
+        "justificativa": "Westminster I.10 sujeita as decisões conciliares ao exame pela Escritura."
+      }
+    ],
+    "gabarito": "B",
+    "justificativa": "A comparação dos documentos permite ensinar o que é comum à confissão trinitária e localizar a divergência posterior sobre a processão. Na recepção reformada, a Escritura é o critério final da doutrina.",
+    "atualizadoEm": "2026-12-13"
   }
 ]
