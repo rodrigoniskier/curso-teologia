@@ -187,7 +187,7 @@
     "tipoItem": "resposta-unica",
     "tema": "Progressividade da revelação e sua forma",
     "taxonomiaBloom": "analisar",
-    "nivelDificuldade": "alta",
+    "nivelDificuldade": "dificil",
     "referenciais": [
       "ts01-u4-progressividade-e-modos"
     ],
@@ -277,7 +277,7 @@
     "tipoItem": "resposta-unica",
     "tema": "Inerrância, iluminação e testemunho interno",
     "taxonomiaBloom": "avaliar",
-    "nivelDificuldade": "alta",
+    "nivelDificuldade": "dificil",
     "referenciais": [
       "ts01-u6-inerrancia-e-iluminacao"
     ],
@@ -412,7 +412,7 @@
     "tipoItem": "resposta-unica",
     "tema": "Objeção lógica e evidencial do mal",
     "taxonomiaBloom": "avaliar",
-    "nivelDificuldade": "alta",
+    "nivelDificuldade": "dificil",
     "referenciais": [
       "ts01-u8-existencia-de-deus-e-ateismo"
     ],
