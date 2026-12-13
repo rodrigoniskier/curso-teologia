@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U14
+name: Inspeção em navegador — TS01 U15
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 3617515acb54fe0efe7f24b2abe28f1a048c5c06
+          ref: 7c0ae0ec7d0b13e79b9b46ddd15b376a19867248
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "3617515acb54fe0efe7f24b2abe28f1a048c5c06"
+          test "$(git rev-parse HEAD)" = "7c0ae0ec7d0b13e79b9b46ddd15b376a19867248"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,12 +35,9 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/14';
+          const unitPath = '/disciplina/TS01/unidade/15';
           const subjectPath = '/disciplina/TS01';
-          const sources = [
-            'https://ebible.org/porbr2018/',
-            'https://ipib.org.br/confissao-de-fe-de-westminster/',
-            'https://www.ccel.org/ccel/hodge/theology1.toc.html' ];
+          const sources = ["https://ebible.org/porbr2018/","https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XIV/The_First_Ecumenical_Council/The_Nicene_Creed","https://ccel.org/ccel/schaff/creeds2/creeds2.toc.html","https://www.ccel.org/ccel/hodge/theology1.toc.html","https://ipib.org.br/confissao-de-fe-de-westminster/"];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -82,13 +79,20 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
-              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 4', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A doutrina da Trindade I:', exact: true }).waitFor();
+              const verbetePath = subjectPath + '/ts01-trindade';
+              await page.locator('a[href="' + verbetePath + '"]').click();
+              await page.waitForURL(origin + verbetePath);
+              await page.getByRole('heading', { level: 1, name: 'A Doutrina da Trindade', exact: true }).waitFor();
+              await page.getByRole('link', { name: /Os Atributos de Deus/i }).waitFor();
+              await page.goBack();
+              await page.waitForURL(origin + unitPath);
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 4', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A doutrina da Trindade I:', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -114,6 +118,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u14
+          name: inspecao-ts01-u15
           path: inspecao-ts01
           retention-days: 14
