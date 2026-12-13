@@ -163,11 +163,11 @@ export const material: MaterialUnidade = {
       ano: "2008",
       titulo: "Science, Evolution, and Creationism — The Evidence for Biological Evolution",
       publicacao: "National Academies Press",
-      url: "https://www.nationalacademies.org/read/11876/chapter/3",
+      url: "https://decapoda.nhm.org/pdfs/27680/27680.pdf",
       idioma: "en",
       tipo: "artigo",
       acesso: "livre",
-      nota: "Capítulo 2, pp. 17–36. Consulte o tratamento do registro fóssil e das comparações moleculares como linhas de evidência."
+      nota: "Capítulo 2, pp. 17–36, na cópia do Natural History Museum of Los Angeles County. Consulte o tratamento do registro fóssil e das comparações moleculares como linhas de evidência."
     }
   ],
   atualizadoEm: "2026-12-13"
