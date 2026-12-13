@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U12
+name: Inspeção em navegador — TS01 U13
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: 21d6649f5e8721e4e1557ea65b282742b6f27cf9
+          ref: 02fcd35dab392e03079d47553079dd158d153580
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "21d6649f5e8721e4e1557ea65b282742b6f27cf9"
+          test "$(git rev-parse HEAD)" = "02fcd35dab392e03079d47553079dd158d153580"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,7 +35,7 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/12';
+          const unitPath = '/disciplina/TS01/unidade/13';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
@@ -67,8 +67,8 @@ jobs:
               assert.equal(response.status(), 200);
               await page.getByText('Aula da unidade', { exact: true }).waitFor();
               await page.getByText(/concluída e verificada/).waitFor();
-              const sections = page.getByRole('heading', { level: 3, name: /^[1-4]\. / });
-              assert.equal(await sections.count(), 4);
+              const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
+              assert.equal(await sections.count(), 5);
               const answers = page.getByText('Conferir resposta comentada', { exact: true });
               assert.equal(await answers.count(), 3);
               for (const answer of await answers.all()) {
@@ -82,13 +82,13 @@ jobs:
               }
               await page.screenshot({ path: 'inspecao-ts01/' + name + '.png', fullPage: true });
 
-              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 2', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 3', exact: true }).waitFor();
               await page.locator('article a[href="' + subjectPath + '"]').click();
               await page.waitForURL(origin + subjectPath);
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 2', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'Os atributos de Deus 3', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -114,6 +114,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u12
+          name: inspecao-ts01-u13
           path: inspecao-ts01
           retention-days: 14
