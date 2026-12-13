@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U06
+name: Inspeção em navegador — TS01 U07
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ec8a4321f53a5abee66f01d2569e41571c0317b7
+          ref: 08d11b8937cdf8a2a83cfd8ee06afe6657af8852
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "ec8a4321f53a5abee66f01d2569e41571c0317b7"
+          test "$(git rev-parse HEAD)" = "08d11b8937cdf8a2a83cfd8ee06afe6657af8852"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,12 +35,12 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/6';
+          const unitPath = '/disciplina/TS01/unidade/7';
           const subjectPath = '/disciplina/TS01';
           const sources = [
             'https://ebible.org/porbr2018/',
             'https://ipib.org.br/confissao-de-fe-de-westminster/',
-            'https://www.ccel.org/ccel/calvin/institutes.all.html' ];
+            'https://research.birmingham.ac.uk/en/publications/unfinished-business-the-ending-of-mark-in-two-catena-manuscripts/' ];
 
           async function checkLayout(page) {
             const layout = await page.evaluate(async () => {
@@ -87,7 +87,7 @@ jobs:
               const unitLink = page.locator('a[href="' + unitPath + '"]');
               await unitLink.waitFor();
               await unitLink.click();
-              await page.getByRole('heading', { level: 1, name: 'A doutrina da Inspiração das Escrituras II', exact: true }).waitFor();
+              await page.getByRole('heading', { level: 1, name: 'A Bíblia como Palavra de Deus', exact: true }).waitFor();
               await checkLayout(page);
               assert.deepEqual(errors, [], 'Erros de JavaScript ou de recursos na página');
               console.log(name + ': aula, três respostas, fontes, navegação e layout conferidos em ' + viewport.width + '×' + viewport.height);
@@ -113,6 +113,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u06
+          name: inspecao-ts01-u07
           path: inspecao-ts01
           retention-days: 14
