@@ -1,4 +1,4 @@
-name: Inspeção em navegador — TS01 U26
+name: Inspeção em navegador — TS01 U27
 on:
   push:
     branches: [verify/ts01-u1-96694e8]
@@ -11,14 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: f3579a2bed71881c7c65157374ff1b406a616bd5
+          ref: 75ef71241cead72f8d77c0aa236dc6817fc2953c
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - name: Compilar o commit do PR
         run: |
-          test "$(git rev-parse HEAD)" = "f3579a2bed71881c7c65157374ff1b406a616bd5"
+          test "$(git rev-parse HEAD)" = "75ef71241cead72f8d77c0aa236dc6817fc2953c"
           npm ci
           npm run build
       - name: Inspecionar a aula em Chromium
@@ -35,7 +35,7 @@ jobs:
           const assert = require('node:assert/strict');
           const { chromium } = require(process.env.PORTAL_PLAYWRIGHT);
           const origin = 'http://127.0.0.1:4173';
-          const unitPath = '/disciplina/TS01/unidade/26';
+          const unitPath = '/disciplina/TS01/unidade/27';
           const subjectPath = '/disciplina/TS01';
           const sources = ["https://ebible.org/porbr2018/","https://ipib.org.br/confissao-de-fe-de-westminster/","https://www.ccel.org/ccel/calvin/institutes.all.html","https://www.ccel.org/ccel/hodge/theology1.toc.html"];
 
@@ -64,7 +64,9 @@ jobs:
               assert.equal(response.status(), 200);
               await page.getByText('Aula da unidade', { exact: true }).waitFor();
               await page.getByText(/concluída e verificada/).waitFor();
-              await page.getByText("A Concorrência divina", { exact: true }).first().waitFor();
+              await page.getByText("O problema do mal", { exact: true }).first().waitFor();
+              await page.getByText("Providência especialíssima", { exact: true }).first().waitFor();
+              await page.getByText("Milagres", { exact: true }).first().waitFor();
               const sections = page.getByRole('heading', { level: 3, name: /^[1-5]\. / });
               assert.equal(await sections.count(), 5);
               const answers = page.getByText('Conferir resposta comentada', { exact: true });
@@ -113,6 +115,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v6
         with:
-          name: inspecao-ts01-u26
+          name: inspecao-ts01-u27
           path: inspecao-ts01
           retention-days: 14
