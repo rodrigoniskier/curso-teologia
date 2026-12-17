@@ -150,4 +150,7 @@ export const bibliotecaExtra: ObraLivre[] = [
   {
     id: 'westphalia-yale', autor: 'Sacro Império Romano-Germânico, França e aliados', ano: '1648', titulo: 'Treaty of Westphalia', publicacao: 'Avalon Project — Yale Law School', url: 'https://avalon.law.yale.edu/17th_century/westphal.asp', idioma: 'en', acesso: 'livre', disciplinas: ['TH03', 'TH04', 'CG65'], nota: 'Tradução histórica de um dos instrumentos da Paz de Westfália em acervo jurídico universitário, com cláusulas de paz, anistia, restituição, religião e organização imperial.', base: 'domínio público',
   },
+  {
+    id: 'consulta-filioque-2003', autor: 'Consulta Teológica Ortodoxa-Católica da América do Norte', ano: '2003', titulo: 'The Filioque: A Church-Dividing Issue? An Agreed Statement', publicacao: 'United States Conference of Catholic Bishops', url: 'https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf', idioma: 'en', acesso: 'livre', nota: 'Consulte as seções I, II e III.2 para a história textual e a distinção entre a questão teológica e a questão da autoridade para alterar o Credo.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
 ];
