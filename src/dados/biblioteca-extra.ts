@@ -153,4 +153,10 @@ export const bibliotecaExtra: ObraLivre[] = [
   {
     id: 'consulta-filioque-2003', autor: 'Consulta Teológica Ortodoxa-Católica da América do Norte', ano: '2003', titulo: 'The Filioque: A Church-Dividing Issue? An Agreed Statement', publicacao: 'United States Conference of Catholic Bishops', url: 'https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf', idioma: 'en', acesso: 'livre', nota: 'Consulte as seções I, II e III.2 para a história textual e a distinção entre a questão teológica e a questão da autoridade para alterar o Credo.', disciplinas: ['TS53'], base: 'edição autorizada',
   },
+  {
+    id: 'atos-calcedonia-npnf', autor: 'Concílio de Calcedônia', ano: '451', titulo: 'Council of Chalcedon — atas e documentos', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/3811.htm', idioma: 'en', acesso: 'livre', nota: 'Consulte as sessões I, II e V para a leitura das atas anteriores, a recepção dos credos e a formulação da definição.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'chambesy-cristologia-1990', autor: 'Comissão Mista do Diálogo Teológico entre a Igreja Ortodoxa e as Igrejas Ortodoxas Orientais', ano: '1990', titulo: 'Second Agreed Statement', publicacao: 'Delegação Permanente do Patriarcado Ecumênico junto ao Conselho Mundial de Igrejas', url: 'https://www.ecupatria.org/documents/second-agreed-statement-1990/', idioma: 'en', acesso: 'livre', nota: 'Leia os itens 1–8 para comparar as fórmulas cristológicas e os itens 9–10 para distinguir o acordo da comissão de suas recomendações às igrejas.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
 ];
