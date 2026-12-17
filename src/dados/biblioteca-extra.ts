@@ -136,6 +136,9 @@ export const bibliotecaExtra: ObraLivre[] = [
     id: 'meeter-dort', autor: 'H. Henry Meeter Center for Calvin Studies', ano: '2018', titulo: 'Synod of Dordt — historical introduction and conference resources', publicacao: 'Calvin University', url: 'https://calvin.edu/meeter-center/events/past-conferences-and-exhibits', idioma: 'en', acesso: 'livre', disciplinas: ['TH03', 'TS53'], nota: 'Introdução acadêmica do quarto centenário com cronologia, participantes e panorama das decisões sobre cânones, tradução bíblica, catequese, ordem eclesiástica e formação teológica.', base: 'edição autorizada',
   },
   {
+    id: 'rufino-comentario-credo', autor: 'Rufino de Aquileia', ano: 'início do séc. V', titulo: 'Commentary on the Apostles’ Creed', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/2711.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS53'], nota: 'Leia §§ 2–4 e 18. Compare o uso batismal, as variantes locais e a observação sobre a cláusula da descida aos mortos.', base: 'domínio público',
+  },
+  {
     id: 'schaff-creeds-1', autor: 'Philip Schaff', ano: '1877', titulo: 'The Creeds of Christendom, vol. I — History of the Creeds', publicacao: 'Christian Classics Ethereal Library', url: 'https://www.ccel.org/ccel/schaff/creeds1.html', idioma: 'en', acesso: 'livre', disciplinas: ['TH03', 'TS11', 'TS53'], nota: 'Volume histórico em domínio público com capítulos documentados sobre a controvérsia arminiana, Dort e Westminster. Complementa o terceiro volume, já presente no acervo, que reúne os textos confessionais.', base: 'domínio público',
   },
   {
