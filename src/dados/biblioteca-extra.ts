@@ -106,7 +106,7 @@ export const bibliotecaExtra: ObraLivre[] = [
     id: 'iphan-terreiros', autor: 'Instituto do Patrimônio Histórico e Artístico Nacional', ano: '2025', titulo: 'Mesa-redonda debate a preservação de terreiros de religiões de matriz africana', publicacao: 'IPHAN', url: 'https://www.gov.br/iphan/pt-br/assuntos/noticias/mesa-redonda-debate-a-preservacao-de-terreiros-de-religioes-de-matriz-africana', idioma: 'pt', acesso: 'livre', disciplinas: ['TS52', 'TH05', 'CG63'], nota: 'Fonte oficial atual do IPHAN sobre preservação, reconhecimento e proteção do patrimônio cultural de terreiros e de religiões de matriz africana. Substitui a notícia legada de 2015, cujo endereço antigo deixou de apontar de forma estável para o conteúdo prometido.', base: 'edição autorizada',
   },
   {
-    id: 'agostinho-predestinacao-santos', autor: 'Agostinho de Hipona', ano: '428–429', titulo: 'On the Predestination of the Saints, livro I', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/15121.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia os capítulos 2–5 sobre a origem da fé e o chamado de Deus.', base: 'domínio público',
+    id: 'agostinho-predestinacao-santos', autor: 'Agostinho de Hipona', ano: '428–429', titulo: 'On the Predestination of the Saints, livro I', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/15121.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01', 'TS53'], nota: 'Leia os capítulos 2–5 sobre a origem da fé e o chamado de Deus.', base: 'domínio público',
   },
   {
     id: 'atanasio-encarnacao-criacao', autor: 'Atanásio de Alexandria', ano: 'séc. IV', titulo: 'On the Incarnation of the Word', publicacao: 'New Advent / Nicene and Post-Nicene Fathers', url: 'https://www.newadvent.org/fathers/2802.htm', idioma: 'en', acesso: 'livre', disciplinas: ['TS01'], nota: 'Leia as seções 1–3. Observe como Atanásio apresenta a criação do nada pelo Verbo e relaciona criação e redenção.', base: 'domínio público',
@@ -158,5 +158,14 @@ export const bibliotecaExtra: ObraLivre[] = [
   },
   {
     id: 'chambesy-cristologia-1990', autor: 'Comissão Mista do Diálogo Teológico entre a Igreja Ortodoxa e as Igrejas Ortodoxas Orientais', ano: '1990', titulo: 'Second Agreed Statement', publicacao: 'Delegação Permanente do Patriarcado Ecumênico junto ao Conselho Mundial de Igrejas', url: 'https://www.ecupatria.org/documents/second-agreed-statement-1990/', idioma: 'en', acesso: 'livre', nota: 'Leia os itens 1–8 para comparar as fórmulas cristológicas e os itens 9–10 para distinguir o acordo da comissão de suas recomendações às igrejas.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
+  {
+    id: 'orange-529-latim', autor: 'Segundo Concílio de Orange', ano: '529', titulo: 'Concilium Arausicanum — cânones e definição de fé', publicacao: 'Wikisource em latim', url: 'https://la.wikisource.org/wiki/Concilium_Arausicanum_(529)', idioma: 'la', acesso: 'livre', nota: 'Leia os cânones I–V, VII, IX–X, XIII e XVIII e a Definitione fidei. A transcrição não identifica a edição impressa. Compare a tradução inglesa quando houver dúvida sobre a leitura.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'orange-529-ewtn', autor: 'Segundo Concílio de Orange', ano: '529', titulo: 'Council of Orange — Canons and Conclusion', publicacao: 'EWTN', url: 'https://www.ewtn.com/catholicism/library/local-council-history-and-text-1472', idioma: 'en', acesso: 'livre', nota: 'Tradução inglesa dos 25 cânones e da conclusão, precedida de uma introdução editorial. Use a numeração dos cânones para comparar com o latim.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
+  {
+    id: 'schaff-orange-529', autor: 'Philip Schaff', ano: 'séc. XIX', titulo: 'History of the Christian Church, vol. III, § 160 — Council of Orange', publicacao: 'Christian Classics Ethereal Library', url: 'https://www.ccel.org/ccel/schaff/hcc3.iii.xii.xliv.html', idioma: 'en', acesso: 'livre', nota: 'Consulte o contexto de Cesário de Arles, a síntese dos cânones e a recepção por Bonifácio II. A expressão semiagostinianismo é a classificação do historiador.', disciplinas: ['TS53'], base: 'domínio público',
   },
 ];
