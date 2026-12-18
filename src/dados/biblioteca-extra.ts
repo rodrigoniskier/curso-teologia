@@ -177,4 +177,16 @@ export const bibliotecaExtra: ObraLivre[] = [
   {
     id: 'formula-concordia-declaracao-solida', autor: 'Teólogos luteranos da Fórmula de Concórdia', ano: '1577', titulo: 'The Formula of Concord — Solid Declaration', publicacao: 'BookOfConcord.org', url: 'https://bookofconcord.org/solid-declaration/', idioma: 'en', acesso: 'livre', nota: 'Consulte os artigos III–VII para acompanhar a argumentação ampliada sobre justificação, boas obras, lei, evangelho e Ceia.', disciplinas: ['TS53'], base: 'edição autorizada',
   },
+  {
+    id: 'genebra-confissao-1536', autor: 'Igreja de Genebra (atribuída a Guilherme Farel no catálogo)', ano: '1536–1537', titulo: 'Confession de la Foy', publicacao: 'Bibliothèque de Genève / e-rara', url: 'https://www.e-rara.ch/gep_g/download/pdf/1751640', idioma: 'fr', acesso: 'livre', nota: 'Fac-símile do impresso Bc 3356. Leia os artigos 1, 7–9, 14 e 16. O catálogo data o exemplar de 1536 entre colchetes.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'genebra-arquivos-farel-calvino', autor: 'Archives d’État de Genève', ano: 's.d.', titulo: 'Guillaume Farel et Jean Calvin', publicacao: 'Archives d’État de Genève', url: 'https://archives-etat-ge.ch/page_de_base/16-guillaume-farel-et-jean-calvin/', idioma: 'fr', acesso: 'livre', nota: 'Nas seções La confession de foi e Le duo Guillaume Farel et Jean Calvin à Genève, confira a cronologia de 1536–1537 e a relação entre confissão, disciplina e governo da cidade.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
+  {
+    id: 'consenso-zurique-1551', autor: 'João Calvino e Henrique Bullinger', ano: '1551', titulo: 'Consensio mutua in re sacramentaria', publicacao: 'Bibliothèque de Genève / e-rara', url: 'https://www.e-rara.ch/gep_g/doi/10.3931/e-rara-2469?lang=en', idioma: 'la', acesso: 'livre', nota: 'Edição latina impressa em Genebra por Jean Crespin, em 1551, do acordo concluído em 1549. A ficha da biblioteca dá acesso às páginas digitalizadas.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'consenso-zurique-beveridge', autor: 'João Calvino e Henrique Bullinger', ano: '1549', titulo: 'Consensus Tigurinus — tradução de Henry Beveridge', publicacao: 'The Book of Concord', url: 'https://thebookofconcord.org/sources-and-context/consensus-tigurinus/', idioma: 'en', acesso: 'livre', nota: 'Leia o documento a partir do cabeçalho Mutual Consent e coteje os artigos 7–10, 12–18 e 21–23. A apresentação editorial anterior ao documento expõe uma leitura luterana.', disciplinas: ['TS53'], base: 'domínio público',
+  },
 ];
