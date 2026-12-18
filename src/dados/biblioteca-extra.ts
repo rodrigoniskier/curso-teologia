@@ -168,4 +168,13 @@ export const bibliotecaExtra: ObraLivre[] = [
   {
     id: 'schaff-orange-529', autor: 'Philip Schaff', ano: 'séc. XIX', titulo: 'History of the Christian Church, vol. III, § 160 — Council of Orange', publicacao: 'Christian Classics Ethereal Library', url: 'https://www.ccel.org/ccel/schaff/hcc3.iii.xii.xliv.html', idioma: 'en', acesso: 'livre', nota: 'Consulte o contexto de Cesário de Arles, a síntese dos cânones e a recepção por Bonifácio II. A expressão semiagostinianismo é a classificação do historiador.', disciplinas: ['TS53'], base: 'domínio público',
   },
+  {
+    id: 'confissao-augsburgo-1530', autor: 'Filipe Melanchthon (redação principal)', ano: '1530', titulo: 'The Augsburg Confession', publicacao: 'Christian Classics Ethereal Library / Philip Schaff, The Creeds of Christendom, vol. III', url: 'https://ccel.org/ccel/schaff/creeds3/creeds3.iii.ii.html', idioma: 'en', acesso: 'livre', nota: 'Leia os artigos IV–VII e X. A edição assinala variantes. No artigo X, confira a redação de 1530 e use a nota para identificar a revisão de 1540.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'formula-concordia-epitome', autor: 'Teólogos luteranos da Fórmula de Concórdia', ano: '1577', titulo: 'The Formula of Concord — Epitome', publicacao: 'Christian Classics Ethereal Library / Philip Schaff, The Creeds of Christendom, vol. III', url: 'https://ccel.org/ccel/schaff/creeds3/creeds3.iii.iv.html', idioma: 'en', acesso: 'livre', nota: 'Leia a regra e norma introdutória e os artigos III–VII. Observe como cada artigo apresenta a questão, as afirmações e as posições rejeitadas.', disciplinas: ['TS53'], base: 'domínio público',
+  },
+  {
+    id: 'formula-concordia-declaracao-solida', autor: 'Teólogos luteranos da Fórmula de Concórdia', ano: '1577', titulo: 'The Formula of Concord — Solid Declaration', publicacao: 'BookOfConcord.org', url: 'https://bookofconcord.org/solid-declaration/', idioma: 'en', acesso: 'livre', nota: 'Consulte os artigos III–VII para acompanhar a argumentação ampliada sobre justificação, boas obras, lei, evangelho e Ceia.', disciplinas: ['TS53'], base: 'edição autorizada',
+  },
 ];
